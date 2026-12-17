@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "batches": [
+    {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "id": "daily-2026-12-18-01",
+          "en": "Keep me posted",
+          "es": "Mantenme al corriente / mantenme informado/a",
+          "examples": [
+            "[Keep me posted] on the progress of the review.",
+            "Please [keep me posted] if the delivery date changes.",
+            "[Keep me posted] about your plans for the weekend.",
+            "Could you [keep me posted] on the outcome of the meeting?",
+            "[Keep me posted] if you hear anything from the repair shop."
+          ],
+          "variants": [
+            "Keep me posted"
+          ]
+        },
+        {
+          "id": "daily-2026-12-18-02",
+          "en": "I'm running a bit late",
+          "es": "Voy un poco tarde",
+          "examples": [
+            "Sorry, [I'm running a bit late] for our call.",
+            "[I'm running a bit late], but I'll be there in ten minutes.",
+            "[I'm running a bit late] because the previous meeting overran.",
+            "Can you order for me? [I'm running a bit late].",
+            "[I'm running a bit late], so please start without me."
+          ],
+          "variants": [
+            "I'm running a bit late"
+          ]
+        },
+        {
+          "id": "daily-2026-12-18-03",
+          "en": "Let's touch base",
+          "es": "Pongámonos al día / hablemos brevemente",
+          "examples": [
+            "[Let's touch base] tomorrow to review the next steps.",
+            "[Let's touch base] before the client meeting.",
+            "[Let's touch base] next week and see how things are going.",
+            "[Let's touch base] after lunch to agree on the timeline.",
+            "[Let's touch base] later about our weekend plans."
+          ],
+          "variants": [
+            "Let's touch base"
+          ]
+        },
+        {
+          "id": "daily-2026-12-18-04",
+          "en": "That's not quite what I had in mind",
+          "es": "No es exactamente lo que tenía en mente",
+          "examples": [
+            "[That's not quite what I had in mind]; could we try a simpler approach?",
+            "[That's not quite what I had in mind] for the layout.",
+            "I appreciate the suggestion, but [that's not quite what I had in mind].",
+            "[That's not quite what I had in mind] for dinner tonight.",
+            "[That's not quite what I had in mind], although it could work."
+          ],
+          "variants": [
+            "That's not quite what I had in mind"
+          ]
+        },
+        {
+          "id": "daily-2026-12-18-05",
+          "en": "I'll leave it with you",
+          "es": "Te lo dejo a ti / lo dejo en tus manos",
+          "examples": [
+            "[I'll leave it with you] to arrange the next meeting.",
+            "Here's the draft; [I'll leave it with you] for comments.",
+            "[I'll leave it with you] to decide which option works best.",
+            "I've explained the issue, so [I'll leave it with you].",
+            "[I'll leave it with you] to choose where we eat."
+          ],
+          "variants": [
+            "I'll leave it with you"
+          ]
+        },
+        {
+          "id": "daily-2026-12-18-06",
+          "en": "It slipped my mind",
+          "es": "Se me pasó / se me olvidó",
+          "examples": [
+            "Sorry, [it slipped my mind] to send the attachment.",
+            "I meant to call you yesterday, but [it slipped my mind].",
+            "[It slipped my mind] that today was the deadline.",
+            "I was going to buy some milk, but [it slipped my mind].",
+            "[It slipped my mind] to book the appointment."
+          ],
+          "variants": [
+            "It slipped my mind"
+          ]
+        },
+        {
+          "id": "daily-2026-12-18-07",
+          "en": "We're on the same page",
+          "es": "Estamos de acuerdo / tenemos el mismo entendimiento",
+          "examples": [
+            "Let's clarify the scope so [we're on the same page].",
+            "Before we start, make sure [we're on the same page].",
+            "I think [we're on the same page] about the priorities.",
+            "Great, [we're on the same page] about the budget.",
+            "It sounds like [we're on the same page] about tonight's plans."
+          ],
+          "variants": [
+            "We're on the same page"
+          ]
+        },
+        {
+          "id": "daily-2026-12-18-08",
+          "en": "I wouldn't go that far",
+          "es": "Yo no diría tanto / no llegaría a ese extremo",
+          "examples": [
+            "[I wouldn't go that far]; the process still needs some work.",
+            "You say it's a complete failure, but [I wouldn't go that far].",
+            "[I wouldn't go that far]; there are some good points in the proposal.",
+            "[I wouldn't go that far] as to call it the best film ever.",
+            "[I wouldn't go that far]; it's expensive but not unreasonable."
+          ],
+          "variants": [
+            "I wouldn't go that far"
+          ]
+        },
+        {
+          "id": "daily-2026-12-18-09",
+          "en": "I'll bear that in mind",
+          "es": "Lo tendré en cuenta",
+          "examples": [
+            "Thanks for the feedback; [I'll bear that in mind].",
+            "[I'll bear that in mind] when I update the procedure.",
+            "[I'll bear that in mind] when choosing a time for the meeting.",
+            "Good tip! [I'll bear that in mind] next time I go shopping.",
+            "[I'll bear that in mind] when I book my holiday."
+          ],
+          "variants": [
+            "I'll bear that in mind"
+          ]
+        },
+        {
+          "id": "daily-2026-12-18-10",
+          "en": "To get the hang of it",
+          "es": "Cogerle el truco / aprender a manejarlo",
+          "examples": [
+            "It took me a few days to [get the hang of it].",
+            "Keep practising and you'll soon [get the hang of it].",
+            "This new tool looks complicated, but you'll [get the hang of it].",
+            "Once you [get the hang of it], the process is straightforward.",
+            "I need a bit more time to [get the hang of it]."
+          ],
+          "variants": [
+            "To get the hang of it"
+          ]
+        }
+      ]
+    }
+  ]
+}
