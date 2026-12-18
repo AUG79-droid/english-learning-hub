@@ -6,6 +6,238 @@
       "items": [
         {
           "id": "daily-2026-12-18-01",
+          "en": "As far as I'm concerned",
+          "es": "Por lo que a mí respecta / En mi opinión",
+          "examples": [
+            "[As far as I'm concerned], the matter is closed.",
+            "[As far as I'm concerned], we don't need another meeting.",
+            "[As far as I'm concerned], there's nothing wrong with buying second-hand clothes.",
+            "[As far as I'm concerned], safety should be our main priority.",
+            "[As far as I'm concerned], homemade food tastes much better.",
+            "[As far as I'm concerned], we should keep the original deadline.",
+            "[As far as I'm concerned], the sofa is comfortable enough.",
+            "[As far as I'm concerned], the proposal needs more evidence.",
+            "[As far as I'm concerned], everyone should have a say.",
+            "[As far as I'm concerned], this is the easiest way to get there."
+          ],
+          "variants": [
+            "As far as I'm concerned"
+          ],
+          "block": 1,
+          "topic": "Opiniones"
+        },
+        {
+          "id": "daily-2026-12-18-02",
+          "en": "Now that you mention it",
+          "es": "Ahora que lo mencionas",
+          "examples": [
+            "[Now that you mention it], I think I left my glasses in the car.",
+            "[Now that you mention it], nobody has approved the document yet.",
+            "[Now that you mention it], I haven't paid the electricity bill.",
+            "[Now that you mention it], we had a similar problem last year.",
+            "[Now that you mention it], I remember seeing him at the supermarket.",
+            "[Now that you mention it], I've got an appointment tomorrow.",
+            "[Now that you mention it], we forgot to invite the maintenance team.",
+            "[Now that you mention it], the washing machine made a strange noise.",
+            "[Now that you mention it], I haven't checked the train times.",
+            "[Now that you mention it], that issue came up during our last meeting."
+          ],
+          "variants": [
+            "Now that you mention it"
+          ],
+          "block": 1,
+          "topic": "Conversación"
+        },
+        {
+          "id": "daily-2026-12-18-03",
+          "en": "To put off",
+          "es": "Posponer / Aplazar; put off + -ing",
+          "examples": [
+            "We may have to [put off] the meeting until Monday.",
+            "Don't [put off] going to the dentist again.",
+            "They decided to [put off] the launch until next month.",
+            "I always [put off] doing the ironing.",
+            "We shouldn't [put off] discussing the problem.",
+            "Let's not [put off] making a decision.",
+            "I don't want to [put off] my annual check-up.",
+            "We had to [put off] the workshop because of the weather.",
+            "Please don't [put off] replying to the supplier.",
+            "You can't [put off] cleaning the fridge for ever."
+          ],
+          "variants": [
+            "To put off",
+            "put off"
+          ],
+          "block": 1,
+          "topic": "Phrasal verb"
+        },
+        {
+          "id": "daily-2026-12-18-04",
+          "en": "To struggle",
+          "es": "Tener dificultades / Costarle algo a alguien; struggle to + verbo / struggle with + sustantivo",
+          "examples": [
+            "I sometimes [struggle] to find the right words in English.",
+            "Many people [struggle] with complicated instructions.",
+            "We often [struggle] to find time for training.",
+            "I [struggle] to remember people's names.",
+            "Some employees [struggle] to adapt to new procedures.",
+            "New starters sometimes [struggle] with the terminology.",
+            "I still [struggle] to pronounce certain English words.",
+            "We [struggle] to agree on a clear objective.",
+            "I [struggle] with noisy environments.",
+            "Small teams can [struggle] to cover every shift."
+          ],
+          "variants": [
+            "To struggle",
+            "struggle"
+          ],
+          "block": 1,
+          "topic": "Verbo"
+        },
+        {
+          "id": "daily-2026-12-18-05",
+          "en": "Straightforward",
+          "es": "Sencillo / Sin complicaciones",
+          "examples": [
+            "The installation instructions are quite [straightforward].",
+            "It should be a fairly [straightforward] task.",
+            "Fortunately, the booking process was [straightforward].",
+            "We need a simple and [straightforward] solution.",
+            "Making this soup is relatively [straightforward].",
+            "The online form is surprisingly [straightforward].",
+            "Once you know the steps, it's [straightforward].",
+            "The return procedure wasn't as [straightforward] as I expected.",
+            "Please give me a [straightforward] explanation.",
+            "Replacing this battery is [straightforward]."
+          ],
+          "variants": [
+            "Straightforward"
+          ],
+          "block": 1,
+          "topic": "Adjetivo"
+        },
+        {
+          "id": "daily-2026-12-18-06",
+          "en": "Courgette",
+          "es": "Calabacín (EE. UU.: zucchini)",
+          "examples": [
+            "Slice the [courgette] before roasting it.",
+            "I usually add [courgette] to my omelette.",
+            "The soup needs one large [courgette].",
+            "Grate the [courgette] into the mixture.",
+            "A fresh [courgette] should feel firm.",
+            "Wash the [courgette] before chopping it.",
+            "I bought a [courgette] at the market.",
+            "The [courgette] goes well with garlic.",
+            "Cut the [courgette] into thin rounds.",
+            "You can stuff a [courgette] with vegetables."
+          ],
+          "variants": [
+            "Courgette",
+            "zucchini"
+          ],
+          "block": 2,
+          "topic": "Verduras"
+        },
+        {
+          "id": "daily-2026-12-18-07",
+          "en": "Aubergine",
+          "es": "Berenjena (EE. UU.: eggplant)",
+          "examples": [
+            "Cut the [aubergine] into small cubes.",
+            "Grilled [aubergine] is delicious.",
+            "Roast the [aubergine] until soft.",
+            "Add the chopped [aubergine] to the sauce.",
+            "I need an [aubergine] for tonight's dinner.",
+            "Brush the [aubergine] with a little olive oil.",
+            "The [aubergine] has a deep purple skin.",
+            "You can bake the [aubergine] in the oven.",
+            "I prefer [aubergine] to mushrooms in this dish.",
+            "Peel the [aubergine] if the recipe calls for it."
+          ],
+          "variants": [
+            "Aubergine",
+            "eggplant"
+          ],
+          "block": 2,
+          "topic": "Verduras"
+        },
+        {
+          "id": "daily-2026-12-18-08",
+          "en": "Leek",
+          "es": "Puerro",
+          "examples": [
+            "Chop the [leek] into thin slices.",
+            "I'm making [leek] and potato soup.",
+            "Wash the [leek] carefully to remove the soil.",
+            "One large [leek] will be enough.",
+            "Add the sliced [leek] to the pan.",
+            "The [leek] gives the soup a mild flavour.",
+            "I bought a fresh [leek] for dinner.",
+            "Slice the white part of the [leek].",
+            "A [leek] looks a bit like a large spring onion.",
+            "Cook the [leek] over a low heat."
+          ],
+          "variants": [
+            "Leek"
+          ],
+          "block": 2,
+          "topic": "Verduras"
+        },
+        {
+          "id": "daily-2026-12-18-09",
+          "en": "Celery",
+          "es": "Apio",
+          "examples": [
+            "Add a stick of [celery] to the soup.",
+            "I don't particularly like raw [celery].",
+            "Finely chop the [celery] before adding it.",
+            "The salad contains apple and [celery].",
+            "I'm out of [celery] for the stew.",
+            "Two sticks of [celery] should be enough.",
+            "[Celery] adds a fresh crunch to salads.",
+            "Put the [celery] in the fridge.",
+            "The recipe calls for chopped [celery].",
+            "I prefer cooked [celery] to raw celery."
+          ],
+          "variants": [
+            "Celery"
+          ],
+          "block": 2,
+          "topic": "Verduras"
+        },
+        {
+          "id": "daily-2026-12-18-10",
+          "en": "Cauliflower",
+          "es": "Coliflor",
+          "examples": [
+            "Steam the [cauliflower] until tender.",
+            "You can make pizza bases with [cauliflower].",
+            "Cut the [cauliflower] into florets.",
+            "Roasted [cauliflower] tastes lovely.",
+            "I bought a whole [cauliflower] yesterday.",
+            "The [cauliflower] needs another five minutes.",
+            "Try [cauliflower] with a little nutmeg.",
+            "Mash the [cauliflower] instead of potatoes.",
+            "This curry contains chickpeas and [cauliflower].",
+            "I usually bake [cauliflower] with spices."
+          ],
+          "variants": [
+            "Cauliflower"
+          ],
+          "block": 2,
+          "topic": "Verduras"
+        }
+      ]
+    }
+  ],
+  "supplementary": [
+    {
+      "date": "2026-12-18",
+      "note": "Expresiones adicionales previamente publicadas, fuera de los dos bloques del plan diario.",
+      "items": [
+        {
+          "id": "extra-2026-12-18-01",
           "en": "Keep me posted",
           "es": "Mantenme al corriente / mantenme informado/a",
           "examples": [
@@ -17,10 +249,12 @@
           ],
           "variants": [
             "Keep me posted"
-          ]
+          ],
+          "category": "supplementary",
+          "date": "2026-12-18"
         },
         {
-          "id": "daily-2026-12-18-02",
+          "id": "extra-2026-12-18-02",
           "en": "I'm running a bit late",
           "es": "Voy un poco tarde",
           "examples": [
@@ -32,10 +266,12 @@
           ],
           "variants": [
             "I'm running a bit late"
-          ]
+          ],
+          "category": "supplementary",
+          "date": "2026-12-18"
         },
         {
-          "id": "daily-2026-12-18-03",
+          "id": "extra-2026-12-18-03",
           "en": "Let's touch base",
           "es": "Pongámonos al día / hablemos brevemente",
           "examples": [
@@ -47,10 +283,12 @@
           ],
           "variants": [
             "Let's touch base"
-          ]
+          ],
+          "category": "supplementary",
+          "date": "2026-12-18"
         },
         {
-          "id": "daily-2026-12-18-04",
+          "id": "extra-2026-12-18-04",
           "en": "That's not quite what I had in mind",
           "es": "No es exactamente lo que tenía en mente",
           "examples": [
@@ -62,10 +300,12 @@
           ],
           "variants": [
             "That's not quite what I had in mind"
-          ]
+          ],
+          "category": "supplementary",
+          "date": "2026-12-18"
         },
         {
-          "id": "daily-2026-12-18-05",
+          "id": "extra-2026-12-18-05",
           "en": "I'll leave it with you",
           "es": "Te lo dejo a ti / lo dejo en tus manos",
           "examples": [
@@ -77,10 +317,12 @@
           ],
           "variants": [
             "I'll leave it with you"
-          ]
+          ],
+          "category": "supplementary",
+          "date": "2026-12-18"
         },
         {
-          "id": "daily-2026-12-18-06",
+          "id": "extra-2026-12-18-06",
           "en": "It slipped my mind",
           "es": "Se me pasó / se me olvidó",
           "examples": [
@@ -92,10 +334,12 @@
           ],
           "variants": [
             "It slipped my mind"
-          ]
+          ],
+          "category": "supplementary",
+          "date": "2026-12-18"
         },
         {
-          "id": "daily-2026-12-18-07",
+          "id": "extra-2026-12-18-07",
           "en": "We're on the same page",
           "es": "Estamos de acuerdo / tenemos el mismo entendimiento",
           "examples": [
@@ -107,10 +351,12 @@
           ],
           "variants": [
             "We're on the same page"
-          ]
+          ],
+          "category": "supplementary",
+          "date": "2026-12-18"
         },
         {
-          "id": "daily-2026-12-18-08",
+          "id": "extra-2026-12-18-08",
           "en": "I wouldn't go that far",
           "es": "Yo no diría tanto / no llegaría a ese extremo",
           "examples": [
@@ -122,10 +368,12 @@
           ],
           "variants": [
             "I wouldn't go that far"
-          ]
+          ],
+          "category": "supplementary",
+          "date": "2026-12-18"
         },
         {
-          "id": "daily-2026-12-18-09",
+          "id": "extra-2026-12-18-09",
           "en": "I'll bear that in mind",
           "es": "Lo tendré en cuenta",
           "examples": [
@@ -137,10 +385,12 @@
           ],
           "variants": [
             "I'll bear that in mind"
-          ]
+          ],
+          "category": "supplementary",
+          "date": "2026-12-18"
         },
         {
-          "id": "daily-2026-12-18-10",
+          "id": "extra-2026-12-18-10",
           "en": "To get the hang of it",
           "es": "Cogerle el truco / aprender a manejarlo",
           "examples": [
@@ -152,7 +402,9 @@
           ],
           "variants": [
             "To get the hang of it"
-          ]
+          ],
+          "category": "supplementary",
+          "date": "2026-12-18"
         }
       ]
     }
