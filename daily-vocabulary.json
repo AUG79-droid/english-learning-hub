@@ -227,6 +227,116 @@
           ],
           "block": 2,
           "topic": "Verduras"
+        },
+        {
+          "id": "daily-2026-12-18-11",
+          "en": "Cabbage",
+          "es": "Repollo",
+          "examples": [
+            "Shred the [cabbage] for the salad.",
+            "Boil the [cabbage] until tender.",
+            "I bought a red [cabbage].",
+            "Add the [cabbage] to the stew.",
+            "Slice the [cabbage] thinly.",
+            "Roast the [cabbage] with oil.",
+            "Wash the [cabbage] thoroughly.",
+            "The [cabbage] is still crunchy.",
+            "We grow [cabbage] in our garden.",
+            "Serve the [cabbage] with potatoes."
+          ],
+          "variants": [
+            "Cabbage"
+          ],
+          "block": 2,
+          "topic": "Verduras"
+        },
+        {
+          "id": "daily-2026-12-18-12",
+          "en": "Spinach",
+          "es": "Espinacas",
+          "examples": [
+            "Add fresh [spinach] to the omelette.",
+            "Wash the [spinach] before cooking.",
+            "The [spinach] wilts quickly.",
+            "I bought a bag of [spinach].",
+            "Mix the [spinach] with ricotta.",
+            "Steam the [spinach] briefly.",
+            "This salad contains [spinach].",
+            "Stir the [spinach] into the sauce.",
+            "Frozen [spinach] works well here.",
+            "Serve the fish on a bed of [spinach]."
+          ],
+          "variants": [
+            "Spinach"
+          ],
+          "block": 2,
+          "topic": "Verduras"
+        },
+        {
+          "id": "daily-2026-12-18-13",
+          "en": "Chard",
+          "es": "Acelgas",
+          "examples": [
+            "Wash the [chard] carefully.",
+            "Remove the tough stems from the [chard].",
+            "Sauté the [chard] with garlic.",
+            "I grow [chard] in my garden.",
+            "Add the [chard] to the soup.",
+            "The [chard] has colourful stems.",
+            "Steam the [chard] until tender.",
+            "Chop the [chard] leaves.",
+            "Serve the [chard] with lemon.",
+            "The market sells fresh [chard]."
+          ],
+          "variants": [
+            "Chard"
+          ],
+          "block": 2,
+          "topic": "Verduras"
+        },
+        {
+          "id": "daily-2026-12-18-14",
+          "en": "Green beans",
+          "es": "Judías verdes",
+          "examples": [
+            "Trim the [green beans] before cooking.",
+            "Steam the [green beans] for five minutes.",
+            "I bought fresh [green beans].",
+            "Serve the [green beans] with fish.",
+            "The [green beans] are still crisp.",
+            "Add the [green beans] to the salad.",
+            "Wash the [green beans] thoroughly.",
+            "Roast the [green beans] with garlic.",
+            "Frozen [green beans] are convenient.",
+            "Drain the [green beans] well."
+          ],
+          "variants": [
+            "Green beans"
+          ],
+          "block": 2,
+          "topic": "Verduras"
+        },
+        {
+          "id": "daily-2026-12-18-15",
+          "en": "Artichoke",
+          "es": "Alcachofa",
+          "examples": [
+            "Trim the [artichoke] before cooking.",
+            "Steam the [artichoke] until tender.",
+            "I ordered a grilled [artichoke].",
+            "Remove the outer leaves of the [artichoke].",
+            "Cut the [artichoke] in half.",
+            "The [artichoke] has a tender heart.",
+            "Serve the [artichoke] with lemon.",
+            "Choose a firm [artichoke].",
+            "Boil the [artichoke] in salted water.",
+            "Brush the [artichoke] with olive oil."
+          ],
+          "variants": [
+            "Artichoke"
+          ],
+          "block": 2,
+          "topic": "Verduras"
         }
       ]
     }
