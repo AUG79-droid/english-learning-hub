@@ -339,6 +339,356 @@
           "topic": "Verduras"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "id": "daily-2026-12-19-01",
+          "en": "On the whole",
+          "es": "En general",
+          "kind": "chunk",
+          "block": 1,
+          "topic": "Fluidez",
+          "examples": [
+            "[On the whole], the meeting went well.",
+            "[On the whole], I enjoyed the trip.",
+            "[On the whole], the results are encouraging.",
+            "[On the whole], the service was good.",
+            "[On the whole], we agree.",
+            "[On the whole], the plan is realistic.",
+            "[On the whole], I prefer working early.",
+            "[On the whole], the team is satisfied.",
+            "[On the whole], the weather was pleasant.",
+            "[On the whole], the changes have helped."
+          ],
+          "variants": [
+            "On the whole"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-02",
+          "en": "For the time being",
+          "es": "Por el momento",
+          "kind": "chunk",
+          "block": 1,
+          "topic": "Fluidez",
+          "examples": [
+            "Let's keep the current process [for the time being].",
+            "I'll stay here [for the time being].",
+            "We can use this room [for the time being].",
+            "The shop is closed [for the time being].",
+            "Keep the documents here [for the time being].",
+            "I'm working from home [for the time being].",
+            "We'll postpone the decision [for the time being].",
+            "Leave the heating off [for the time being].",
+            "This solution will do [for the time being].",
+            "I'll keep my old phone [for the time being]."
+          ],
+          "variants": [
+            "For the time being"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-03",
+          "en": "To rule out",
+          "es": "Descartar",
+          "kind": "phrasal",
+          "block": 1,
+          "topic": "Fluidez",
+          "examples": [
+            "We cannot [rule out] a delay.",
+            "The doctor wants to [rule out] an infection.",
+            "Let's [rule out] the cheaper option.",
+            "We need to [rule out] a technical fault.",
+            "Don't [rule out] travelling by train.",
+            "They couldn't [rule out] human error.",
+            "We should [rule out] any conflict.",
+            "I wouldn't [rule out] moving house.",
+            "Tests may [rule out] a leak.",
+            "Can we [rule out] that possibility?"
+          ],
+          "variants": [
+            "To rule out"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-04",
+          "en": "To manage",
+          "es": "Conseguir / lograr hacer algo",
+          "kind": "verb",
+          "block": 1,
+          "topic": "Fluidez",
+          "examples": [
+            "Did you [manage] to finish the report?",
+            "I hope to [manage] to get there on time.",
+            "How did you [manage] to fix it?",
+            "We may [manage] to meet the deadline.",
+            "Will you [manage] to carry those bags?",
+            "I didn't [manage] to call her.",
+            "Can you [manage] to open the jar?",
+            "They might [manage] to reduce costs.",
+            "Did you [manage] to book a table?",
+            "We should [manage] to finish today."
+          ],
+          "variants": [
+            "To manage"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-05",
+          "en": "Reluctant",
+          "es": "Reacio / reticente",
+          "kind": "word",
+          "block": 1,
+          "topic": "Fluidez",
+          "examples": [
+            "She is [reluctant] to accept the proposal.",
+            "I'm [reluctant] to buy a new car.",
+            "They seem [reluctant] to change the process.",
+            "He was [reluctant] to apologise.",
+            "We're [reluctant] to spend more money.",
+            "My cat is [reluctant] to go outside.",
+            "The team is [reluctant] to commit.",
+            "I was [reluctant] to try the dish.",
+            "He felt [reluctant] to ask for help.",
+            "Why are you [reluctant] to agree?"
+          ],
+          "variants": [
+            "Reluctant"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-06",
+          "en": "Broccoli",
+          "es": "Brócoli",
+          "kind": "",
+          "block": 2,
+          "topic": "Verduras",
+          "examples": [
+            "Steam the [broccoli] until tender.",
+            "Wash the [broccoli] thoroughly.",
+            "Add [broccoli] to the pasta.",
+            "I bought fresh [broccoli].",
+            "Roast the [broccoli] with garlic.",
+            "Chop the [broccoli] into florets.",
+            "Serve the [broccoli] with rice.",
+            "Frozen [broccoli] is convenient.",
+            "The [broccoli] is still crunchy.",
+            "Blend the [broccoli] into soup."
+          ],
+          "variants": [
+            "Broccoli"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-07",
+          "en": "Brussels sprouts",
+          "es": "Coles de Bruselas",
+          "kind": "",
+          "block": 2,
+          "topic": "Verduras",
+          "examples": [
+            "Trim the [Brussels sprouts].",
+            "Roast the [Brussels sprouts] with oil.",
+            "I bought some [Brussels sprouts].",
+            "Steam the [Brussels sprouts] briefly.",
+            "Cut the [Brussels sprouts] in half.",
+            "Serve [Brussels sprouts] with potatoes.",
+            "These [Brussels sprouts] taste sweet.",
+            "Wash the [Brussels sprouts] well.",
+            "Add [Brussels sprouts] to the tray.",
+            "Don't overcook the [Brussels sprouts]."
+          ],
+          "variants": [
+            "Brussels sprouts"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-08",
+          "en": "Asparagus",
+          "es": "Espárragos",
+          "kind": "",
+          "block": 2,
+          "topic": "Verduras",
+          "examples": [
+            "Grill the [asparagus] with lemon.",
+            "Trim the ends of the [asparagus].",
+            "I bought green [asparagus].",
+            "Steam the [asparagus] gently.",
+            "Serve [asparagus] with eggs.",
+            "Wrap the [asparagus] in ham.",
+            "The [asparagus] is tender.",
+            "Wash the [asparagus] first.",
+            "Add [asparagus] to the risotto.",
+            "Roast the [asparagus] for dinner."
+          ],
+          "variants": [
+            "Asparagus"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-09",
+          "en": "Beetroot",
+          "es": "Remolacha",
+          "kind": "",
+          "block": 2,
+          "topic": "Verduras",
+          "examples": [
+            "Slice the [beetroot] for the salad.",
+            "Roast the [beetroot] until soft.",
+            "I bought cooked [beetroot].",
+            "Grate the [beetroot] carefully.",
+            "The [beetroot] stained my hands.",
+            "Add [beetroot] to the soup.",
+            "Peel the [beetroot] after cooking.",
+            "Serve [beetroot] with goat's cheese.",
+            "Pickled [beetroot] tastes tangy.",
+            "Blend the [beetroot] into a dip."
+          ],
+          "variants": [
+            "Beetroot"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-10",
+          "en": "Turnip",
+          "es": "Nabo",
+          "kind": "",
+          "block": 2,
+          "topic": "Verduras",
+          "examples": [
+            "Peel the [turnip] before cooking.",
+            "Dice the [turnip] for the stew.",
+            "I bought a large [turnip].",
+            "Boil the [turnip] until soft.",
+            "Mash the [turnip] with potatoes.",
+            "Add the [turnip] to the broth.",
+            "Roast the [turnip] with carrots.",
+            "The [turnip] tastes slightly bitter.",
+            "Cut the [turnip] into wedges.",
+            "Wash the [turnip] thoroughly."
+          ],
+          "variants": [
+            "Turnip"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-11",
+          "en": "Radish",
+          "es": "Rábano",
+          "kind": "",
+          "block": 2,
+          "topic": "Verduras",
+          "examples": [
+            "Slice the [radish] thinly.",
+            "Add a [radish] to the salad.",
+            "Wash the [radish] before eating.",
+            "This [radish] tastes peppery.",
+            "I bought a large [radish].",
+            "Cut the [radish] in half.",
+            "Grate the [radish] into the dressing.",
+            "Pickle the [radish] in vinegar.",
+            "The [radish] is crisp.",
+            "Remove the leaves from the [radish]."
+          ],
+          "variants": [
+            "Radish"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-12",
+          "en": "Fennel",
+          "es": "Hinojo",
+          "kind": "",
+          "block": 2,
+          "topic": "Verduras",
+          "examples": [
+            "Slice the [fennel] bulb.",
+            "Roast the [fennel] with fish.",
+            "Add [fennel] to the salad.",
+            "I bought fresh [fennel].",
+            "The [fennel] tastes like aniseed.",
+            "Chop the [fennel] finely.",
+            "Braise the [fennel] slowly.",
+            "Wash the [fennel] well.",
+            "Serve the [fennel] with lemon.",
+            "Use [fennel] in the soup."
+          ],
+          "variants": [
+            "Fennel"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-13",
+          "en": "Peas",
+          "es": "Guisantes",
+          "kind": "",
+          "block": 2,
+          "topic": "Verduras",
+          "examples": [
+            "Add frozen [peas] to the rice.",
+            "Boil the [peas] briefly.",
+            "I bought a bag of [peas].",
+            "Mix the [peas] with carrots.",
+            "Serve the [peas] with fish.",
+            "The [peas] are sweet.",
+            "Drain the [peas] well.",
+            "Blend the [peas] into soup.",
+            "Stir the [peas] into the sauce.",
+            "Steam the [peas] until tender."
+          ],
+          "variants": [
+            "Peas"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-14",
+          "en": "Broad beans",
+          "es": "Habas",
+          "kind": "",
+          "block": 2,
+          "topic": "Verduras",
+          "examples": [
+            "Shell the [broad beans].",
+            "Boil the [broad beans] until tender.",
+            "I bought fresh [broad beans].",
+            "Add [broad beans] to the salad.",
+            "Peel the cooked [broad beans].",
+            "Serve [broad beans] with mint.",
+            "Freeze the [broad beans] after blanching.",
+            "The [broad beans] are quite large.",
+            "Mix [broad beans] with garlic.",
+            "Drain the [broad beans] carefully."
+          ],
+          "variants": [
+            "Broad beans"
+          ]
+        },
+        {
+          "id": "daily-2026-12-19-15",
+          "en": "Butternut squash",
+          "es": "Calabaza violín",
+          "kind": "",
+          "block": 2,
+          "topic": "Verduras",
+          "examples": [
+            "Peel the [butternut squash].",
+            "Roast the [butternut squash] with oil.",
+            "I bought a [butternut squash].",
+            "Dice the [butternut squash] for soup.",
+            "Remove the seeds from the [butternut squash].",
+            "Mash the [butternut squash] with butter.",
+            "The [butternut squash] tastes sweet.",
+            "Cut the [butternut squash] in half.",
+            "Add [butternut squash] to the curry.",
+            "Blend the roasted [butternut squash]."
+          ],
+          "variants": [
+            "Butternut squash"
+          ]
+        }
+      ]
     }
   ],
   "supplementary": [
