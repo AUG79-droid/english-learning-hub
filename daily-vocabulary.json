@@ -689,6 +689,356 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "id": "daily-2026-12-20-01",
+          "en": "That reminds me",
+          "es": "Eso me recuerda",
+          "kind": "chunk",
+          "block": 1,
+          "topic": "Fluidez",
+          "examples": [
+            "[That reminds me], I need to call Anna.",
+            "[That reminds me], we have a meeting tomorrow.",
+            "[That reminds me], I must buy milk.",
+            "[That reminds me], I owe you an email.",
+            "[That reminds me], where are my keys?",
+            "[That reminds me], I haven't booked the tickets.",
+            "[That reminds me], we need more flour.",
+            "[That reminds me], did you see the report?",
+            "[That reminds me], I should check the oven.",
+            "[That reminds me], happy birthday!"
+          ],
+          "variants": [
+            "That reminds me"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-02",
+          "en": "As it happens",
+          "es": "Da la casualidad de que",
+          "kind": "chunk",
+          "block": 1,
+          "topic": "Fluidez",
+          "examples": [
+            "[As it happens], I'm free tomorrow.",
+            "[As it happens], I know her.",
+            "[As it happens], we have some spare chairs.",
+            "[As it happens], I've read that book.",
+            "[As it happens], I live nearby.",
+            "[As it happens], I have the receipt.",
+            "[As it happens], we're going there too.",
+            "[As it happens], I spoke to him yesterday.",
+            "[As it happens], I have a solution.",
+            "[As it happens], she's already here."
+          ],
+          "variants": [
+            "As it happens"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-03",
+          "en": "To run out of",
+          "es": "Quedarse sin",
+          "kind": "phrasal",
+          "block": 1,
+          "topic": "Fluidez",
+          "examples": [
+            "We might [run out of] milk.",
+            "Don't [run out of] time.",
+            "I hope we don't [run out of] petrol.",
+            "We often [run out of] eggs.",
+            "They could [run out of] money.",
+            "We may [run out of] paper.",
+            "I don't want to [run out of] ideas.",
+            "You could [run out of] patience.",
+            "We mustn't [run out of] water.",
+            "Try not to [run out of] flour."
+          ],
+          "variants": [
+            "run out of"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-04",
+          "en": "To avoid",
+          "es": "Evitar",
+          "kind": "verb",
+          "block": 1,
+          "topic": "Fluidez",
+          "examples": [
+            "Try to [avoid] wasting food.",
+            "I want to [avoid] the traffic.",
+            "We need to [avoid] delays.",
+            "I usually [avoid] sugary drinks.",
+            "Let's [avoid] unnecessary meetings.",
+            "You should [avoid] touching the pan.",
+            "I try to [avoid] making assumptions.",
+            "We must [avoid] confusion.",
+            "I'd like to [avoid] extra costs.",
+            "She wants to [avoid] another argument."
+          ],
+          "variants": [
+            "avoid"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-05",
+          "en": "Worthwhile",
+          "es": "Que merece la pena",
+          "kind": "adjective",
+          "block": 1,
+          "topic": "Fluidez",
+          "examples": [
+            "It was a [worthwhile] experience.",
+            "The course is [worthwhile].",
+            "Is the trip [worthwhile]?",
+            "The effort was [worthwhile].",
+            "It's a [worthwhile] investment of time.",
+            "The discussion proved [worthwhile].",
+            "Volunteering can be [worthwhile].",
+            "It seems like a [worthwhile] project.",
+            "The training was really [worthwhile].",
+            "I found the visit [worthwhile]."
+          ],
+          "variants": [
+            "Worthwhile"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-06",
+          "en": "Apple",
+          "es": "Manzana",
+          "kind": "noun",
+          "block": 2,
+          "topic": "Fruta",
+          "examples": [
+            "Slice the [apple].",
+            "Peel the [apple].",
+            "Grate the [apple] into the mixture.",
+            "Eat an [apple] after lunch.",
+            "Cut the [apple] into quarters.",
+            "Core the [apple].",
+            "Bake the [apple] with cinnamon.",
+            "Wash the [apple] first.",
+            "Dice the [apple] for the salad.",
+            "Choose a ripe [apple]."
+          ],
+          "variants": [
+            "Apple"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-07",
+          "en": "Pear",
+          "es": "Pera",
+          "kind": "noun",
+          "block": 2,
+          "topic": "Fruta",
+          "examples": [
+            "Peel the [pear].",
+            "Slice the [pear] thinly.",
+            "Poach the [pear] in water.",
+            "Cut the [pear] in half.",
+            "Choose a ripe [pear].",
+            "Dice the [pear] for breakfast.",
+            "Wash the [pear].",
+            "Serve the [pear] with yoghurt.",
+            "Remove the core of the [pear].",
+            "Bake the [pear] until soft."
+          ],
+          "variants": [
+            "Pear"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-08",
+          "en": "Peach",
+          "es": "Melocotón",
+          "kind": "noun",
+          "block": 2,
+          "topic": "Fruta",
+          "examples": [
+            "Slice the [peach].",
+            "Remove the stone from the [peach].",
+            "Choose a ripe [peach].",
+            "Peel the [peach] carefully.",
+            "Grill the [peach] halves.",
+            "Dice the [peach] for dessert.",
+            "Wash the [peach] first.",
+            "Add the [peach] to the smoothie.",
+            "Serve the [peach] with yoghurt.",
+            "Cut the [peach] into wedges."
+          ],
+          "variants": [
+            "Peach"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-09",
+          "en": "Plum",
+          "es": "Ciruela",
+          "kind": "noun",
+          "block": 2,
+          "topic": "Fruta",
+          "examples": [
+            "Wash the [plum].",
+            "Remove the stone from the [plum].",
+            "Slice the [plum] in half.",
+            "Choose a ripe [plum].",
+            "Bake the [plum] with cinnamon.",
+            "Dice the [plum] for the salad.",
+            "Add the [plum] to the compote.",
+            "Eat a [plum] as a snack.",
+            "Cut the [plum] into quarters.",
+            "Serve the [plum] with cream."
+          ],
+          "variants": [
+            "Plum"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-10",
+          "en": "Apricot",
+          "es": "Albaricoque",
+          "kind": "noun",
+          "block": 2,
+          "topic": "Fruta",
+          "examples": [
+            "Wash the [apricot].",
+            "Remove the stone from the [apricot].",
+            "Slice the [apricot] in half.",
+            "Choose a ripe [apricot].",
+            "Dice the [apricot] for breakfast.",
+            "Add the [apricot] to the cake.",
+            "Grill the [apricot] halves.",
+            "Eat an [apricot] as a snack.",
+            "Bake the [apricot] until soft.",
+            "Serve the [apricot] with yoghurt."
+          ],
+          "variants": [
+            "Apricot"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-11",
+          "en": "Grapes",
+          "es": "Uvas",
+          "kind": "noun",
+          "block": 2,
+          "topic": "Fruta",
+          "examples": [
+            "Wash the [grapes].",
+            "Freeze the [grapes] for a snack.",
+            "Add the [grapes] to the salad.",
+            "Cut the [grapes] in half.",
+            "Buy seedless [grapes].",
+            "Drain the [grapes] after washing.",
+            "Serve the [grapes] with cheese.",
+            "Pick the [grapes] off the stem.",
+            "Keep the [grapes] in the fridge.",
+            "Choose fresh [grapes]."
+          ],
+          "variants": [
+            "Grapes"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-12",
+          "en": "Strawberry",
+          "es": "Fresa",
+          "kind": "noun",
+          "block": 2,
+          "topic": "Fruta",
+          "examples": [
+            "Wash the [strawberry].",
+            "Slice the [strawberry].",
+            "Remove the stem from the [strawberry].",
+            "Add a [strawberry] to the smoothie.",
+            "Choose a ripe [strawberry].",
+            "Dip the [strawberry] in chocolate.",
+            "Cut the [strawberry] in half.",
+            "Mash the [strawberry] with a fork.",
+            "Serve the [strawberry] with cream.",
+            "Decorate the cake with a [strawberry]."
+          ],
+          "variants": [
+            "Strawberry"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-13",
+          "en": "Blueberries",
+          "es": "Arándanos azules",
+          "kind": "noun",
+          "block": 2,
+          "topic": "Fruta",
+          "examples": [
+            "Rinse the [blueberries].",
+            "Add the [blueberries] to the batter.",
+            "Freeze the [blueberries].",
+            "Scatter the [blueberries] over the porridge.",
+            "Mix the [blueberries] into the yoghurt.",
+            "Drain the [blueberries].",
+            "Buy fresh [blueberries].",
+            "Blend the [blueberries] with milk.",
+            "Serve the [blueberries] with pancakes.",
+            "Keep the [blueberries] chilled."
+          ],
+          "variants": [
+            "Blueberries"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-14",
+          "en": "Raspberries",
+          "es": "Frambuesas",
+          "kind": "noun",
+          "block": 2,
+          "topic": "Fruta",
+          "examples": [
+            "Rinse the [raspberries] gently.",
+            "Add the [raspberries] to the dessert.",
+            "Mash the [raspberries].",
+            "Freeze the [raspberries].",
+            "Scatter the [raspberries] over the cake.",
+            "Serve the [raspberries] with yoghurt.",
+            "Blend the [raspberries] into a sauce.",
+            "Choose fresh [raspberries].",
+            "Drain the [raspberries] carefully.",
+            "Mix the [raspberries] into the porridge."
+          ],
+          "variants": [
+            "Raspberries"
+          ]
+        },
+        {
+          "id": "daily-2026-12-20-15",
+          "en": "Blackberries",
+          "es": "Moras de zarzamora",
+          "kind": "noun",
+          "block": 2,
+          "topic": "Fruta",
+          "examples": [
+            "Wash the [blackberries].",
+            "Pick the [blackberries] when ripe.",
+            "Add the [blackberries] to the crumble.",
+            "Freeze the [blackberries].",
+            "Mash the [blackberries] for jam.",
+            "Serve the [blackberries] with cream.",
+            "Drain the [blackberries].",
+            "Blend the [blackberries] into a smoothie.",
+            "Scatter the [blackberries] over the yoghurt.",
+            "Keep the [blackberries] in the fridge."
+          ],
+          "variants": [
+            "Blackberries"
+          ]
+        }
+      ]
     }
   ],
   "supplementary": [
