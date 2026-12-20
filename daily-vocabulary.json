@@ -1037,6 +1037,30 @@
             "They sell [unripe fruit] here.",
             "We need some [unripe fruit] for the recipe."
           ]
+        },
+        {
+          "id": "daily-2026-12-20-fruit-11",
+          "en": "Cranberry",
+          "es": "Arándano rojo",
+          "kind": "noun",
+          "block": 2,
+          "topic": "Fruta",
+          "variants": [
+            "Cranberry",
+            "Cranberries"
+          ],
+          "examples": [
+            "Add some dried [cranberries] to the salad.",
+            "This sauce contains [cranberries].",
+            "A [cranberry] has a tart flavour.",
+            "Mix the [cranberries] into the batter.",
+            "I bought some fresh [cranberries].",
+            "Drink some [cranberry] juice.",
+            "Freeze the [cranberries] for later.",
+            "Scatter the [cranberries] over the porridge.",
+            "Cook the [cranberries] until they burst.",
+            "Add [cranberry] sauce to the sandwich."
+          ]
         }
       ]
     }
