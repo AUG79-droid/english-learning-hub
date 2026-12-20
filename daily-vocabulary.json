@@ -809,233 +809,233 @@
           ]
         },
         {
-          "id": "daily-2026-12-20-06",
-          "en": "Apple",
-          "es": "Manzana",
+          "id": "daily-2026-12-20-fruit-1",
+          "en": "Fig",
+          "es": "Higo",
           "kind": "noun",
           "block": 2,
           "topic": "Fruta",
-          "examples": [
-            "Slice the [apple].",
-            "Peel the [apple].",
-            "Grate the [apple] into the mixture.",
-            "Eat an [apple] after lunch.",
-            "Cut the [apple] into quarters.",
-            "Core the [apple].",
-            "Bake the [apple] with cinnamon.",
-            "Wash the [apple] first.",
-            "Dice the [apple] for the salad.",
-            "Choose a ripe [apple]."
-          ],
           "variants": [
-            "Apple"
+            "Fig"
+          ],
+          "examples": [
+            "Slice the [fig] in half.",
+            "Serve the [fig] with cheese.",
+            "I bought some [fig] at the market.",
+            "Do you like [fig]?",
+            "We have some [fig] at home.",
+            "I'd like to try some [fig].",
+            "Is there any [fig] left?",
+            "She prefers [fig].",
+            "They sell [fig] here.",
+            "We need some [fig] for the recipe."
           ]
         },
         {
-          "id": "daily-2026-12-20-07",
-          "en": "Pear",
-          "es": "Pera",
+          "id": "daily-2026-12-20-fruit-2",
+          "en": "Quince",
+          "es": "Membrillo",
           "kind": "noun",
           "block": 2,
           "topic": "Fruta",
-          "examples": [
-            "Peel the [pear].",
-            "Slice the [pear] thinly.",
-            "Poach the [pear] in water.",
-            "Cut the [pear] in half.",
-            "Choose a ripe [pear].",
-            "Dice the [pear] for breakfast.",
-            "Wash the [pear].",
-            "Serve the [pear] with yoghurt.",
-            "Remove the core of the [pear].",
-            "Bake the [pear] until soft."
-          ],
           "variants": [
-            "Pear"
+            "Quince"
+          ],
+          "examples": [
+            "Peel the [quince] before cooking.",
+            "Cook the [quince] until tender.",
+            "I bought some [quince] at the market.",
+            "Do you like [quince]?",
+            "We have some [quince] at home.",
+            "I'd like to try some [quince].",
+            "Is there any [quince] left?",
+            "She prefers [quince].",
+            "They sell [quince] here.",
+            "We need some [quince] for the recipe."
           ]
         },
         {
-          "id": "daily-2026-12-20-08",
-          "en": "Peach",
-          "es": "Melocotón",
+          "id": "daily-2026-12-20-fruit-3",
+          "en": "Persimmon",
+          "es": "Caqui",
           "kind": "noun",
           "block": 2,
           "topic": "Fruta",
-          "examples": [
-            "Slice the [peach].",
-            "Remove the stone from the [peach].",
-            "Choose a ripe [peach].",
-            "Peel the [peach] carefully.",
-            "Grill the [peach] halves.",
-            "Dice the [peach] for dessert.",
-            "Wash the [peach] first.",
-            "Add the [peach] to the smoothie.",
-            "Serve the [peach] with yoghurt.",
-            "Cut the [peach] into wedges."
-          ],
           "variants": [
-            "Peach"
+            "Persimmon"
+          ],
+          "examples": [
+            "Choose a ripe [persimmon].",
+            "Slice the [persimmon] for breakfast.",
+            "I bought some [persimmon] at the market.",
+            "Do you like [persimmon]?",
+            "We have some [persimmon] at home.",
+            "I'd like to try some [persimmon].",
+            "Is there any [persimmon] left?",
+            "She prefers [persimmon].",
+            "They sell [persimmon] here.",
+            "We need some [persimmon] for the recipe."
           ]
         },
         {
-          "id": "daily-2026-12-20-09",
-          "en": "Plum",
-          "es": "Ciruela",
+          "id": "daily-2026-12-20-fruit-4",
+          "en": "Pomegranate",
+          "es": "Granada",
           "kind": "noun",
           "block": 2,
           "topic": "Fruta",
-          "examples": [
-            "Wash the [plum].",
-            "Remove the stone from the [plum].",
-            "Slice the [plum] in half.",
-            "Choose a ripe [plum].",
-            "Bake the [plum] with cinnamon.",
-            "Dice the [plum] for the salad.",
-            "Add the [plum] to the compote.",
-            "Eat a [plum] as a snack.",
-            "Cut the [plum] into quarters.",
-            "Serve the [plum] with cream."
-          ],
           "variants": [
-            "Plum"
+            "Pomegranate"
+          ],
+          "examples": [
+            "Cut the [pomegranate] in half.",
+            "Remove the seeds from the [pomegranate].",
+            "I bought some [pomegranate] at the market.",
+            "Do you like [pomegranate]?",
+            "We have some [pomegranate] at home.",
+            "I'd like to try some [pomegranate].",
+            "Is there any [pomegranate] left?",
+            "She prefers [pomegranate].",
+            "They sell [pomegranate] here.",
+            "We need some [pomegranate] for the recipe."
           ]
         },
         {
-          "id": "daily-2026-12-20-10",
-          "en": "Apricot",
-          "es": "Albaricoque",
+          "id": "daily-2026-12-20-fruit-5",
+          "en": "Grapefruit",
+          "es": "Pomelo",
           "kind": "noun",
           "block": 2,
           "topic": "Fruta",
-          "examples": [
-            "Wash the [apricot].",
-            "Remove the stone from the [apricot].",
-            "Slice the [apricot] in half.",
-            "Choose a ripe [apricot].",
-            "Dice the [apricot] for breakfast.",
-            "Add the [apricot] to the cake.",
-            "Grill the [apricot] halves.",
-            "Eat an [apricot] as a snack.",
-            "Bake the [apricot] until soft.",
-            "Serve the [apricot] with yoghurt."
-          ],
           "variants": [
-            "Apricot"
+            "Grapefruit"
+          ],
+          "examples": [
+            "Cut the [grapefruit] in half.",
+            "Squeeze the [grapefruit] for juice.",
+            "I bought some [grapefruit] at the market.",
+            "Do you like [grapefruit]?",
+            "We have some [grapefruit] at home.",
+            "I'd like to try some [grapefruit].",
+            "Is there any [grapefruit] left?",
+            "She prefers [grapefruit].",
+            "They sell [grapefruit] here.",
+            "We need some [grapefruit] for the recipe."
           ]
         },
         {
-          "id": "daily-2026-12-20-11",
-          "en": "Grapes",
-          "es": "Uvas",
+          "id": "daily-2026-12-20-fruit-6",
+          "en": "Loquat",
+          "es": "Níspero",
           "kind": "noun",
           "block": 2,
           "topic": "Fruta",
-          "examples": [
-            "Wash the [grapes].",
-            "Freeze the [grapes] for a snack.",
-            "Add the [grapes] to the salad.",
-            "Cut the [grapes] in half.",
-            "Buy seedless [grapes].",
-            "Drain the [grapes] after washing.",
-            "Serve the [grapes] with cheese.",
-            "Pick the [grapes] off the stem.",
-            "Keep the [grapes] in the fridge.",
-            "Choose fresh [grapes]."
-          ],
           "variants": [
-            "Grapes"
+            "Loquat"
+          ],
+          "examples": [
+            "Remove the stones from the [loquat].",
+            "Peel the [loquat] before eating it.",
+            "I bought some [loquat] at the market.",
+            "Do you like [loquat]?",
+            "We have some [loquat] at home.",
+            "I'd like to try some [loquat].",
+            "Is there any [loquat] left?",
+            "She prefers [loquat].",
+            "They sell [loquat] here.",
+            "We need some [loquat] for the recipe."
           ]
         },
         {
-          "id": "daily-2026-12-20-12",
-          "en": "Strawberry",
-          "es": "Fresa",
+          "id": "daily-2026-12-20-fruit-7",
+          "en": "Custard apple",
+          "es": "Chirimoya",
           "kind": "noun",
           "block": 2,
           "topic": "Fruta",
-          "examples": [
-            "Wash the [strawberry].",
-            "Slice the [strawberry].",
-            "Remove the stem from the [strawberry].",
-            "Add a [strawberry] to the smoothie.",
-            "Choose a ripe [strawberry].",
-            "Dip the [strawberry] in chocolate.",
-            "Cut the [strawberry] in half.",
-            "Mash the [strawberry] with a fork.",
-            "Serve the [strawberry] with cream.",
-            "Decorate the cake with a [strawberry]."
-          ],
           "variants": [
-            "Strawberry"
+            "Custard apple"
+          ],
+          "examples": [
+            "Cut the [custard apple] open.",
+            "Remove the seeds from the [custard apple].",
+            "I bought some [custard apple] at the market.",
+            "Do you like [custard apple]?",
+            "We have some [custard apple] at home.",
+            "I'd like to try some [custard apple].",
+            "Is there any [custard apple] left?",
+            "She prefers [custard apple].",
+            "They sell [custard apple] here.",
+            "We need some [custard apple] for the recipe."
           ]
         },
         {
-          "id": "daily-2026-12-20-13",
-          "en": "Blueberries",
-          "es": "Arándanos azules",
+          "id": "daily-2026-12-20-fruit-8",
+          "en": "Nectarine",
+          "es": "Nectarina",
           "kind": "noun",
           "block": 2,
           "topic": "Fruta",
-          "examples": [
-            "Rinse the [blueberries].",
-            "Add the [blueberries] to the batter.",
-            "Freeze the [blueberries].",
-            "Scatter the [blueberries] over the porridge.",
-            "Mix the [blueberries] into the yoghurt.",
-            "Drain the [blueberries].",
-            "Buy fresh [blueberries].",
-            "Blend the [blueberries] with milk.",
-            "Serve the [blueberries] with pancakes.",
-            "Keep the [blueberries] chilled."
-          ],
           "variants": [
-            "Blueberries"
+            "Nectarine"
+          ],
+          "examples": [
+            "Slice the [nectarine] into wedges.",
+            "Remove the stone from the [nectarine].",
+            "I bought some [nectarine] at the market.",
+            "Do you like [nectarine]?",
+            "We have some [nectarine] at home.",
+            "I'd like to try some [nectarine].",
+            "Is there any [nectarine] left?",
+            "She prefers [nectarine].",
+            "They sell [nectarine] here.",
+            "We need some [nectarine] for the recipe."
           ]
         },
         {
-          "id": "daily-2026-12-20-14",
-          "en": "Raspberries",
-          "es": "Frambuesas",
+          "id": "daily-2026-12-20-fruit-9",
+          "en": "Ripe fruit",
+          "es": "Fruta madura",
           "kind": "noun",
           "block": 2,
           "topic": "Fruta",
-          "examples": [
-            "Rinse the [raspberries] gently.",
-            "Add the [raspberries] to the dessert.",
-            "Mash the [raspberries].",
-            "Freeze the [raspberries].",
-            "Scatter the [raspberries] over the cake.",
-            "Serve the [raspberries] with yoghurt.",
-            "Blend the [raspberries] into a sauce.",
-            "Choose fresh [raspberries].",
-            "Drain the [raspberries] carefully.",
-            "Mix the [raspberries] into the porridge."
-          ],
           "variants": [
-            "Raspberries"
+            "Ripe fruit"
+          ],
+          "examples": [
+            "Choose [ripe fruit] for the smoothie.",
+            "Use [ripe fruit] to make jam.",
+            "I bought some [ripe fruit] at the market.",
+            "Do you like [ripe fruit]?",
+            "We have some [ripe fruit] at home.",
+            "I'd like to try some [ripe fruit].",
+            "Is there any [ripe fruit] left?",
+            "She prefers [ripe fruit].",
+            "They sell [ripe fruit] here.",
+            "We need some [ripe fruit] for the recipe."
           ]
         },
         {
-          "id": "daily-2026-12-20-15",
-          "en": "Blackberries",
-          "es": "Moras de zarzamora",
+          "id": "daily-2026-12-20-fruit-10",
+          "en": "Unripe fruit",
+          "es": "Fruta verde o sin madurar",
           "kind": "noun",
           "block": 2,
           "topic": "Fruta",
-          "examples": [
-            "Wash the [blackberries].",
-            "Pick the [blackberries] when ripe.",
-            "Add the [blackberries] to the crumble.",
-            "Freeze the [blackberries].",
-            "Mash the [blackberries] for jam.",
-            "Serve the [blackberries] with cream.",
-            "Drain the [blackberries].",
-            "Blend the [blackberries] into a smoothie.",
-            "Scatter the [blackberries] over the yoghurt.",
-            "Keep the [blackberries] in the fridge."
-          ],
           "variants": [
-            "Blackberries"
+            "Unripe fruit"
+          ],
+          "examples": [
+            "Avoid buying [unripe fruit] for tonight.",
+            "Leave the [unripe fruit] at room temperature.",
+            "I bought some [unripe fruit] at the market.",
+            "Do you like [unripe fruit]?",
+            "We have some [unripe fruit] at home.",
+            "I'd like to try some [unripe fruit].",
+            "Is there any [unripe fruit] left?",
+            "She prefers [unripe fruit].",
+            "They sell [unripe fruit] here.",
+            "We need some [unripe fruit] for the recipe."
           ]
         }
       ]
