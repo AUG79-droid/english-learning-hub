@@ -36,6 +36,7 @@ function mergeDaily(data){
     return false;
   });
   if(migrated)save();
+  const retiredFruitIds=new Set(["daily-2026-12-20-06","daily-2026-12-20-07","daily-2026-12-20-08","daily-2026-12-20-09","daily-2026-12-20-10","daily-2026-12-20-11","daily-2026-12-20-12","daily-2026-12-20-13","daily-2026-12-20-14","daily-2026-12-20-15"]);state.added=state.added.filter(x=>!retiredFruitIds.has(x.id));if(session?.queue)session.queue=session.queue.filter(q=>!retiredFruitIds.has(q.id));if(session?.ids)session.ids=session.ids.filter(id=>!retiredFruitIds.has(id));save();
   const existing=new Map(items().map(x=>[key(x.en),x])), ids=new Set(items().map(x=>x.id)), newItems=[];
   for(const batch of data.batches){
     if(!/^\d{4}-\d{2}-\d{2}$/.test(batch.date)||!Array.isArray(batch.items))throw Error('Sesión no válida');
