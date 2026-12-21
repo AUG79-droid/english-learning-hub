@@ -1086,6 +1086,374 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "id": "daily-2026-12-21-01",
+          "en": "To be fair",
+          "es": "Siendo justos / para ser justos",
+          "examples": [
+            "[To be fair], the team had very little time to prepare.",
+            "[To be fair], you did tell me that the shop closed early.",
+            "[To be fair], the first version of the process was difficult to follow.",
+            "[To be fair], this recipe is easier than it looks.",
+            "[To be fair], we need more evidence before deciding.",
+            "[To be fair], she has already fixed most of the problem.",
+            "[To be fair], I would have forgotten that appointment too.",
+            "[To be fair], the deadline was changed at the last minute.",
+            "[To be fair], the flat is smaller than it appeared online.",
+            "[To be fair], both options have some advantages."
+          ],
+          "variants": [
+            "To be fair"
+          ],
+          "block": 1,
+          "topic": "Fluidez y naturalidad",
+          "kind": "chunk"
+        },
+        {
+          "id": "daily-2026-12-21-02",
+          "en": "Mind you",
+          "es": "Eso sí / aunque hay que decir que",
+          "examples": [
+            "[Mind you], the supplier has not confirmed the date yet.",
+            "[Mind you], it was much cheaper than the other one.",
+            "[Mind you], the instructions were not very clear.",
+            "[Mind you], I have never tried cooking it myself.",
+            "[Mind you], it might rain later.",
+            "[Mind you], she did warn us about the delay.",
+            "[Mind you], the new app is still being tested.",
+            "[Mind you], that coat is far too warm for today.",
+            "[Mind you], the meeting only lasted twenty minutes.",
+            "[Mind you], I can see why they chose that option."
+          ],
+          "variants": [
+            "Mind you"
+          ],
+          "block": 1,
+          "topic": "Fluidez y naturalidad",
+          "kind": "chunk"
+        },
+        {
+          "id": "daily-2026-12-21-03",
+          "en": "To bring up",
+          "es": "Sacar un tema / mencionar",
+          "examples": [
+            "She [brought up] the missing evidence during the review.",
+            "Could you [bring up] the timing issue at the meeting?",
+            "I did not want to [bring up] the cost while everyone was busy.",
+            "He [brings up] the same question every week.",
+            "Why did you [bring up] that old disagreement at dinner?",
+            "Please [bring up] any concerns before we finish.",
+            "The manager [brought up] a useful example from another team.",
+            "I will [bring up] the warranty when I call the shop.",
+            "She avoided [bringing up] the problem until she had more facts.",
+            "Nobody [brought up] the broken washing machine this morning."
+          ],
+          "variants": [
+            "bring up",
+            "brings up",
+            "brought up",
+            "bringing up"
+          ],
+          "block": 1,
+          "topic": "Fluidez y naturalidad",
+          "kind": "phrasal"
+        },
+        {
+          "id": "daily-2026-12-21-04",
+          "en": "To cope with",
+          "es": "Afrontar / arreglárselas con",
+          "examples": [
+            "We need to [cope with] a very tight timetable.",
+            "She is learning to [cope with] the new software.",
+            "I cannot [cope with] another unexpected meeting today.",
+            "How do you [cope with] so much noise at home?",
+            "This bag is designed to [cope with] heavy use.",
+            "They [coped with] the disruption surprisingly well.",
+            "It helps to plan ahead when you are [coping with] several tasks.",
+            "Can the process [cope with] a sudden increase in demand?",
+            "I am still [coping with] the backlog from last week.",
+            "She has learned to [cope with] difficult customers calmly."
+          ],
+          "variants": [
+            "cope with",
+            "copes with",
+            "coped with",
+            "coping with"
+          ],
+          "block": 1,
+          "topic": "Fluidez y naturalidad",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-05",
+          "en": "Practical",
+          "es": "Práctico/a; que funciona en la realidad",
+          "examples": [
+            "That sounds like a [practical] solution for a small team.",
+            "We need a [practical] way to store the documents.",
+            "These boots are warm and [practical] for wet weather.",
+            "Her advice was simple but very [practical].",
+            "Is there a [practical] alternative to travelling twice?",
+            "The new layout makes the kitchen more [practical].",
+            "Try to keep the plan [practical] and easy to follow.",
+            "A backpack is more [practical] than a handbag for a long walk.",
+            "They chose the most [practical] option, not the most expensive one.",
+            "This is a [practical] skill that improves with practice."
+          ],
+          "variants": [
+            "practical"
+          ],
+          "block": 1,
+          "topic": "Fluidez y naturalidad",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-06",
+          "en": "Fridge",
+          "es": "Nevera; frigorífico",
+          "examples": [
+            "Put the oat milk back in the [fridge].",
+            "There is some soup in the [fridge] for lunch.",
+            "Keep the medicine in the [fridge] if the label says so.",
+            "The [fridge] door was not closed properly.",
+            "I need to clean the shelves in the [fridge].",
+            "Do these berries need to go in the [fridge]?",
+            "The [fridge] is nearly empty after the weekend.",
+            "Leave the tofu in the [fridge] until you are ready to cook it.",
+            "We found the receipt on top of the [fridge].",
+            "Check the [fridge] before you buy more vegetables."
+          ],
+          "variants": [
+            "fridge",
+            "refrigerator"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-07",
+          "en": "Freezer",
+          "es": "Congelador",
+          "examples": [
+            "Put the extra bread in the [freezer].",
+            "I always keep frozen peas in the [freezer].",
+            "How long has this been in the [freezer]?",
+            "The [freezer] is full of homemade meals.",
+            "Do not leave the [freezer] door open for too long.",
+            "We need to defrost the [freezer] this month.",
+            "I found a bag of berries at the back of the [freezer].",
+            "Label food before you put it in the [freezer].",
+            "The ice cream melted because the [freezer] stopped working.",
+            "Make some room in the [freezer] for the leftovers."
+          ],
+          "variants": [
+            "freezer"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-08",
+          "en": "Leftovers",
+          "es": "Restos de comida; sobras",
+          "examples": [
+            "We can have the [leftovers] for lunch tomorrow.",
+            "Store the [leftovers] in a clean container.",
+            "These [leftovers] will be enough for two people.",
+            "Do not leave [leftovers] on the worktop all night.",
+            "I made fried rice with yesterday's [leftovers].",
+            "How long can we keep the [leftovers] in the fridge?",
+            "Take the [leftovers] to work if you do not want to cook.",
+            "The dog was very interested in the [leftovers].",
+            "Freeze the [leftovers] if you will not eat them soon.",
+            "There are hardly any [leftovers] after a family dinner."
+          ],
+          "variants": [
+            "leftovers"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-09",
+          "en": "Airtight container",
+          "es": "Recipiente hermético",
+          "examples": [
+            "Keep the nuts in an [airtight container].",
+            "An [airtight container] keeps biscuits fresh for longer.",
+            "Put the chopped vegetables in an [airtight container].",
+            "I packed the salad in an [airtight container] for work.",
+            "Use an [airtight container] rather than a loose bag.",
+            "The rice will last longer in an [airtight container].",
+            "This [airtight container] is too small for the soup.",
+            "Wash the [airtight container] before using it again.",
+            "Store the coffee in an [airtight container] away from heat.",
+            "I need another [airtight container] for the leftovers."
+          ],
+          "variants": [
+            "airtight container",
+            "an airtight container",
+            "airtight containers"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-10",
+          "en": "Lid",
+          "es": "Tapa",
+          "examples": [
+            "Put the [lid] on the pan while the rice cooks.",
+            "I cannot find the [lid] for this container.",
+            "Take the [lid] off carefully because the steam is hot.",
+            "The jar has a tight [lid].",
+            "Keep the [lid] on to stop the soup from splashing.",
+            "This [lid] does not fit the saucepan.",
+            "Rinse the [lid] before putting it in the cupboard.",
+            "The cat knocked the [lid] onto the floor.",
+            "Check that the [lid] is sealed before you carry it.",
+            "Leave the [lid] slightly open to let the food cool."
+          ],
+          "variants": [
+            "lid",
+            "lids"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-11",
+          "en": "Cling film",
+          "es": "Film transparente (EE. UU.: plastic wrap)",
+          "examples": [
+            "Cover the bowl with [cling film] before putting it in the fridge.",
+            "We have run out of [cling film].",
+            "Use [cling film] to wrap the cut avocado.",
+            "Do not put [cling film] directly on very hot food.",
+            "She covered the dough with [cling film].",
+            "I keep a roll of [cling film] in the kitchen drawer.",
+            "The [cling film] was difficult to tear neatly.",
+            "Use a reusable cover instead of [cling film] when you can.",
+            "Wrap the sandwich in [cling film] for the journey.",
+            "Is there any [cling film] left in the cupboard?"
+          ],
+          "variants": [
+            "cling film",
+            "plastic wrap"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-12",
+          "en": "Aluminium foil",
+          "es": "Papel de aluminio (EE. UU.: aluminum foil)",
+          "examples": [
+            "Wrap the potatoes in [aluminium foil] before baking them.",
+            "Cover the tray with [aluminium foil] to make cleaning easier.",
+            "We need more [aluminium foil] for the barbecue.",
+            "Do not use [aluminium foil] in the microwave.",
+            "She kept the vegetables warm under [aluminium foil].",
+            "Tear off a piece of [aluminium foil] for the packed lunch.",
+            "The [aluminium foil] tore when I tried to cover the dish.",
+            "Line the roasting tray with [aluminium foil].",
+            "Use [aluminium foil] to wrap the leftover pizza.",
+            "I bought a large roll of [aluminium foil] yesterday."
+          ],
+          "variants": [
+            "aluminium foil",
+            "aluminum foil"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-13",
+          "en": "To defrost",
+          "es": "Descongelar(se)",
+          "examples": [
+            "Take the soup out early so that it can [defrost].",
+            "Do not [defrost] meat at room temperature.",
+            "I need to [defrost] the freezer this weekend.",
+            "The berries have [defrosted], so use them now.",
+            "How long will the fish take to [defrost]?",
+            "Leave the bread to [defrost] on the kitchen counter.",
+            "The chicken is still [defrosting] in the fridge.",
+            "She [defrosted] a portion of stew for dinner.",
+            "Can I [defrost] this in the microwave?",
+            "Always [defrost] frozen food safely."
+          ],
+          "variants": [
+            "defrost",
+            "defrosted",
+            "defrosting"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-14",
+          "en": "To go off",
+          "es": "Ponerse malo/a; estropearse (comida)",
+          "examples": [
+            "Check the date because the milk may [go off] soon.",
+            "This yoghurt has [gone off], so do not eat it.",
+            "Food can [go off] quickly in a warm kitchen.",
+            "I think the mushrooms are [going off].",
+            "The cream [went off] before we used it.",
+            "Put the hummus in the fridge or it will [go off].",
+            "How can you tell whether an egg has [gone off]?",
+            "These leftovers might [go off] if we leave them out.",
+            "The fruit is [going off], so let us make a smoothie.",
+            "Do not buy more cheese if the old one is about to [go off]."
+          ],
+          "variants": [
+            "go off",
+            "goes off",
+            "went off",
+            "gone off",
+            "going off"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": "phrasal"
+        },
+        {
+          "id": "daily-2026-12-21-15",
+          "en": "Stale",
+          "es": "Pasado/a; duro/a por no estar fresco/a",
+          "examples": [
+            "The bread is [stale], but we can make breadcrumbs.",
+            "These biscuits have gone [stale] in the open packet.",
+            "Keep the cake covered so it does not become [stale].",
+            "I do not like [stale] cereal for breakfast.",
+            "The rolls were already [stale] by the evening.",
+            "Use [stale] bread to make croutons.",
+            "That loaf tastes [stale]; let us buy a fresh one.",
+            "An airtight container prevents crackers from going [stale].",
+            "The kitchen smelled of [stale] coffee this morning.",
+            "Do not throw away [stale] bread if you can reuse it."
+          ],
+          "variants": [
+            "stale"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        }
+      ]
     }
   ],
   "supplementary": [
