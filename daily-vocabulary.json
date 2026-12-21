@@ -1433,7 +1433,7 @@
         {
           "id": "daily-2026-12-21-15",
           "en": "Stale",
-          "es": "Pasado/a; duro/a por no estar fresco/a",
+          "es": "Que ha perdido su frescura: pan duro, galletas revenidas, bizcocho reseco (no necesariamente estropeado)",
           "examples": [
             "The bread is [stale], but we can make breadcrumbs.",
             "These biscuits have gone [stale] in the open packet.",
@@ -1448,6 +1448,126 @@
           ],
           "variants": [
             "stale"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-storage-1",
+          "en": "Fresh",
+          "es": "Fresco/a",
+          "examples": [
+            "Buy [fresh] bread every morning.",
+            "Keep the vegetables [fresh] in the fridge."
+          ],
+          "variants": [
+            "Fresh"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-storage-2",
+          "en": "Hard",
+          "es": "Duro/a",
+          "examples": [
+            "The bread has become [hard].",
+            "The biscuits are too [hard] to bite."
+          ],
+          "variants": [
+            "Hard"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-storage-3",
+          "en": "Soggy",
+          "es": "Reblandecido/a por la humedad",
+          "examples": [
+            "The chips are [soggy].",
+            "The bread gets [soggy] in the sauce."
+          ],
+          "variants": [
+            "Soggy"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-storage-4",
+          "en": "Mouldy",
+          "es": "Con moho",
+          "examples": [
+            "Throw away the [mouldy] bread.",
+            "These strawberries are [mouldy]."
+          ],
+          "variants": [
+            "Mouldy"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-storage-5",
+          "en": "Rotten",
+          "es": "Podrido/a",
+          "examples": [
+            "The apple is [rotten].",
+            "Remove the [rotten] vegetables."
+          ],
+          "variants": [
+            "Rotten"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-storage-6",
+          "en": "Rancid",
+          "es": "Rancio/a",
+          "examples": [
+            "The oil smells [rancid].",
+            "These nuts taste [rancid]."
+          ],
+          "variants": [
+            "Rancid"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-storage-7",
+          "en": "To go stale",
+          "es": "Perder la frescura; ponerse duro o revenirse",
+          "examples": [
+            "Bread can [go stale] overnight.",
+            "Keep the biscuits sealed so they do not [go stale]."
+          ],
+          "variants": [
+            "go stale"
+          ],
+          "block": 2,
+          "topic": "Food storage and leftovers",
+          "kind": ""
+        },
+        {
+          "id": "daily-2026-12-21-storage-8",
+          "en": "Breadcrumbs",
+          "es": "Pan rallado",
+          "examples": [
+            "Coat the chicken in [breadcrumbs].",
+            "Make [breadcrumbs] from stale bread."
+          ],
+          "variants": [
+            "Breadcrumbs"
           ],
           "block": 2,
           "topic": "Food storage and leftovers",
