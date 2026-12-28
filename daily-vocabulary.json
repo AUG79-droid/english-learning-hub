@@ -2413,6 +2413,335 @@
           "category": "supplementary",
           "date": "2026-12-28",
           "topic": "Salud"
+        },
+        {
+          "id": "extra-2026-12-28-health-1",
+          "en": "To sign someone off sick",
+          "es": "Dar la baja médica a alguien",
+          "examples": [
+            "My GP has [signed me off sick] for two weeks.",
+            "The doctor [signed her off sick] yesterday.",
+            "My GP might [sign me off sick].",
+            "The doctor [signed him off sick] for a month.",
+            "Can my GP [sign me off sick]?"
+          ],
+          "variants": [
+            "To sign someone off sick",
+            "signed me off sick",
+            "signed her off sick",
+            "sign me off sick",
+            "signed him off sick"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-2",
+          "en": "To be signed off sick",
+          "es": "Recibir la baja médica",
+          "examples": [
+            "I've been [signed off sick] for a week.",
+            "She was [signed off sick] yesterday.",
+            "He may be [signed off sick] tomorrow.",
+            "I've never been [signed off sick] before.",
+            "They were [signed off sick] after the accident."
+          ],
+          "variants": [
+            "To be signed off sick",
+            "signed off sick"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-3",
+          "en": "To be on sick leave",
+          "es": "Estar de baja médica",
+          "examples": [
+            "I've been [on sick leave] since Monday.",
+            "She's currently [on sick leave].",
+            "He was [on sick leave] last week.",
+            "I'll be [on sick leave] until Friday.",
+            "How long have you been [on sick leave]?"
+          ],
+          "variants": [
+            "To be on sick leave",
+            "on sick leave"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-4",
+          "en": "To be off sick",
+          "es": "Estar de baja por enfermedad",
+          "examples": [
+            "She's [off sick] today.",
+            "I've been [off sick] all week.",
+            "He was [off sick] yesterday.",
+            "Two colleagues are [off sick].",
+            "I might be [off sick] tomorrow."
+          ],
+          "variants": [
+            "To be off sick",
+            "off sick"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-5",
+          "en": "To extend someone's sick leave",
+          "es": "Prorrogar la baja médica",
+          "examples": [
+            "My doctor has [extended my sick leave].",
+            "The GP may [extend her sick leave].",
+            "They decided to [extend his sick leave].",
+            "Will the doctor [extend your sick leave]?",
+            "The GP had to [extend my sick leave]."
+          ],
+          "variants": [
+            "To extend someone's sick leave",
+            "extended my sick leave",
+            "extend her sick leave",
+            "extend his sick leave",
+            "extend your sick leave",
+            "extend my sick leave"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-6",
+          "en": "To declare someone fit for work",
+          "es": "Dar el alta médica laboral",
+          "examples": [
+            "My doctor has [declared me fit for work].",
+            "The GP [declared her fit for work].",
+            "The doctor may [declare him fit for work].",
+            "When will they [declare you fit for work]?",
+            "The specialist [declared him fit for work] yesterday."
+          ],
+          "variants": [
+            "To declare someone fit for work",
+            "declared me fit for work",
+            "declared her fit for work",
+            "declare him fit for work",
+            "declare you fit for work",
+            "declared him fit for work"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-7",
+          "en": "To be cleared to return to work",
+          "es": "Recibir autorización médica para reincorporarse",
+          "examples": [
+            "I've been [cleared to return to work].",
+            "She was [cleared to return to work] yesterday.",
+            "He hasn't been [cleared to return to work] yet.",
+            "I hope to be [cleared to return to work] soon.",
+            "Have you been [cleared to return to work]?"
+          ],
+          "variants": [
+            "To be cleared to return to work",
+            "cleared to return to work"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-8",
+          "en": "To return to work",
+          "es": "Reincorporarse al trabajo",
+          "examples": [
+            "I'm ready to [return to work].",
+            "She will [return to work] on Monday.",
+            "When can you [return to work]?",
+            "He hopes to [return to work] soon.",
+            "I wasn't able to [return to work] yesterday."
+          ],
+          "variants": [
+            "To return to work",
+            "return to work"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-9",
+          "en": "To discharge someone from hospital",
+          "es": "Dar el alta hospitalaria",
+          "examples": [
+            "They [discharged me from hospital] yesterday.",
+            "The doctors will [discharge her from hospital] tomorrow.",
+            "When will they [discharge him from hospital]?",
+            "They hope to [discharge me from hospital] soon.",
+            "The team [discharged him from hospital] on Friday."
+          ],
+          "variants": [
+            "To discharge someone from hospital",
+            "discharged me from hospital",
+            "discharge her from hospital",
+            "discharge him from hospital",
+            "discharge me from hospital",
+            "discharged him from hospital"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-10",
+          "en": "To be discharged from hospital",
+          "es": "Recibir el alta hospitalaria",
+          "examples": [
+            "I was [discharged from hospital] yesterday.",
+            "She's been [discharged from hospital].",
+            "He hopes to be [discharged from hospital] tomorrow.",
+            "When were you [discharged from hospital]?",
+            "I haven't been [discharged from hospital] yet."
+          ],
+          "variants": [
+            "To be discharged from hospital",
+            "discharged from hospital"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-11",
+          "en": "GP (General Practitioner)",
+          "es": "Médico de cabecera o de familia",
+          "examples": [
+            "My [GP] has signed me off sick.",
+            "I need to speak to my [GP].",
+            "My [GP] has referred me to a specialist.",
+            "The [GP] prescribed some medication.",
+            "Ask your [GP] for advice."
+          ],
+          "variants": [
+            "GP (General Practitioner)",
+            "GP"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-12",
+          "en": "GP appointment",
+          "es": "Cita con el médico de cabecera",
+          "examples": [
+            "I've booked a [GP appointment].",
+            "My [GP appointment] is tomorrow.",
+            "I need to cancel my [GP appointment].",
+            "Can I arrange a [GP appointment]?",
+            "I missed my [GP appointment]."
+          ],
+          "variants": [
+            "GP appointment",
+            "GP appointment"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-13",
+          "en": "GP surgery",
+          "es": "Consulta o centro del médico de cabecera",
+          "examples": [
+            "The [GP surgery] opens at eight.",
+            "Call the [GP surgery] tomorrow.",
+            "The [GP surgery] is near my house.",
+            "I went to the [GP surgery] this morning.",
+            "The [GP surgery] is closed today."
+          ],
+          "variants": [
+            "GP surgery",
+            "GP surgery"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-14",
+          "en": "To see your GP",
+          "es": "Ir al médico de cabecera",
+          "examples": [
+            "You should [see your GP].",
+            "I need to [see my GP].",
+            "She wants to [see her GP].",
+            "When did you last [see your GP]?",
+            "He is going to [see his GP]."
+          ],
+          "variants": [
+            "To see your GP",
+            "see your GP",
+            "see my GP",
+            "see her GP",
+            "see his GP"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-15",
+          "en": "To book an appointment with your GP",
+          "es": "Pedir cita con el médico de cabecera",
+          "examples": [
+            "I've [booked an appointment with my GP].",
+            "You should [book an appointment with your GP].",
+            "She needs to [book an appointment with her GP].",
+            "He has [booked an appointment with his GP].",
+            "I'll [book an appointment with my GP] tomorrow."
+          ],
+          "variants": [
+            "To book an appointment with your GP",
+            "booked an appointment with my GP",
+            "book an appointment with your GP",
+            "book an appointment with her GP",
+            "booked an appointment with his GP",
+            "book an appointment with my GP"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-health-16",
+          "en": "To refer someone to a specialist",
+          "es": "Derivar a alguien a un especialista",
+          "examples": [
+            "My GP has [referred me to a specialist].",
+            "The doctor may [refer her to a specialist].",
+            "They decided to [refer him to a specialist].",
+            "Can you [refer me to a specialist]?",
+            "My GP [referred me to a specialist] last week."
+          ],
+          "variants": [
+            "To refer someone to a specialist",
+            "referred me to a specialist",
+            "refer her to a specialist",
+            "refer him to a specialist",
+            "refer me to a specialist"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud y bajas médicas"
         }
       ]
     }
