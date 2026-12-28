@@ -2385,6 +2385,36 @@
           "date": "2026-12-18"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "note": "Vocabulario complementario",
+      "items": [
+        {
+          "id": "extra-2026-12-28-mri",
+          "en": "MRI scan",
+          "es": "Resonancia magnética",
+          "examples": [
+            "I need to have an [MRI scan].",
+            "I've had an [MRI scan].",
+            "I'm waiting for my [MRI] results.",
+            "The doctor has ordered an [MRI scan].",
+            "My appointment for an [MRI scan] is tomorrow.",
+            "Have you ever had an [MRI scan]?",
+            "The hospital booked an [MRI scan] for next week.",
+            "She had an [MRI scan] of her knee.",
+            "I was referred for an [MRI scan].",
+            "The [MRI scan] took about half an hour."
+          ],
+          "variants": [
+            "MRI scan",
+            "MRI"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Salud"
+        }
+      ]
     }
   ]
 }
