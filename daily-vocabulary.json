@@ -5136,6 +5136,86 @@
           "category": "supplementary",
           "date": "2026-12-28",
           "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-hosiery-1",
+          "en": "Suspender belt",
+          "es": "Liguero",
+          "examples": [
+            "She bought a [suspender belt] to wear with stockings.",
+            "A [suspender belt] holds stockings in place."
+          ],
+          "variants": [
+            "Suspender belt",
+            "suspender belt"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-hosiery-2",
+          "en": "Fishnet tights",
+          "es": "Pantis de rejilla",
+          "examples": [
+            "She wore [fishnet tights] with her boots.",
+            "These [fishnet tights] have a wide mesh pattern."
+          ],
+          "variants": [
+            "Fishnet tights",
+            "fishnet tights"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-hosiery-3",
+          "en": "Opaque tights",
+          "es": "Pantis tupidos",
+          "examples": [
+            "I wear [opaque tights] in winter.",
+            "These [opaque tights] completely cover my skin."
+          ],
+          "variants": [
+            "Opaque tights",
+            "opaque tights"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-hosiery-4",
+          "en": "Sheer tights",
+          "es": "Pantis transparentes",
+          "examples": [
+            "I bought a pair of [sheer tights].",
+            "These [sheer tights] are almost transparent."
+          ],
+          "variants": [
+            "Sheer tights",
+            "sheer tights"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-hosiery-5",
+          "en": "A ladder",
+          "es": "Una carrera en las medias",
+          "examples": [
+            "I've got [a ladder] in my tights.",
+            "I noticed [a ladder] in my stockings."
+          ],
+          "variants": [
+            "A ladder",
+            "a ladder"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
         }
       ]
     }
