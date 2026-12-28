@@ -2742,6 +2742,2400 @@
           "category": "supplementary",
           "date": "2026-12-28",
           "topic": "Salud y bajas médicas"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-1",
+          "en": "Cardigan",
+          "es": "Chaqueta de punto",
+          "examples": [
+            "I wore a [cardigan] over my blouse.",
+            "This woollen [cardigan] keeps me warm."
+          ],
+          "variants": [
+            "Cardigan",
+            "Cardigan",
+            "cardigan",
+            "cardigan"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-2",
+          "en": "Jumper",
+          "es": "Jersey",
+          "examples": [
+            "I bought a warm [jumper].",
+            "My [jumper] has shrunk in the wash."
+          ],
+          "variants": [
+            "Jumper",
+            "Jumper",
+            "jumper",
+            "jumper"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-3",
+          "en": "Sweatshirt",
+          "es": "Sudadera",
+          "examples": [
+            "I wore a grey [sweatshirt].",
+            "This [sweatshirt] is comfortable."
+          ],
+          "variants": [
+            "Sweatshirt",
+            "Sweatshirt",
+            "sweatshirt",
+            "sweatshirt"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-4",
+          "en": "Hoodie",
+          "es": "Sudadera con capucha",
+          "examples": [
+            "He pulled on a [hoodie].",
+            "My [hoodie] has a large pocket."
+          ],
+          "variants": [
+            "Hoodie",
+            "Hoodie",
+            "hoodie",
+            "hoodie"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-5",
+          "en": "Tank top",
+          "es": "Camiseta de tirantes (EE. UU.)",
+          "examples": [
+            "She wore a [tank top] at the gym.",
+            "I packed a [tank top] for the trip."
+          ],
+          "variants": [
+            "Tank top",
+            "Tank top",
+            "tank top",
+            "tank top"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-6",
+          "en": "Vest top",
+          "es": "Camiseta de tirantes",
+          "examples": [
+            "I wore a [vest top] under my shirt.",
+            "This cotton [vest top] is lightweight."
+          ],
+          "variants": [
+            "Vest top",
+            "Vest top",
+            "vest top",
+            "vest top"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-7",
+          "en": "Blouse",
+          "es": "Blusa",
+          "examples": [
+            "She wore a silk [blouse].",
+            "This [blouse] needs ironing."
+          ],
+          "variants": [
+            "Blouse",
+            "Blouse",
+            "blouse",
+            "blouse"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-8",
+          "en": "Waistcoat",
+          "es": "Chaleco de vestir",
+          "examples": [
+            "He wore a [waistcoat] with his suit.",
+            "The [waistcoat] has five buttons."
+          ],
+          "variants": [
+            "Waistcoat",
+            "Waistcoat",
+            "waistcoat",
+            "waistcoat"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-9",
+          "en": "Gilet",
+          "es": "Chaleco de abrigo",
+          "examples": [
+            "I wore a padded [gilet].",
+            "This [gilet] keeps my body warm."
+          ],
+          "variants": [
+            "Gilet",
+            "Gilet",
+            "gilet",
+            "gilet"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-10",
+          "en": "Blazer",
+          "es": "Americana",
+          "examples": [
+            "She wore a navy [blazer].",
+            "This [blazer] goes with my trousers."
+          ],
+          "variants": [
+            "Blazer",
+            "Blazer",
+            "blazer",
+            "blazer"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-11",
+          "en": "Trench coat",
+          "es": "Gabardina",
+          "examples": [
+            "I wore a [trench coat] in the rain.",
+            "Her beige [trench coat] is elegant."
+          ],
+          "variants": [
+            "Trench coat",
+            "Trench coat",
+            "trench coat",
+            "trench coat"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-12",
+          "en": "Raincoat",
+          "es": "Impermeable",
+          "examples": [
+            "Take your [raincoat] with you.",
+            "My [raincoat] has a hood."
+          ],
+          "variants": [
+            "Raincoat",
+            "Raincoat",
+            "raincoat",
+            "raincoat"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-13",
+          "en": "Fleece",
+          "es": "Forro polar",
+          "examples": [
+            "I packed a warm [fleece].",
+            "This [fleece] dries quickly."
+          ],
+          "variants": [
+            "Fleece",
+            "Fleece",
+            "fleece",
+            "fleece"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-14",
+          "en": "Puffer jacket",
+          "es": "Chaqueta acolchada",
+          "examples": [
+            "I need a [puffer jacket] for winter.",
+            "Her [puffer jacket] is very warm."
+          ],
+          "variants": [
+            "Puffer jacket",
+            "Puffer jacket",
+            "puffer jacket",
+            "puffer jacket"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-15",
+          "en": "Dungarees",
+          "es": "Peto",
+          "examples": [
+            "She wore denim [dungarees].",
+            "These [dungarees] have adjustable straps."
+          ],
+          "variants": [
+            "Dungarees",
+            "Dungarees",
+            "dungarees",
+            "dungarees"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-16",
+          "en": "Jumpsuit",
+          "es": "Mono",
+          "examples": [
+            "I bought a black [jumpsuit].",
+            "This [jumpsuit] is easy to wear."
+          ],
+          "variants": [
+            "Jumpsuit",
+            "Jumpsuit",
+            "jumpsuit",
+            "jumpsuit"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-17",
+          "en": "Tracksuit",
+          "es": "Chándal",
+          "examples": [
+            "He wore a [tracksuit] to training.",
+            "My [tracksuit] is comfortable."
+          ],
+          "variants": [
+            "Tracksuit",
+            "Tracksuit",
+            "tracksuit",
+            "tracksuit"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-18",
+          "en": "Leggings",
+          "es": "Mallas",
+          "examples": [
+            "I wear [leggings] to the gym.",
+            "These [leggings] are stretchy."
+          ],
+          "variants": [
+            "Leggings",
+            "Leggings",
+            "leggings",
+            "leggings"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-19",
+          "en": "Dressing gown",
+          "es": "Bata de casa",
+          "examples": [
+            "I put on my [dressing gown] after showering.",
+            "My [dressing gown] is soft."
+          ],
+          "variants": [
+            "Dressing gown",
+            "Dressing gown",
+            "dressing gown",
+            "dressing gown"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-20",
+          "en": "Nightdress",
+          "es": "Camisón",
+          "examples": [
+            "She packed a cotton [nightdress].",
+            "This [nightdress] is comfortable."
+          ],
+          "variants": [
+            "Nightdress",
+            "Nightdress",
+            "nightdress",
+            "nightdress"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-21",
+          "en": "Knickers",
+          "es": "Bragas",
+          "examples": [
+            "I packed some clean [knickers].",
+            "These [knickers] are made of cotton."
+          ],
+          "variants": [
+            "Knickers",
+            "Knickers",
+            "knickers",
+            "knickers"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-22",
+          "en": "Bra",
+          "es": "Sujetador",
+          "examples": [
+            "This [bra] is too tight.",
+            "I need a new [bra]."
+          ],
+          "variants": [
+            "Bra",
+            "Bra",
+            "bra",
+            "bra"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-23",
+          "en": "Briefs",
+          "es": "Calzoncillos tipo slip",
+          "examples": [
+            "He packed clean [briefs].",
+            "These cotton [briefs] are comfortable."
+          ],
+          "variants": [
+            "Briefs",
+            "Briefs",
+            "briefs",
+            "briefs"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-24",
+          "en": "Boxer shorts",
+          "es": "Calzoncillos bóxer",
+          "examples": [
+            "He bought some [boxer shorts].",
+            "These [boxer shorts] are loose."
+          ],
+          "variants": [
+            "Boxer shorts",
+            "Boxer shorts",
+            "boxer shorts",
+            "boxer shorts"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-25",
+          "en": "Tights",
+          "es": "Pantys",
+          "examples": [
+            "I wore black [tights] with my skirt.",
+            "My [tights] have a hole in them."
+          ],
+          "variants": [
+            "Tights",
+            "Tights",
+            "tights",
+            "tights"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-26",
+          "en": "Stockings",
+          "es": "Medias",
+          "examples": [
+            "She wore silk [stockings].",
+            "These [stockings] reach above the knee."
+          ],
+          "variants": [
+            "Stockings",
+            "Stockings",
+            "stockings",
+            "stockings"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-27",
+          "en": "Ankle socks",
+          "es": "Calcetines tobilleros",
+          "examples": [
+            "I wear [ankle socks] with trainers.",
+            "These [ankle socks] are too small."
+          ],
+          "variants": [
+            "Ankle socks",
+            "Ankle socks",
+            "ankle socks",
+            "ankle socks"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-28",
+          "en": "Slippers",
+          "es": "Zapatillas de casa",
+          "examples": [
+            "I put on my [slippers] at home.",
+            "My [slippers] are warm."
+          ],
+          "variants": [
+            "Slippers",
+            "Slippers",
+            "slippers",
+            "slippers"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-29",
+          "en": "Trainers",
+          "es": "Zapatillas deportivas",
+          "examples": [
+            "I bought running [trainers].",
+            "These [trainers] are comfortable."
+          ],
+          "variants": [
+            "Trainers",
+            "Trainers",
+            "trainers",
+            "trainers"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-30",
+          "en": "Flip-flops",
+          "es": "Chanclas",
+          "examples": [
+            "I wore [flip-flops] at the beach.",
+            "Pack your [flip-flops] for the pool."
+          ],
+          "variants": [
+            "Flip-flops",
+            "Flip-flops",
+            "flip-flops",
+            "flip-flops"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-31",
+          "en": "Wellies",
+          "es": "Botas de agua",
+          "examples": [
+            "Wear your [wellies] in the mud.",
+            "My [wellies] are waterproof."
+          ],
+          "variants": [
+            "Wellies",
+            "Wellies",
+            "wellies",
+            "wellies"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-32",
+          "en": "Beanie",
+          "es": "Gorro de punto",
+          "examples": [
+            "I wore a [beanie] in winter.",
+            "This [beanie] covers my ears."
+          ],
+          "variants": [
+            "Beanie",
+            "Beanie",
+            "beanie",
+            "beanie"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-33",
+          "en": "Mittens",
+          "es": "Manoplas",
+          "examples": [
+            "The child wore woollen [mittens].",
+            "My [mittens] keep my hands warm."
+          ],
+          "variants": [
+            "Mittens",
+            "Mittens",
+            "mittens",
+            "mittens"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-34",
+          "en": "Braces",
+          "es": "Tirantes de pantalón",
+          "examples": [
+            "He wore [braces] instead of a belt.",
+            "His [braces] are adjustable."
+          ],
+          "variants": [
+            "Braces",
+            "Braces",
+            "braces",
+            "braces"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-35",
+          "en": "Buckle",
+          "es": "Hebilla",
+          "examples": [
+            "The belt [buckle] is broken.",
+            "Fasten the [buckle] securely."
+          ],
+          "variants": [
+            "Buckle",
+            "Buckle",
+            "buckle",
+            "buckle"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-36",
+          "en": "Shoelaces",
+          "es": "Cordones",
+          "examples": [
+            "Tie your [shoelaces] before running.",
+            "My [shoelaces] keep coming undone."
+          ],
+          "variants": [
+            "Shoelaces",
+            "Shoelaces",
+            "shoelaces",
+            "shoelaces"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-37",
+          "en": "Insole",
+          "es": "Plantilla",
+          "examples": [
+            "I replaced the [insole] in my shoe.",
+            "This [insole] provides extra support."
+          ],
+          "variants": [
+            "Insole",
+            "Insole",
+            "insole",
+            "insole"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-38",
+          "en": "Sole",
+          "es": "Suela",
+          "examples": [
+            "The [sole] of my shoe is worn.",
+            "This boot has a thick [sole]."
+          ],
+          "variants": [
+            "Sole",
+            "Sole",
+            "sole",
+            "sole"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-39",
+          "en": "Collar",
+          "es": "Cuello",
+          "examples": [
+            "The shirt [collar] is dirty.",
+            "Turn down your [collar]."
+          ],
+          "variants": [
+            "Collar",
+            "Collar",
+            "collar",
+            "collar"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-40",
+          "en": "Cuff",
+          "es": "Puño",
+          "examples": [
+            "The [cuff] of my shirt is stained.",
+            "Undo the button on the [cuff]."
+          ],
+          "variants": [
+            "Cuff",
+            "Cuff",
+            "cuff",
+            "cuff"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-41",
+          "en": "Sleeve",
+          "es": "Manga",
+          "examples": [
+            "The [sleeve] is too long.",
+            "There is a hole in my [sleeve]."
+          ],
+          "variants": [
+            "Sleeve",
+            "Sleeve",
+            "sleeve",
+            "sleeve"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-42",
+          "en": "Buttonhole",
+          "es": "Ojal",
+          "examples": [
+            "The button won't fit through the [buttonhole].",
+            "This [buttonhole] needs repairing."
+          ],
+          "variants": [
+            "Buttonhole",
+            "Buttonhole",
+            "buttonhole",
+            "buttonhole"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-43",
+          "en": "Waistband",
+          "es": "Cinturilla",
+          "examples": [
+            "The [waistband] is too tight.",
+            "These trousers have an elastic [waistband]."
+          ],
+          "variants": [
+            "Waistband",
+            "Waistband",
+            "waistband",
+            "waistband"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-44",
+          "en": "Belt loop",
+          "es": "Trabilla",
+          "examples": [
+            "A [belt loop] has torn off my jeans.",
+            "Thread the belt through each [belt loop]."
+          ],
+          "variants": [
+            "Belt loop",
+            "Belt loop",
+            "belt loop",
+            "belt loop"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-45",
+          "en": "Zip",
+          "es": "Cremallera",
+          "examples": [
+            "The [zip] keeps getting stuck.",
+            "My jacket has a broken [zip]."
+          ],
+          "variants": [
+            "Zip",
+            "Zip",
+            "zip",
+            "zip"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-46",
+          "en": "Hem",
+          "es": "Dobladillo",
+          "examples": [
+            "The [hem] of my skirt is uneven.",
+            "I need to shorten the [hem]."
+          ],
+          "variants": [
+            "Hem",
+            "Hem",
+            "hem",
+            "hem"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-47",
+          "en": "Fly",
+          "es": "Bragueta",
+          "examples": [
+            "Your [fly] is undone.",
+            "These jeans have a button [fly]."
+          ],
+          "variants": [
+            "Fly",
+            "Fly",
+            "fly",
+            "fly"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-48",
+          "en": "Lapel",
+          "es": "Solapa",
+          "examples": [
+            "He pinned a badge to his [lapel].",
+            "The jacket has a wide [lapel]."
+          ],
+          "variants": [
+            "Lapel",
+            "Lapel",
+            "lapel",
+            "lapel"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-49",
+          "en": "Lining",
+          "es": "Forro",
+          "examples": [
+            "The coat has a silk [lining].",
+            "The [lining] of my jacket is torn."
+          ],
+          "variants": [
+            "Lining",
+            "Lining",
+            "lining",
+            "lining"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-50",
+          "en": "Seam",
+          "es": "Costura",
+          "examples": [
+            "The [seam] has split.",
+            "Check the [seam] under the arm."
+          ],
+          "variants": [
+            "Seam",
+            "Seam",
+            "seam",
+            "seam"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-51",
+          "en": "Stitch",
+          "es": "Puntada",
+          "examples": [
+            "A [stitch] has come loose.",
+            "Make a small [stitch] with the needle."
+          ],
+          "variants": [
+            "Stitch",
+            "Stitch",
+            "stitch",
+            "stitch"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-52",
+          "en": "Cotton",
+          "es": "Algodón",
+          "examples": [
+            "This shirt is made of [cotton].",
+            "I prefer [cotton] in summer."
+          ],
+          "variants": [
+            "Cotton",
+            "Cotton",
+            "cotton",
+            "cotton"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-53",
+          "en": "Linen",
+          "es": "Lino",
+          "examples": [
+            "These trousers are made of [linen].",
+            "[linen] creases easily."
+          ],
+          "variants": [
+            "Linen",
+            "Linen",
+            "linen",
+            "linen"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-54",
+          "en": "Wool",
+          "es": "Lana",
+          "examples": [
+            "My jumper is made of [wool].",
+            "[wool] keeps you warm."
+          ],
+          "variants": [
+            "Wool",
+            "Wool",
+            "wool",
+            "wool"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-55",
+          "en": "Silk",
+          "es": "Seda",
+          "examples": [
+            "She wore a scarf made of [silk].",
+            "[silk] feels smooth."
+          ],
+          "variants": [
+            "Silk",
+            "Silk",
+            "silk",
+            "silk"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-56",
+          "en": "Velvet",
+          "es": "Terciopelo",
+          "examples": [
+            "The dress is made of [velvet].",
+            "[velvet] has a soft pile."
+          ],
+          "variants": [
+            "Velvet",
+            "Velvet",
+            "velvet",
+            "velvet"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-57",
+          "en": "Corduroy",
+          "es": "Pana",
+          "examples": [
+            "He wore [corduroy] trousers.",
+            "[corduroy] has raised ridges."
+          ],
+          "variants": [
+            "Corduroy",
+            "Corduroy",
+            "corduroy",
+            "corduroy"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-58",
+          "en": "Denim",
+          "es": "Tejido vaquero",
+          "examples": [
+            "My jacket is made of [denim].",
+            "[denim] is a durable fabric."
+          ],
+          "variants": [
+            "Denim",
+            "Denim",
+            "denim",
+            "denim"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-59",
+          "en": "Suede",
+          "es": "Ante",
+          "examples": [
+            "These boots are made of [suede].",
+            "Don't get [suede] wet."
+          ],
+          "variants": [
+            "Suede",
+            "Suede",
+            "suede",
+            "suede"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-60",
+          "en": "Lace",
+          "es": "Encaje",
+          "examples": [
+            "The dress has a [lace] trim.",
+            "She wore a [lace] blouse."
+          ],
+          "variants": [
+            "Lace",
+            "Lace",
+            "lace",
+            "lace"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-61",
+          "en": "Leather",
+          "es": "Cuero",
+          "examples": [
+            "I bought a [leather] belt.",
+            "These boots are made of [leather]."
+          ],
+          "variants": [
+            "Leather",
+            "Leather",
+            "leather",
+            "leather"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-62",
+          "en": "Faux leather",
+          "es": "Cuero sintético",
+          "examples": [
+            "This bag is made of [faux leather].",
+            "I prefer [faux leather] to animal leather."
+          ],
+          "variants": [
+            "Faux leather",
+            "Faux leather",
+            "faux leather",
+            "faux leather"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-63",
+          "en": "Mesh",
+          "es": "Tejido de rejilla",
+          "examples": [
+            "The trainers have a [mesh] upper.",
+            "[mesh] allows air to circulate."
+          ],
+          "variants": [
+            "Mesh",
+            "Mesh",
+            "mesh",
+            "mesh"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-64",
+          "en": "Striped",
+          "es": "De rayas",
+          "examples": [
+            "He wore a [striped] shirt.",
+            "I bought a [striped] jumper."
+          ],
+          "variants": [
+            "Striped",
+            "Striped",
+            "striped",
+            "striped"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-65",
+          "en": "Checked",
+          "es": "De cuadros",
+          "examples": [
+            "She wore a [checked] skirt.",
+            "This [checked] shirt is made of cotton."
+          ],
+          "variants": [
+            "Checked",
+            "Checked",
+            "checked",
+            "checked"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-66",
+          "en": "Polka-dot",
+          "es": "De lunares",
+          "examples": [
+            "She wore a [polka-dot] dress.",
+            "I bought a [polka-dot] scarf."
+          ],
+          "variants": [
+            "Polka-dot",
+            "Polka-dot",
+            "polka-dot",
+            "polka-dot"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-67",
+          "en": "Floral",
+          "es": "De flores",
+          "examples": [
+            "She wore a [floral] blouse.",
+            "This dress has a [floral] pattern."
+          ],
+          "variants": [
+            "Floral",
+            "Floral",
+            "floral",
+            "floral"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-68",
+          "en": "Plain",
+          "es": "Liso",
+          "examples": [
+            "I prefer a [plain] white shirt.",
+            "Choose a [plain] fabric without a pattern."
+          ],
+          "variants": [
+            "Plain",
+            "Plain",
+            "plain",
+            "plain"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-69",
+          "en": "Ribbed",
+          "es": "De canalé",
+          "examples": [
+            "I bought a [ribbed] jumper.",
+            "These socks are [ribbed]."
+          ],
+          "variants": [
+            "Ribbed",
+            "Ribbed",
+            "ribbed",
+            "ribbed"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-70",
+          "en": "Sheer",
+          "es": "Semitransparente",
+          "examples": [
+            "The blouse is made of [sheer] fabric.",
+            "This [sheer] material lets light through."
+          ],
+          "variants": [
+            "Sheer",
+            "Sheer",
+            "sheer",
+            "sheer"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-71",
+          "en": "Stretchy",
+          "es": "Elástico",
+          "examples": [
+            "These leggings are very [stretchy].",
+            "I prefer [stretchy] fabric for exercise."
+          ],
+          "variants": [
+            "Stretchy",
+            "Stretchy",
+            "stretchy",
+            "stretchy"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-72",
+          "en": "Tight",
+          "es": "Apretado",
+          "examples": [
+            "These jeans are too [tight].",
+            "The shoes feel [tight]."
+          ],
+          "variants": [
+            "Tight",
+            "Tight",
+            "tight",
+            "tight"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-73",
+          "en": "Loose",
+          "es": "Holgado",
+          "examples": [
+            "I prefer [loose] trousers.",
+            "This shirt is too [loose]."
+          ],
+          "variants": [
+            "Loose",
+            "Loose",
+            "loose",
+            "loose"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-74",
+          "en": "Baggy",
+          "es": "Muy ancho",
+          "examples": [
+            "He wore [baggy] jeans.",
+            "These trousers look [baggy]."
+          ],
+          "variants": [
+            "Baggy",
+            "Baggy",
+            "baggy",
+            "baggy"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-75",
+          "en": "Snug",
+          "es": "Ajustado",
+          "examples": [
+            "The jacket feels [snug].",
+            "These boots are a [snug] fit."
+          ],
+          "variants": [
+            "Snug",
+            "Snug",
+            "snug",
+            "snug"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-76",
+          "en": "Oversized",
+          "es": "De corte extragrande",
+          "examples": [
+            "She wore an [oversized] jumper.",
+            "I like [oversized] shirts."
+          ],
+          "variants": [
+            "Oversized",
+            "Oversized",
+            "oversized",
+            "oversized"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-77",
+          "en": "Fitted",
+          "es": "Entallado",
+          "examples": [
+            "She wore a [fitted] blazer.",
+            "This [fitted] shirt follows the shape of my body."
+          ],
+          "variants": [
+            "Fitted",
+            "Fitted",
+            "fitted",
+            "fitted"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-78",
+          "en": "High-waisted",
+          "es": "De cintura alta",
+          "examples": [
+            "I bought [high-waisted] jeans.",
+            "These [high-waisted] trousers sit above my hips."
+          ],
+          "variants": [
+            "High-waisted",
+            "High-waisted",
+            "high-waisted",
+            "high-waisted"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-79",
+          "en": "Low-rise",
+          "es": "De tiro bajo",
+          "examples": [
+            "She wore [low-rise] jeans.",
+            "I don't like [low-rise] trousers."
+          ],
+          "variants": [
+            "Low-rise",
+            "Low-rise",
+            "low-rise",
+            "low-rise"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-80",
+          "en": "Flattering",
+          "es": "Favorecedor",
+          "examples": [
+            "That dress is very [flattering].",
+            "This cut is more [flattering]."
+          ],
+          "variants": [
+            "Flattering",
+            "Flattering",
+            "flattering",
+            "flattering"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-81",
+          "en": "Creased",
+          "es": "Arrugado",
+          "examples": [
+            "My shirt is badly [creased].",
+            "The trousers got [creased] in my suitcase."
+          ],
+          "variants": [
+            "Creased",
+            "Creased",
+            "creased",
+            "creased"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-82",
+          "en": "See-through",
+          "es": "Transparente",
+          "examples": [
+            "This blouse is [see-through].",
+            "The fabric becomes [see-through] when wet."
+          ],
+          "variants": [
+            "See-through",
+            "See-through",
+            "see-through",
+            "see-through"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-83",
+          "en": "True to size",
+          "es": "Fiel a la talla habitual",
+          "examples": [
+            "These shoes are [true to size].",
+            "The jacket is [true to size]."
+          ],
+          "variants": [
+            "True to size",
+            "True to size",
+            "true to size",
+            "true to size"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-84",
+          "en": "To fit",
+          "es": "Quedar bien de talla",
+          "examples": [
+            "These jeans [fit] me perfectly.",
+            "Does this jacket [fit] you?"
+          ],
+          "variants": [
+            "To fit",
+            "fit",
+            "fit",
+            "fit"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-85",
+          "en": "To suit",
+          "es": "Favorecer",
+          "examples": [
+            "That colour will [suit] you.",
+            "These glasses [suit] your face."
+          ],
+          "variants": [
+            "To suit",
+            "suit",
+            "suit",
+            "suit"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-86",
+          "en": "To match",
+          "es": "Combinar",
+          "examples": [
+            "Your shoes [match] your bag.",
+            "The buttons [match] the fabric."
+          ],
+          "variants": [
+            "To match",
+            "match",
+            "match",
+            "match"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-87",
+          "en": "To put on",
+          "es": "Ponerse",
+          "examples": [
+            "I need to [put on] my coat.",
+            "Please [put on] your shoes."
+          ],
+          "variants": [
+            "To put on",
+            "put on",
+            "put on",
+            "put on"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-88",
+          "en": "To take off",
+          "es": "Quitarse",
+          "examples": [
+            "Please [take off] your wet shoes.",
+            "I want to [take off] my jacket."
+          ],
+          "variants": [
+            "To take off",
+            "take off",
+            "take off",
+            "take off"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-89",
+          "en": "To try on",
+          "es": "Probarse",
+          "examples": [
+            "Can I [try on] this dress?",
+            "I'd like to [try on] these trousers."
+          ],
+          "variants": [
+            "To try on",
+            "try on",
+            "try on",
+            "try on"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-90",
+          "en": "To get dressed",
+          "es": "Vestirse",
+          "examples": [
+            "I need to [get dressed] quickly.",
+            "The children must [get dressed] before breakfast."
+          ],
+          "variants": [
+            "To get dressed",
+            "get dressed",
+            "get dressed",
+            "get dressed"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-91",
+          "en": "To get undressed",
+          "es": "Desvestirse",
+          "examples": [
+            "I need to [get undressed] before bed.",
+            "The child can [get undressed] without help."
+          ],
+          "variants": [
+            "To get undressed",
+            "get undressed",
+            "get undressed",
+            "get undressed"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-92",
+          "en": "To dress up",
+          "es": "Vestirse elegante",
+          "examples": [
+            "We like to [dress up] for parties.",
+            "You don't need to [dress up] for dinner."
+          ],
+          "variants": [
+            "To dress up",
+            "dress up",
+            "dress up",
+            "dress up"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-93",
+          "en": "To dress down",
+          "es": "Vestir informalmente",
+          "examples": [
+            "We can [dress down] on Fridays.",
+            "I prefer to [dress down] at weekends."
+          ],
+          "variants": [
+            "To dress down",
+            "dress down",
+            "dress down",
+            "dress down"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-94",
+          "en": "To do up",
+          "es": "Abrochar",
+          "examples": [
+            "Can you [do up] your coat?",
+            "Please [do up] the buttons."
+          ],
+          "variants": [
+            "To do up",
+            "do up",
+            "do up",
+            "do up"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-95",
+          "en": "To undo",
+          "es": "Desabrochar",
+          "examples": [
+            "Please [undo] the top button.",
+            "I need to [undo] my belt."
+          ],
+          "variants": [
+            "To undo",
+            "undo",
+            "undo",
+            "undo"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-96",
+          "en": "To zip up",
+          "es": "Subir la cremallera",
+          "examples": [
+            "Remember to [zip up] your jacket.",
+            "Can you [zip up] my dress?"
+          ],
+          "variants": [
+            "To zip up",
+            "zip up",
+            "zip up",
+            "zip up"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-97",
+          "en": "To tuck in",
+          "es": "Meter la camisa por dentro",
+          "examples": [
+            "Please [tuck in] your shirt.",
+            "I prefer to [tuck in] my blouse."
+          ],
+          "variants": [
+            "To tuck in",
+            "tuck in",
+            "tuck in",
+            "tuck in"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-98",
+          "en": "To roll up",
+          "es": "Remangarse",
+          "examples": [
+            "I need to [roll up] my sleeves.",
+            "Please [roll up] your sleeves before washing up."
+          ],
+          "variants": [
+            "To roll up",
+            "roll up",
+            "roll up",
+            "roll up"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-99",
+          "en": "To wear out",
+          "es": "Desgastarse por el uso",
+          "examples": [
+            "Cheap shoes can [wear out] quickly.",
+            "These soles will [wear out] eventually."
+          ],
+          "variants": [
+            "To wear out",
+            "wear out",
+            "wear out",
+            "wear out"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-100",
+          "en": "To shrink",
+          "es": "Encoger",
+          "examples": [
+            "Wool can [shrink] in hot water.",
+            "Will this jumper [shrink] in the wash?"
+          ],
+          "variants": [
+            "To shrink",
+            "shrink",
+            "shrink",
+            "shrink"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-101",
+          "en": "To stretch",
+          "es": "Estirar o dar de sí",
+          "examples": [
+            "These jeans will [stretch] with wear.",
+            "Don't [stretch] the fabric too much."
+          ],
+          "variants": [
+            "To stretch",
+            "stretch",
+            "stretch",
+            "stretch"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-102",
+          "en": "To fade",
+          "es": "Perder color",
+          "examples": [
+            "Dark clothes can [fade] in sunlight.",
+            "This dye may [fade] over time."
+          ],
+          "variants": [
+            "To fade",
+            "fade",
+            "fade",
+            "fade"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-103",
+          "en": "To take in",
+          "es": "Estrechar una prenda",
+          "examples": [
+            "The tailor needs to [take in] my trousers.",
+            "Can you [take in] this dress at the waist?"
+          ],
+          "variants": [
+            "To take in",
+            "take in",
+            "take in",
+            "take in"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-104",
+          "en": "To let out",
+          "es": "Ensanchar una prenda",
+          "examples": [
+            "Can the tailor [let out] this skirt?",
+            "I need to [let out] the waistband."
+          ],
+          "variants": [
+            "To let out",
+            "let out",
+            "let out",
+            "let out"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-105",
+          "en": "To take up",
+          "es": "Subir el bajo",
+          "examples": [
+            "I need to [take up] these trousers.",
+            "Can you [take up] the hem?"
+          ],
+          "variants": [
+            "To take up",
+            "take up",
+            "take up",
+            "take up"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-106",
+          "en": "To sew",
+          "es": "Coser",
+          "examples": [
+            "I need to [sew] a button back on.",
+            "She taught me to [sew]."
+          ],
+          "variants": [
+            "To sew",
+            "sew",
+            "sew",
+            "sew"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-107",
+          "en": "To iron",
+          "es": "Planchar",
+          "examples": [
+            "I need to [iron] my shirt.",
+            "Don't [iron] this fabric."
+          ],
+          "variants": [
+            "To iron",
+            "iron",
+            "iron",
+            "iron"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-108",
+          "en": "Worn out",
+          "es": "Desgastado",
+          "examples": [
+            "My trainers are completely [worn out].",
+            "These socks are [worn out]."
+          ],
+          "variants": [
+            "Worn out",
+            "Worn out",
+            "worn out",
+            "worn out"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-109",
+          "en": "Torn",
+          "es": "Rasgado",
+          "examples": [
+            "My jacket is [torn] at the elbow.",
+            "The lining is [torn]."
+          ],
+          "variants": [
+            "Torn",
+            "Torn",
+            "torn",
+            "torn"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-110",
+          "en": "Ripped",
+          "es": "Roto",
+          "examples": [
+            "His jeans are [ripped] at the knee.",
+            "My pocket is [ripped]."
+          ],
+          "variants": [
+            "Ripped",
+            "Ripped",
+            "ripped",
+            "ripped"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-111",
+          "en": "Frayed",
+          "es": "Deshilachado",
+          "examples": [
+            "The cuffs are [frayed].",
+            "The edge of the fabric is [frayed]."
+          ],
+          "variants": [
+            "Frayed",
+            "Frayed",
+            "frayed",
+            "frayed"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-112",
+          "en": "Faded",
+          "es": "Desteñido",
+          "examples": [
+            "My black jeans look [faded].",
+            "The colour has [faded]."
+          ],
+          "variants": [
+            "Faded",
+            "Faded",
+            "faded",
+            "faded"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-113",
+          "en": "Stained",
+          "es": "Manchado",
+          "examples": [
+            "My blouse is [stained] with coffee.",
+            "The collar is badly [stained]."
+          ],
+          "variants": [
+            "Stained",
+            "Stained",
+            "stained",
+            "stained"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-114",
+          "en": "Threadbare",
+          "es": "Muy desgastado",
+          "examples": [
+            "The old carpet is [threadbare].",
+            "His jacket is [threadbare] at the elbows."
+          ],
+          "variants": [
+            "Threadbare",
+            "Threadbare",
+            "threadbare",
+            "threadbare"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-115",
+          "en": "Bobbles",
+          "es": "Bolitas en la ropa",
+          "examples": [
+            "My jumper is covered in [bobbles].",
+            "Remove the [bobbles] from the fabric."
+          ],
+          "variants": [
+            "Bobbles",
+            "Bobbles",
+            "bobbles",
+            "bobbles"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-116",
+          "en": "A loose thread",
+          "es": "Un hilo suelto",
+          "examples": [
+            "There's [a loose thread] on my sleeve.",
+            "I noticed [a loose thread] near the seam."
+          ],
+          "variants": [
+            "A loose thread",
+            "A loose thread",
+            "a loose thread",
+            "a loose thread"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-117",
+          "en": "A missing button",
+          "es": "Un botón que falta",
+          "examples": [
+            "The shirt has [a missing button].",
+            "I spotted [a missing button] on the coat."
+          ],
+          "variants": [
+            "A missing button",
+            "A missing button",
+            "a missing button",
+            "a missing button"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-118",
+          "en": "A broken zip",
+          "es": "Una cremallera rota",
+          "examples": [
+            "The jacket has [a broken zip].",
+            "I can't wear trousers with [a broken zip]."
+          ],
+          "variants": [
+            "A broken zip",
+            "A broken zip",
+            "a broken zip",
+            "a broken zip"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-119",
+          "en": "A snag",
+          "es": "Un enganchón",
+          "examples": [
+            "There's [a snag] in my tights.",
+            "My jumper has [a snag]."
+          ],
+          "variants": [
+            "A snag",
+            "A snag",
+            "a snag",
+            "a snag"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-120",
+          "en": "Changing room",
+          "es": "Probador",
+          "examples": [
+            "Where is the [changing room]?",
+            "I left my coat in the [changing room]."
+          ],
+          "variants": [
+            "Changing room",
+            "Changing room",
+            "changing room",
+            "changing room"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-121",
+          "en": "Fitting room",
+          "es": "Probador",
+          "examples": [
+            "Can I use the [fitting room]?",
+            "The [fitting room] is occupied."
+          ],
+          "variants": [
+            "Fitting room",
+            "Fitting room",
+            "fitting room",
+            "fitting room"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-122",
+          "en": "Price tag",
+          "es": "Etiqueta del precio",
+          "examples": [
+            "Check the [price tag] before buying.",
+            "The [price tag] has fallen off."
+          ],
+          "variants": [
+            "Price tag",
+            "Price tag",
+            "price tag",
+            "price tag"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-123",
+          "en": "Care label",
+          "es": "Etiqueta de lavado",
+          "examples": [
+            "Read the [care label] before washing.",
+            "The [care label] says hand wash only."
+          ],
+          "variants": [
+            "Care label",
+            "Care label",
+            "care label",
+            "care label"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-124",
+          "en": "Out of stock",
+          "es": "Agotado",
+          "examples": [
+            "My size is [out of stock].",
+            "The blue jacket is [out of stock]."
+          ],
+          "variants": [
+            "Out of stock",
+            "Out of stock",
+            "out of stock",
+            "out of stock"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-125",
+          "en": "In the sale",
+          "es": "En rebajas",
+          "examples": [
+            "I bought this coat [in the sale].",
+            "These shoes were [in the sale]."
+          ],
+          "variants": [
+            "In the sale",
+            "In the sale",
+            "in the sale",
+            "in the sale"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-126",
+          "en": "A bargain",
+          "es": "Una ganga",
+          "examples": [
+            "This jacket was [a bargain].",
+            "I found [a bargain] at the shop."
+          ],
+          "variants": [
+            "A bargain",
+            "A bargain",
+            "a bargain",
+            "a bargain"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-127",
+          "en": "To take something back",
+          "es": "Devolver algo",
+          "examples": [
+            "I need to [take this shirt back] to the shop.",
+            "Can I [take these trousers back] without a receipt?"
+          ],
+          "variants": [
+            "To take something back",
+            "take something back",
+            "take this shirt back",
+            "take these trousers back"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-128",
+          "en": "To exchange",
+          "es": "Cambiar",
+          "examples": [
+            "I'd like to [exchange] this shirt.",
+            "Can I [exchange] these shoes for a larger size?"
+          ],
+          "variants": [
+            "To exchange",
+            "exchange",
+            "exchange",
+            "exchange"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-129",
+          "en": "To get a refund",
+          "es": "Obtener un reembolso",
+          "examples": [
+            "I'd like to [get a refund].",
+            "Can I [get a refund] without the receipt?"
+          ],
+          "variants": [
+            "To get a refund",
+            "get a refund",
+            "get a refund",
+            "get a refund"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-130",
+          "en": "To go up a size",
+          "es": "Subir una talla",
+          "examples": [
+            "I need to [go up a size].",
+            "You might want to [go up a size]."
+          ],
+          "variants": [
+            "To go up a size",
+            "go up a size",
+            "go up a size",
+            "go up a size"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-131",
+          "en": "To go down a size",
+          "es": "Bajar una talla",
+          "examples": [
+            "I think I'll [go down a size].",
+            "These are loose, so I need to [go down a size]."
+          ],
+          "variants": [
+            "To go down a size",
+            "go down a size",
+            "go down a size",
+            "go down a size"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-132",
+          "en": "To be between sizes",
+          "es": "Estar entre dos tallas",
+          "examples": [
+            "I seem to [be between sizes].",
+            "It's frustrating to [be between sizes]."
+          ],
+          "variants": [
+            "To be between sizes",
+            "be between sizes",
+            "be between sizes",
+            "be between sizes"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-28-clothes-133",
+          "en": "To go with something",
+          "es": "Combinar con algo",
+          "examples": [
+            "I need shoes to [go with this dress].",
+            "I want a scarf to [go with my coat]."
+          ],
+          "variants": [
+            "To go with something",
+            "go with something",
+            "go with this dress",
+            "go with my coat"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
         }
       ]
     }
