@@ -1574,6 +1574,346 @@
           "kind": ""
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "id": "daily-2026-12-28-01",
+          "en": "As it stands",
+          "es": "Tal y como están las cosas",
+          "examples": [
+            "[As it stands], the proposal needs further clarification.",
+            "[As it stands], we can't afford to move house.",
+            "[As it stands], the plan is too expensive.",
+            "[As it stands], we cannot approve the proposal.",
+            "[As it stands], the flat needs repairs.",
+            "[As it stands], the timetable is unrealistic.",
+            "[As it stands], the project is behind schedule.",
+            "[As it stands], I can't make promises.",
+            "[As it stands], the agreement benefits both sides.",
+            "[As it stands], the kitchen is too small."
+          ],
+          "variants": [
+            "As it stands"
+          ],
+          "block": 1,
+          "topic": "Conversación"
+        },
+        {
+          "id": "daily-2026-12-28-02",
+          "en": "For all I know",
+          "es": "Que yo sepa, podría ser (incertidumbre)",
+          "examples": [
+            "[For all I know], they may have already made a decision.",
+            "[For all I know], she might be on her way home.",
+            "[For all I know], the shop could be closed.",
+            "[For all I know], he might have forgotten.",
+            "[For all I know], the figures may be wrong.",
+            "[For all I know], they could be abroad.",
+            "[For all I know], the parcel might have arrived.",
+            "[For all I know], someone may have cancelled the meeting.",
+            "[For all I know], it could rain later.",
+            "[For all I know], she might already know the answer."
+          ],
+          "variants": [
+            "For all I know"
+          ],
+          "block": 1,
+          "topic": "Conversación"
+        },
+        {
+          "id": "daily-2026-12-28-03",
+          "en": "To come across",
+          "es": "Encontrarse por casualidad",
+          "examples": [
+            "I [came across] an interesting article yesterday.",
+            "Let me know if you [come across] any inconsistencies in the report.",
+            "I often [come across] old photographs when tidying up.",
+            "We might [come across] some useful information.",
+            "Have you ever [come across] this expression?",
+            "She [came across] a lovely little shop yesterday.",
+            "You may [come across] unfamiliar words.",
+            "I [came across] an old friend last week.",
+            "If you [come across] my keys, tell me.",
+            "We [came across] a mistake during the review."
+          ],
+          "variants": [
+            "To come across",
+            "come across"
+          ],
+          "block": 1,
+          "topic": "Phrasal verb"
+        },
+        {
+          "id": "daily-2026-12-28-04",
+          "en": "To overhear",
+          "es": "Oír involuntariamente una conversación ajena",
+          "examples": [
+            "I [overheard] two colleagues talking about the meeting.",
+            "I accidentally [overheard] their conversation on the bus.",
+            "You might [overhear] people discussing the news.",
+            "I [overheard] someone asking for directions.",
+            "She didn't mean to [overhear] the conversation.",
+            "I [overheard] my neighbours talking yesterday.",
+            "It's easy to [overhear] conversations in an open office.",
+            "He [overheard] a customer complaining.",
+            "I didn't want to [overhear] their private discussion.",
+            "We [overheard] someone mention the delay."
+          ],
+          "variants": [
+            "To overhear",
+            "overhear"
+          ],
+          "block": 1,
+          "topic": "Verbo"
+        },
+        {
+          "id": "daily-2026-12-28-05",
+          "en": "Thoroughly",
+          "es": "A fondo, minuciosamente",
+          "examples": [
+            "We need to review the document [thoroughly].",
+            "Wash the vegetables [thoroughly] before cooking them.",
+            "Mix the ingredients [thoroughly].",
+            "Read the contract [thoroughly].",
+            "Clean the bathroom [thoroughly].",
+            "We investigated the problem [thoroughly].",
+            "Rinse the rice [thoroughly].",
+            "Inspect the equipment [thoroughly].",
+            "Dry the surface [thoroughly].",
+            "Check the figures [thoroughly]."
+          ],
+          "variants": [
+            "Thoroughly"
+          ],
+          "block": 1,
+          "topic": "Adverbio"
+        },
+        {
+          "id": "daily-2026-12-28-06",
+          "en": "Mop",
+          "es": "Fregona",
+          "examples": [
+            "I need a new [mop].",
+            "Rinse the [mop] after cleaning the floor.",
+            "Dip the [mop] into the bucket.",
+            "Wring out the [mop].",
+            "Leave the [mop] outside to dry.",
+            "The handle of the [mop] has broken.",
+            "I keep the [mop] behind the door.",
+            "The [mop] is still wet.",
+            "This [mop] is suitable for wooden floors.",
+            "Fetch the bucket and the [mop]."
+          ],
+          "variants": [
+            "Mop"
+          ],
+          "block": 2,
+          "topic": "Limpieza"
+        },
+        {
+          "id": "daily-2026-12-28-07",
+          "en": "Broom",
+          "es": "Escoba",
+          "examples": [
+            "Where's the [broom]?",
+            "I use a [broom] to sweep the kitchen floor.",
+            "The [broom] is in the cupboard.",
+            "The handle of the [broom] is too short.",
+            "Put the [broom] away when you've finished.",
+            "Use the [broom] to collect the leaves.",
+            "The bristles on this [broom] are worn out.",
+            "I bought a new [broom] for the garden.",
+            "There's a [broom] leaning against the wall.",
+            "Could you pass me the [broom]?"
+          ],
+          "variants": [
+            "Broom"
+          ],
+          "block": 2,
+          "topic": "Limpieza"
+        },
+        {
+          "id": "daily-2026-12-28-08",
+          "en": "Scouring pad",
+          "es": "Estropajo",
+          "examples": [
+            "Use a [scouring pad] to remove burnt food.",
+            "This [scouring pad] might scratch the pan.",
+            "Use a soft [scouring pad] on the frying pan.",
+            "Throw away that dirty [scouring pad].",
+            "I keep a [scouring pad] beside the sink.",
+            "Don't use a metal [scouring pad] on non-stick pans.",
+            "The [scouring pad] smells unpleasant.",
+            "Scrub the saucepan with a [scouring pad].",
+            "Rinse the [scouring pad] after washing up.",
+            "I need to replace this [scouring pad]."
+          ],
+          "variants": [
+            "Scouring pad"
+          ],
+          "block": 2,
+          "topic": "Limpieza"
+        },
+        {
+          "id": "daily-2026-12-28-09",
+          "en": "Cleaning cloth",
+          "es": "Bayeta",
+          "examples": [
+            "Wipe the table with a damp [cleaning cloth].",
+            "Put the dirty [cleaning cloth] in the washing machine.",
+            "Wet the [cleaning cloth] with warm water.",
+            "The [cleaning cloth] needs washing.",
+            "Wring out the [cleaning cloth].",
+            "I spilled coffee and grabbed a [cleaning cloth].",
+            "There's a damp [cleaning cloth] beside the sink.",
+            "Use a separate [cleaning cloth] for the bathroom.",
+            "Rinse the [cleaning cloth] under the tap.",
+            "Fold the [cleaning cloth] and put it away."
+          ],
+          "variants": [
+            "Cleaning cloth"
+          ],
+          "block": 2,
+          "topic": "Limpieza"
+        },
+        {
+          "id": "daily-2026-12-28-10",
+          "en": "Washing-up liquid",
+          "es": "Lavavajillas a mano",
+          "examples": [
+            "We've run out of [washing-up liquid].",
+            "Add a little [washing-up liquid] to the water.",
+            "This [washing-up liquid] removes grease easily.",
+            "Don't put [washing-up liquid] in the dishwasher.",
+            "I bought a bottle of [washing-up liquid].",
+            "There's hardly any [washing-up liquid] left.",
+            "Use a drop of [washing-up liquid] on the sponge.",
+            "This [washing-up liquid] smells of lemon.",
+            "Where do you keep the [washing-up liquid]?",
+            "I forgot to buy [washing-up liquid]."
+          ],
+          "variants": [
+            "Washing-up liquid",
+            "dish soap"
+          ],
+          "block": 2,
+          "topic": "Limpieza"
+        },
+        {
+          "id": "daily-2026-12-28-11",
+          "en": "Fabric softener",
+          "es": "Suavizante",
+          "examples": [
+            "I don't usually use [fabric softener].",
+            "Pour the [fabric softener] into the correct compartment.",
+            "This [fabric softener] smells lovely.",
+            "We've run out of [fabric softener].",
+            "Don't use too much [fabric softener].",
+            "I prefer unscented [fabric softener].",
+            "I bought a bottle of [fabric softener].",
+            "These towels were washed without [fabric softener].",
+            "Where's the [fabric softener]?",
+            "Some clothes should be washed without [fabric softener]."
+          ],
+          "variants": [
+            "Fabric softener"
+          ],
+          "block": 2,
+          "topic": "Limpieza"
+        },
+        {
+          "id": "daily-2026-12-28-12",
+          "en": "Rubber gloves",
+          "es": "Guantes de goma",
+          "examples": [
+            "Put on your [rubber gloves] before cleaning.",
+            "My [rubber gloves] have got a hole in them.",
+            "I need a new pair of [rubber gloves].",
+            "Take off your [rubber gloves].",
+            "My [rubber gloves] are too small.",
+            "I keep my [rubber gloves] under the sink.",
+            "Wear [rubber gloves] when washing up.",
+            "Rinse the [rubber gloves] after use.",
+            "These [rubber gloves] protect my hands.",
+            "Hang your [rubber gloves] up to dry."
+          ],
+          "variants": [
+            "Rubber gloves"
+          ],
+          "block": 2,
+          "topic": "Limpieza"
+        },
+        {
+          "id": "daily-2026-12-28-13",
+          "en": "Duster",
+          "es": "Plumero o paño para el polvo",
+          "examples": [
+            "I use a [duster] to clean the shelves.",
+            "Shake the [duster] outside.",
+            "The [duster] is covered in dust.",
+            "Use a [duster] to clean the furniture.",
+            "I bought a feather [duster].",
+            "The handle of my [duster] is extendable.",
+            "I need a [duster] to reach the ceiling.",
+            "Put the [duster] back in the cupboard.",
+            "This [duster] collects dust very well.",
+            "Where have you left the [duster]?"
+          ],
+          "variants": [
+            "Duster"
+          ],
+          "block": 2,
+          "topic": "Limpieza"
+        },
+        {
+          "id": "daily-2026-12-28-14",
+          "en": "Bin liner",
+          "es": "Bolsa de basura",
+          "examples": [
+            "Could you change the [bin liner]?",
+            "The [bin liner] has split.",
+            "This [bin liner] is too small.",
+            "Tie up the [bin liner] before taking it outside.",
+            "Could you replace the [bin liner]?",
+            "Put a new [bin liner] in the rubbish bin.",
+            "The [bin liner] is completely full.",
+            "Don't forget to change the [bin liner].",
+            "The [bin liner] is leaking.",
+            "Use a stronger [bin liner] for heavy rubbish."
+          ],
+          "variants": [
+            "Bin liner",
+            "bin bag",
+            "trash bag"
+          ],
+          "block": 2,
+          "topic": "Limpieza"
+        },
+        {
+          "id": "daily-2026-12-28-15",
+          "en": "Limescale",
+          "es": "Cal incrustada",
+          "examples": [
+            "There's a lot of [limescale] around the tap.",
+            "This product removes [limescale] from the kettle.",
+            "The kettle is full of [limescale].",
+            "Hard water causes [limescale] to build up.",
+            "Remove the [limescale] from the showerhead.",
+            "I noticed some [limescale] on the tiles.",
+            "The showerhead is blocked with [limescale].",
+            "We need to get rid of the [limescale].",
+            "The white marks are caused by [limescale].",
+            "Regular cleaning helps prevent [limescale]."
+          ],
+          "variants": [
+            "Limescale"
+          ],
+          "block": 2,
+          "topic": "Limpieza"
+        }
+      ]
     }
   ],
   "supplementary": [
