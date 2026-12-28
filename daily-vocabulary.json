@@ -1576,6 +1576,299 @@
       ]
     },
     {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "id": "daily-2026-12-25-01",
+          "en": "That being said",
+          "es": "Dicho esto",
+          "topic": "Conversación",
+          "examples": [
+            "[That being said], I understand your concerns.",
+            "[That being said], we still need a solution.",
+            "[That being said], the price is reasonable.",
+            "[That being said], I would prefer to wait.",
+            "[That being said], it might be worth trying.",
+            "[That being said], the results are encouraging.",
+            "[That being said], we should be careful.",
+            "[That being said], I enjoyed the trip.",
+            "[That being said], there is room for improvement.",
+            "[That being said], I agree with your main point."
+          ],
+          "variants": [
+            "That being said"
+          ],
+          "block": 1
+        },
+        {
+          "id": "daily-2026-12-25-02",
+          "en": "To get round to",
+          "es": "Encontrar tiempo para hacer algo pendiente",
+          "topic": "Phrasal verb",
+          "examples": [
+            "I hope to [get round to] cleaning the oven.",
+            "When will you [get round to] replying?",
+            "I never [get round to] sorting my paperwork.",
+            "I finally managed to [get round to] painting the wall.",
+            "Did you [get round to] booking the tickets?",
+            "I must [get round to] fixing the shelf.",
+            "We rarely [get round to] washing the curtains.",
+            "I hope I can [get round to] reading that book.",
+            "She couldn't [get round to] calling him.",
+            "I'll try to [get round to] organising the cupboard."
+          ],
+          "variants": [
+            "To get round to",
+            "get round to"
+          ],
+          "block": 1
+        },
+        {
+          "id": "daily-2026-12-25-03",
+          "en": "To overlook",
+          "es": "Pasar por alto",
+          "topic": "Verbo",
+          "examples": [
+            "Don't [overlook] the small details.",
+            "It's easy to [overlook] a spelling mistake.",
+            "We mustn't [overlook] the risks.",
+            "People often [overlook] this requirement.",
+            "Try not to [overlook] the instructions.",
+            "We cannot [overlook] the evidence.",
+            "Did you [overlook] that email?",
+            "Never [overlook] safety checks.",
+            "You might [overlook] an important clue.",
+            "Don't [overlook] the extra costs."
+          ],
+          "variants": [
+            "To overlook",
+            "overlook"
+          ],
+          "block": 1
+        },
+        {
+          "id": "daily-2026-12-25-04",
+          "en": "Fitted sheet",
+          "es": "Sábana bajera ajustable",
+          "topic": "Hogar",
+          "examples": [
+            "Put a clean [fitted sheet] on the mattress.",
+            "The [fitted sheet] has elastic corners.",
+            "I need a new [fitted sheet].",
+            "This [fitted sheet] is too small.",
+            "Fold the [fitted sheet] carefully.",
+            "Remove the [fitted sheet] from the bed.",
+            "I washed the [fitted sheet] yesterday.",
+            "The [fitted sheet] keeps slipping off.",
+            "Choose a cotton [fitted sheet].",
+            "There's a stain on the [fitted sheet]."
+          ],
+          "variants": [
+            "Fitted sheet"
+          ],
+          "block": 2
+        },
+        {
+          "id": "daily-2026-12-25-05",
+          "en": "Duvet cover",
+          "es": "Funda nórdica",
+          "topic": "Hogar",
+          "examples": [
+            "Change the [duvet cover] today.",
+            "I bought a white [duvet cover].",
+            "The [duvet cover] needs washing.",
+            "Put the duvet inside the [duvet cover].",
+            "This [duvet cover] has buttons.",
+            "The [duvet cover] is too large.",
+            "I prefer a cotton [duvet cover].",
+            "Hang the [duvet cover] outside.",
+            "Fold the clean [duvet cover].",
+            "There's a tear in the [duvet cover]."
+          ],
+          "variants": [
+            "Duvet cover"
+          ],
+          "block": 2
+        },
+        {
+          "id": "daily-2026-12-25-06",
+          "en": "Pillowcase",
+          "es": "Funda de almohada",
+          "topic": "Hogar",
+          "examples": [
+            "Put a clean [pillowcase] on the pillow.",
+            "I change my [pillowcase] every week.",
+            "The [pillowcase] is made of cotton.",
+            "Remove the dirty [pillowcase].",
+            "I need another [pillowcase].",
+            "This [pillowcase] matches the sheets.",
+            "Wash the [pillowcase] at a low temperature.",
+            "The [pillowcase] has a zip.",
+            "Fold the [pillowcase] neatly.",
+            "There's a mark on the [pillowcase]."
+          ],
+          "variants": [
+            "Pillowcase"
+          ],
+          "block": 2
+        },
+        {
+          "id": "daily-2026-12-25-07",
+          "en": "Clothes airer",
+          "es": "Tendedero",
+          "topic": "Hogar",
+          "examples": [
+            "Hang the washing on the [clothes airer].",
+            "Fold the [clothes airer] when it's empty.",
+            "The [clothes airer] is in the bedroom.",
+            "I bought a folding [clothes airer].",
+            "Move the [clothes airer] near the window.",
+            "The [clothes airer] is full.",
+            "Put the towels on the [clothes airer].",
+            "This [clothes airer] takes up little space.",
+            "The [clothes airer] has broken.",
+            "Leave the [clothes airer] outside."
+          ],
+          "variants": [
+            "Clothes airer"
+          ],
+          "block": 2
+        },
+        {
+          "id": "daily-2026-12-25-08",
+          "en": "Clothes peg",
+          "es": "Pinza de la ropa",
+          "topic": "Hogar",
+          "examples": [
+            "Use a [clothes peg] to secure the sock.",
+            "I dropped a [clothes peg].",
+            "This [clothes peg] is broken.",
+            "Pass me another [clothes peg].",
+            "A wooden [clothes peg] fell off the line.",
+            "The wind blew away a [clothes peg].",
+            "Attach a [clothes peg] to the towel.",
+            "I found a [clothes peg] on the balcony.",
+            "Put the [clothes peg] back in the basket.",
+            "I need a stronger [clothes peg]."
+          ],
+          "variants": [
+            "Clothes peg"
+          ],
+          "block": 2
+        },
+        {
+          "id": "daily-2026-12-25-09",
+          "en": "Dustpan",
+          "es": "Recogedor",
+          "topic": "Hogar",
+          "examples": [
+            "Sweep the crumbs into the [dustpan].",
+            "Empty the [dustpan] into the bin.",
+            "Where is the [dustpan]?",
+            "I bought a brush and [dustpan].",
+            "The [dustpan] is full of dust.",
+            "Hold the [dustpan] against the floor.",
+            "Rinse the [dustpan] after use.",
+            "The handle of the [dustpan] broke.",
+            "Put the [dustpan] in the cupboard.",
+            "Use the [dustpan] to collect the dirt."
+          ],
+          "variants": [
+            "Dustpan"
+          ],
+          "block": 2
+        },
+        {
+          "id": "daily-2026-12-25-10",
+          "en": "Tea towel",
+          "es": "Paño de cocina",
+          "topic": "Hogar",
+          "examples": [
+            "Dry the plates with a [tea towel].",
+            "Hang the [tea towel] beside the sink.",
+            "I need a clean [tea towel].",
+            "The [tea towel] is soaking wet.",
+            "Put the [tea towel] in the wash.",
+            "Fold the [tea towel] neatly.",
+            "I spilled water on the [tea towel].",
+            "This [tea towel] is very absorbent.",
+            "Grab a [tea towel] from the drawer.",
+            "Replace the dirty [tea towel]."
+          ],
+          "variants": [
+            "Tea towel"
+          ],
+          "block": 2
+        },
+        {
+          "id": "daily-2026-12-25-11",
+          "en": "Plug",
+          "es": "Tapón del lavabo o fregadero",
+          "topic": "Hogar",
+          "examples": [
+            "Put the [plug] in the sink.",
+            "Pull out the [plug] to drain the water.",
+            "The bath [plug] is missing.",
+            "The sink [plug] doesn't fit.",
+            "Remove the [plug] after washing up.",
+            "I need a new [plug] for the basin.",
+            "The [plug] is attached to a chain.",
+            "Push the [plug] firmly into the drain.",
+            "Water is leaking past the [plug].",
+            "Clean the [plug] before putting it back."
+          ],
+          "variants": [
+            "Plug"
+          ],
+          "block": 2
+        },
+        {
+          "id": "daily-2026-12-25-12",
+          "en": "Skirting board",
+          "es": "Rodapié",
+          "topic": "Hogar",
+          "examples": [
+            "Dust the [skirting board] behind the sofa.",
+            "The [skirting board] needs painting.",
+            "There's a gap under the [skirting board].",
+            "Wipe the [skirting board] with a damp cloth.",
+            "The [skirting board] is made of wood.",
+            "I damaged the [skirting board] moving furniture.",
+            "Remove the old [skirting board].",
+            "Paint the [skirting board] white.",
+            "The [skirting board] is coming loose.",
+            "Clean the top of the [skirting board]."
+          ],
+          "variants": [
+            "Skirting board"
+          ],
+          "block": 2
+        },
+        {
+          "id": "daily-2026-12-25-13",
+          "en": "Windowsill",
+          "es": "Alféizar",
+          "topic": "Hogar",
+          "examples": [
+            "Put the plant on the [windowsill].",
+            "Wipe the dust off the [windowsill].",
+            "The cat is sitting on the [windowsill].",
+            "There's a crack in the [windowsill].",
+            "I left my keys on the [windowsill].",
+            "The [windowsill] gets plenty of sunlight.",
+            "Paint the wooden [windowsill].",
+            "Don't leave water on the [windowsill].",
+            "The [windowsill] is covered in dust.",
+            "Move the vase off the [windowsill]."
+          ],
+          "variants": [
+            "Windowsill"
+          ],
+          "block": 2
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "items": [
         {
