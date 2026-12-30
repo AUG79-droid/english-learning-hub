@@ -4384,10 +4384,11 @@
         {
           "id": "extra-2026-12-28-clothes-92",
           "en": "To dress up",
-          "es": "Vestirse elegante",
+          "es": "Vestirse elegante, arreglarse o disfrazarse",
           "examples": [
             "We like to [dress up] for parties.",
-            "You don't need to [dress up] for dinner."
+            "The children love to [dress up] for Halloween.",
+            "She decided to [dress up] as a witch."
           ],
           "variants": [
             "To dress up",
@@ -4420,10 +4421,12 @@
         {
           "id": "extra-2026-12-28-clothes-94",
           "en": "To do up",
-          "es": "Abrochar",
+          "es": "Abrochar o cerrar (uso genérico británico: botones, cremallera, cinturón o cordones)",
           "examples": [
             "Can you [do up] your coat?",
-            "Please [do up] the buttons."
+            "Please [do up] the buttons.",
+            "Remember to [do up] your shoelaces.",
+            "You need to [do up] your belt."
           ],
           "variants": [
             "To do up",
@@ -5215,6 +5218,420 @@
           ],
           "category": "supplementary",
           "date": "2026-12-28",
+          "topic": "Clothes & Clothing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "note": "Clothing collocations",
+      "items": [
+        {
+          "id": "extra-2026-12-30-clothing-collocations-1",
+          "en": "Fasten your belt",
+          "es": "Abrocharse el cinturón",
+          "examples": [
+            "Please [fasten your belt] before we leave.",
+            "Remember to [fasten your belt] after getting dressed."
+          ],
+          "variants": [
+            "Fasten your belt",
+            "fasten your belt",
+            "fasten your belt"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-2",
+          "en": "Buckle your belt",
+          "es": "Abrocharse el cinturón con hebilla",
+          "examples": [
+            "You need to [buckle your belt].",
+            "Don't forget to [buckle your belt] before leaving."
+          ],
+          "variants": [
+            "Buckle your belt",
+            "buckle your belt",
+            "buckle your belt"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-3",
+          "en": "Fasten your seat belt",
+          "es": "Abrocharse el cinturón de seguridad",
+          "examples": [
+            "Please [fasten your seat belt].",
+            "Remember to [fasten your seat belt] before take-off."
+          ],
+          "variants": [
+            "Fasten your seat belt",
+            "fasten your seat belt",
+            "fasten your seat belt"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-4",
+          "en": "Button up your shirt",
+          "es": "Abotonarse la camisa",
+          "examples": [
+            "Please [button up your shirt].",
+            "You should [button up your shirt] before the interview."
+          ],
+          "variants": [
+            "Button up your shirt",
+            "button up your shirt",
+            "button up your shirt"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-5",
+          "en": "Unbutton your shirt",
+          "es": "Desabotonarse la camisa",
+          "examples": [
+            "You can [unbutton your shirt] at the doctor's.",
+            "Don't [unbutton your shirt] just yet."
+          ],
+          "variants": [
+            "Unbutton your shirt",
+            "unbutton your shirt",
+            "unbutton your shirt"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-6",
+          "en": "Tie your shoelaces",
+          "es": "Atarse los cordones",
+          "examples": [
+            "Remember to [tie your shoelaces].",
+            "Stop and [tie your shoelaces] before running."
+          ],
+          "variants": [
+            "Tie your shoelaces",
+            "tie your shoelaces",
+            "tie your shoelaces"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-7",
+          "en": "Untie your shoelaces",
+          "es": "Desatarse los cordones",
+          "examples": [
+            "You need to [untie your shoelaces] first.",
+            "Sit down and [untie your shoelaces]."
+          ],
+          "variants": [
+            "Untie your shoelaces",
+            "untie your shoelaces",
+            "untie your shoelaces"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-8",
+          "en": "Lace up your shoes",
+          "es": "Atarse o ajustar los zapatos con cordones",
+          "examples": [
+            "Please [lace up your shoes] properly.",
+            "Remember to [lace up your shoes] before the walk."
+          ],
+          "variants": [
+            "Lace up your shoes",
+            "lace up your shoes",
+            "lace up your shoes"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-9",
+          "en": "Zip up your jacket",
+          "es": "Subirse la cremallera de la chaqueta",
+          "examples": [
+            "You should [zip up your jacket] because it's cold.",
+            "Don't forget to [zip up your jacket]."
+          ],
+          "variants": [
+            "Zip up your jacket",
+            "zip up your jacket",
+            "zip up your jacket"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-10",
+          "en": "Unzip your jacket",
+          "es": "Bajarse la cremallera de la chaqueta",
+          "examples": [
+            "You can [unzip your jacket] indoors.",
+            "Please [unzip your jacket] before taking it off."
+          ],
+          "variants": [
+            "Unzip your jacket",
+            "unzip your jacket",
+            "unzip your jacket"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-11",
+          "en": "Fasten your bra",
+          "es": "Abrocharse el sujetador",
+          "examples": [
+            "Make sure you [fasten your bra] securely.",
+            "You can [fasten your bra] at the front and turn it round."
+          ],
+          "variants": [
+            "Fasten your bra",
+            "fasten your bra",
+            "fasten your bra"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-12",
+          "en": "Unfasten your bra",
+          "es": "Desabrocharse el sujetador",
+          "examples": [
+            "You may need to [unfasten your bra] for the examination.",
+            "It's easier to [unfasten your bra] with both hands."
+          ],
+          "variants": [
+            "Unfasten your bra",
+            "unfasten your bra",
+            "unfasten your bra"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-13",
+          "en": "Tighten",
+          "es": "Apretar o ajustar",
+          "examples": [
+            "You need to [tighten] the straps.",
+            "Please [tighten] your belt."
+          ],
+          "variants": [
+            "Tighten",
+            "tighten",
+            "tighten"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-14",
+          "en": "Loosen",
+          "es": "Aflojar",
+          "examples": [
+            "You can [loosen] your tie.",
+            "I need to [loosen] my shoelaces."
+          ],
+          "variants": [
+            "Loosen",
+            "loosen",
+            "loosen"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-15",
+          "en": "Tuck in your shirt",
+          "es": "Meterse la camisa por dentro",
+          "examples": [
+            "Remember to [tuck in your shirt].",
+            "Please [tuck in your shirt] before the interview."
+          ],
+          "variants": [
+            "Tuck in your shirt",
+            "tuck in your shirt",
+            "tuck in your shirt"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-16",
+          "en": "Roll up your sleeves",
+          "es": "Remangarse",
+          "examples": [
+            "You should [roll up your sleeves] before washing up.",
+            "Please [roll up your sleeves] before painting."
+          ],
+          "variants": [
+            "Roll up your sleeves",
+            "roll up your sleeves",
+            "roll up your sleeves"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-17",
+          "en": "Pull up your trousers",
+          "es": "Subirse los pantalones",
+          "examples": [
+            "Please [pull up your trousers].",
+            "You need to [pull up your trousers] before fastening the belt."
+          ],
+          "variants": [
+            "Pull up your trousers",
+            "pull up your trousers",
+            "pull up your trousers"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-18",
+          "en": "Pull down your trousers",
+          "es": "Bajarse los pantalones",
+          "examples": [
+            "The doctor may ask you to [pull down your trousers].",
+            "You need to undo the belt before you [pull down your trousers]."
+          ],
+          "variants": [
+            "Pull down your trousers",
+            "pull down your trousers",
+            "pull down your trousers"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-19",
+          "en": "Slip on your shoes",
+          "es": "Calzarse los zapatos rápidamente o sin esfuerzo",
+          "examples": [
+            "Just [slip on your shoes] and let's go.",
+            "You can [slip on your shoes] without bending down."
+          ],
+          "variants": [
+            "Slip on your shoes",
+            "slip on your shoes",
+            "slip on your shoes"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-20",
+          "en": "Kick off your shoes",
+          "es": "Quitarse los zapatos con los pies",
+          "examples": [
+            "You can [kick off your shoes] and relax.",
+            "Feel free to [kick off your shoes] by the door."
+          ],
+          "variants": [
+            "Kick off your shoes",
+            "kick off your shoes",
+            "kick off your shoes"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-21",
+          "en": "Dress up as",
+          "es": "Disfrazarse de",
+          "examples": [
+            "I'd like to [dress up as] a pirate.",
+            "She wants to [dress up as] a witch."
+          ],
+          "variants": [
+            "Dress up as",
+            "dress up as",
+            "dress up as"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-22",
+          "en": "Fancy dress",
+          "es": "Disfraz (inglés británico)",
+          "examples": [
+            "Everyone came in [fancy dress].",
+            "We're wearing [fancy dress] tonight."
+          ],
+          "variants": [
+            "Fancy dress",
+            "fancy dress",
+            "fancy dress"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-23",
+          "en": "Fancy dress party",
+          "es": "Fiesta de disfraces",
+          "examples": [
+            "We're going to a [fancy dress party].",
+            "She's organising a [fancy dress party]."
+          ],
+          "variants": [
+            "Fancy dress party",
+            "fancy dress party",
+            "fancy dress party"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
+          "topic": "Clothes & Clothing"
+        },
+        {
+          "id": "extra-2026-12-30-clothing-collocations-24",
+          "en": "Costume",
+          "es": "Disfraz",
+          "examples": [
+            "I need a [costume] for Halloween.",
+            "She made her own [costume]."
+          ],
+          "variants": [
+            "Costume",
+            "costume",
+            "costume"
+          ],
+          "category": "supplementary",
+          "date": "2026-12-30",
           "topic": "Clothes & Clothing"
         }
       ]
