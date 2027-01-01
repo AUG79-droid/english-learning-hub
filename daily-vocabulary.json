@@ -5635,6 +5635,3788 @@
           "topic": "Clothes & Clothing"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "note": "Thematic expansion across nine sections",
+      "items": [
+        {
+          "id": "extra-2027-01-01-theme-1",
+          "en": "Flat",
+          "es": "Piso",
+          "examples": [
+            "We live in a [flat].",
+            "The [flat] has two bedrooms."
+          ],
+          "variants": [
+            "Flat"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vivienda y espacios"
+        },
+        {
+          "id": "extra-2027-01-01-theme-2",
+          "en": "Detached house",
+          "es": "Chalet independiente",
+          "examples": [
+            "They bought a [detached house].",
+            "A [detached house] has no shared walls."
+          ],
+          "variants": [
+            "Detached house"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vivienda y espacios"
+        },
+        {
+          "id": "extra-2027-01-01-theme-3",
+          "en": "Semi-detached house",
+          "es": "Casa pareada",
+          "examples": [
+            "She lives in a [semi-detached house].",
+            "The [semi-detached house] has a garden."
+          ],
+          "variants": [
+            "Semi-detached house"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vivienda y espacios"
+        },
+        {
+          "id": "extra-2027-01-01-theme-4",
+          "en": "Terraced house",
+          "es": "Casa adosada",
+          "examples": [
+            "We rented a [terraced house].",
+            "The [terraced house] shares two walls."
+          ],
+          "variants": [
+            "Terraced house"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vivienda y espacios"
+        },
+        {
+          "id": "extra-2027-01-01-theme-5",
+          "en": "Landing",
+          "es": "Rellano",
+          "examples": [
+            "Leave the box on the [landing].",
+            "The [landing] is upstairs."
+          ],
+          "variants": [
+            "Landing"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vivienda y espacios"
+        },
+        {
+          "id": "extra-2027-01-01-theme-6",
+          "en": "Hallway",
+          "es": "Pasillo o recibidor",
+          "examples": [
+            "The [hallway] is narrow.",
+            "Hang your coat in the [hallway]."
+          ],
+          "variants": [
+            "Hallway"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vivienda y espacios"
+        },
+        {
+          "id": "extra-2027-01-01-theme-7",
+          "en": "Loft",
+          "es": "Desván",
+          "examples": [
+            "We store boxes in the [loft].",
+            "The [loft] needs insulation."
+          ],
+          "variants": [
+            "Loft"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vivienda y espacios"
+        },
+        {
+          "id": "extra-2027-01-01-theme-8",
+          "en": "Basement",
+          "es": "Sótano",
+          "examples": [
+            "The [basement] is damp.",
+            "There is a workshop in the [basement]."
+          ],
+          "variants": [
+            "Basement"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vivienda y espacios"
+        },
+        {
+          "id": "extra-2027-01-01-theme-9",
+          "en": "Utility room",
+          "es": "Cuarto de lavado",
+          "examples": [
+            "The washing machine is in the [utility room].",
+            "We keep cleaning supplies in the [utility room]."
+          ],
+          "variants": [
+            "Utility room"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vivienda y espacios"
+        },
+        {
+          "id": "extra-2027-01-01-theme-10",
+          "en": "Storage room",
+          "es": "Trastero",
+          "examples": [
+            "Put the suitcase in the [storage room].",
+            "The [storage room] is full."
+          ],
+          "variants": [
+            "Storage room"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vivienda y espacios"
+        },
+        {
+          "id": "extra-2027-01-01-theme-11",
+          "en": "Chest of drawers",
+          "es": "Cómoda",
+          "examples": [
+            "Put your socks in the [chest of drawers].",
+            "The [chest of drawers] fits beside the bed."
+          ],
+          "variants": [
+            "Chest of drawers"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Mobiliario"
+        },
+        {
+          "id": "extra-2027-01-01-theme-12",
+          "en": "Bedside table",
+          "es": "Mesilla de noche",
+          "examples": [
+            "My glasses are on the [bedside table].",
+            "We need a new [bedside table]."
+          ],
+          "variants": [
+            "Bedside table"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Mobiliario"
+        },
+        {
+          "id": "extra-2027-01-01-theme-13",
+          "en": "Sideboard",
+          "es": "Aparador",
+          "examples": [
+            "The plates are in the [sideboard].",
+            "The wooden [sideboard] is antique."
+          ],
+          "variants": [
+            "Sideboard"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Mobiliario"
+        },
+        {
+          "id": "extra-2027-01-01-theme-14",
+          "en": "Bookcase",
+          "es": "Librería o estantería para libros",
+          "examples": [
+            "The [bookcase] is full.",
+            "We assembled a [bookcase]."
+          ],
+          "variants": [
+            "Bookcase"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Mobiliario"
+        },
+        {
+          "id": "extra-2027-01-01-theme-15",
+          "en": "Footstool",
+          "es": "Reposapiés",
+          "examples": [
+            "Rest your feet on the [footstool].",
+            "The [footstool] matches the armchair."
+          ],
+          "variants": [
+            "Footstool"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Mobiliario"
+        },
+        {
+          "id": "extra-2027-01-01-theme-16",
+          "en": "Headboard",
+          "es": "Cabecero",
+          "examples": [
+            "The [headboard] is upholstered.",
+            "We attached the [headboard] to the bed."
+          ],
+          "variants": [
+            "Headboard"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Mobiliario"
+        },
+        {
+          "id": "extra-2027-01-01-theme-17",
+          "en": "Mattress topper",
+          "es": "Sobrecolchón",
+          "examples": [
+            "The [mattress topper] makes the bed softer.",
+            "Wash the cover of the [mattress topper]."
+          ],
+          "variants": [
+            "Mattress topper"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Mobiliario"
+        },
+        {
+          "id": "extra-2027-01-01-theme-18",
+          "en": "Blinds",
+          "es": "Persianas o estores",
+          "examples": [
+            "Close the [blinds] before bed.",
+            "The [blinds] let in too much light."
+          ],
+          "variants": [
+            "Blinds"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Mobiliario"
+        },
+        {
+          "id": "extra-2027-01-01-theme-19",
+          "en": "Curtain rail",
+          "es": "Riel de cortina",
+          "examples": [
+            "The [curtain rail] has come loose.",
+            "We fitted a new [curtain rail]."
+          ],
+          "variants": [
+            "Curtain rail"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Mobiliario"
+        },
+        {
+          "id": "extra-2027-01-01-theme-20",
+          "en": "Doormat",
+          "es": "Felpudo",
+          "examples": [
+            "Wipe your shoes on the [doormat].",
+            "The [doormat] is outside the door."
+          ],
+          "variants": [
+            "Doormat"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Mobiliario"
+        },
+        {
+          "id": "extra-2027-01-01-theme-21",
+          "en": "Hinge",
+          "es": "Bisagra",
+          "examples": [
+            "The door [hinge] squeaks.",
+            "Oil the [hinge]."
+          ],
+          "variants": [
+            "Hinge"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-22",
+          "en": "Door frame",
+          "es": "Marco de puerta",
+          "examples": [
+            "The [door frame] is damaged.",
+            "Paint the [door frame]."
+          ],
+          "variants": [
+            "Door frame"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-23",
+          "en": "Door handle",
+          "es": "Manilla",
+          "examples": [
+            "The [door handle] is loose.",
+            "Turn the [door handle]."
+          ],
+          "variants": [
+            "Door handle"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-24",
+          "en": "Latch",
+          "es": "Pestillo",
+          "examples": [
+            "Lift the [latch] to open the gate.",
+            "The [latch] won't close."
+          ],
+          "variants": [
+            "Latch"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-25",
+          "en": "Socket",
+          "es": "Toma de corriente",
+          "examples": [
+            "There isn't a [socket] near the bed.",
+            "This [socket] isn't working."
+          ],
+          "variants": [
+            "Socket"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-26",
+          "en": "Extension lead",
+          "es": "Alargador eléctrico",
+          "examples": [
+            "I need an [extension lead] for my lamp.",
+            "Don't overload the [extension lead]."
+          ],
+          "variants": [
+            "Extension lead"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-27",
+          "en": "Fuse box",
+          "es": "Cuadro eléctrico",
+          "examples": [
+            "The [fuse box] is in the hallway.",
+            "Do you know where the [fuse box] is?"
+          ],
+          "variants": [
+            "Fuse box"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-28",
+          "en": "Boiler",
+          "es": "Caldera",
+          "examples": [
+            "The [boiler] has stopped working.",
+            "We need to have the [boiler] serviced."
+          ],
+          "variants": [
+            "Boiler"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-29",
+          "en": "Radiator",
+          "es": "Radiador",
+          "examples": [
+            "The [radiator] isn't heating up properly.",
+            "We need to bleed the [radiator]."
+          ],
+          "variants": [
+            "Radiator"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-30",
+          "en": "Thermostat",
+          "es": "Termostato",
+          "examples": [
+            "Turn down the [thermostat] before bed.",
+            "The [thermostat] is set to twenty degrees."
+          ],
+          "variants": [
+            "Thermostat"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-31",
+          "en": "Plughole",
+          "es": "Desagüe de lavabo o bañera",
+          "examples": [
+            "There's hair stuck in the [plughole].",
+            "Water isn't going down the [plughole]."
+          ],
+          "variants": [
+            "Plughole"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-32",
+          "en": "U-bend",
+          "es": "Sifón en U",
+          "examples": [
+            "There might be a blockage in the [U-bend].",
+            "The plumber replaced the [U-bend]."
+          ],
+          "variants": [
+            "U-bend"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-33",
+          "en": "Stopcock",
+          "es": "Llave general de paso de agua",
+          "examples": [
+            "Turn off the [stopcock].",
+            "Find the [stopcock] before calling the plumber."
+          ],
+          "variants": [
+            "Stopcock"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-34",
+          "en": "Light switch",
+          "es": "Interruptor de luz",
+          "examples": [
+            "The [light switch] is beside the door.",
+            "The [light switch] is broken."
+          ],
+          "variants": [
+            "Light switch"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-35",
+          "en": "Laminate flooring",
+          "es": "Suelo laminado",
+          "examples": [
+            "We installed [laminate flooring].",
+            "The [laminate flooring] is scratched."
+          ],
+          "variants": [
+            "Laminate flooring"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "4. Materiales"
+        },
+        {
+          "id": "extra-2027-01-01-theme-36",
+          "en": "Parquet",
+          "es": "Parqué",
+          "examples": [
+            "The [parquet] needs polishing.",
+            "We restored the original [parquet]."
+          ],
+          "variants": [
+            "Parquet"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "4. Materiales"
+        },
+        {
+          "id": "extra-2027-01-01-theme-37",
+          "en": "Grout",
+          "es": "Material de juntas de azulejos",
+          "examples": [
+            "The [grout] has cracked.",
+            "Clean the [grout] between the tiles."
+          ],
+          "variants": [
+            "Grout"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "4. Materiales"
+        },
+        {
+          "id": "extra-2027-01-01-theme-38",
+          "en": "Plaster",
+          "es": "Yeso",
+          "examples": [
+            "The [plaster] is crumbling.",
+            "Apply fresh [plaster] to the wall."
+          ],
+          "variants": [
+            "Plaster"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "4. Materiales"
+        },
+        {
+          "id": "extra-2027-01-01-theme-39",
+          "en": "Double glazing",
+          "es": "Doble acristalamiento",
+          "examples": [
+            "[Double glazing] reduces noise.",
+            "The flat has [double glazing]."
+          ],
+          "variants": [
+            "Double glazing"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "4. Materiales"
+        },
+        {
+          "id": "extra-2027-01-01-theme-40",
+          "en": "Upholstery",
+          "es": "Tapicería",
+          "examples": [
+            "The [upholstery] is stained.",
+            "We chose new [upholstery] for the sofa."
+          ],
+          "variants": [
+            "Upholstery"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "4. Materiales"
+        },
+        {
+          "id": "extra-2027-01-01-theme-41",
+          "en": "Spacious",
+          "es": "Espacioso",
+          "examples": [
+            "The living room is [spacious].",
+            "We need a [spacious] kitchen."
+          ],
+          "variants": [
+            "Spacious"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "5. Descripción"
+        },
+        {
+          "id": "extra-2027-01-01-theme-42",
+          "en": "Cramped",
+          "es": "Estrecho o agobiante",
+          "examples": [
+            "The bathroom feels [cramped].",
+            "The old flat was rather [cramped]."
+          ],
+          "variants": [
+            "Cramped"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "5. Descripción"
+        },
+        {
+          "id": "extra-2027-01-01-theme-43",
+          "en": "Cosy",
+          "es": "Acogedor",
+          "examples": [
+            "The room feels [cosy].",
+            "We made the bedroom [cosy]."
+          ],
+          "variants": [
+            "Cosy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "5. Descripción"
+        },
+        {
+          "id": "extra-2027-01-01-theme-44",
+          "en": "Cluttered",
+          "es": "Abarrotado de objetos",
+          "examples": [
+            "The desk looks [cluttered].",
+            "The hallway is too [cluttered]."
+          ],
+          "variants": [
+            "Cluttered"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "5. Descripción"
+        },
+        {
+          "id": "extra-2027-01-01-theme-45",
+          "en": "Run-down",
+          "es": "Destartalado o deteriorado",
+          "examples": [
+            "The building looks [run-down].",
+            "They renovated a [run-down] house."
+          ],
+          "variants": [
+            "Run-down"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "5. Descripción"
+        },
+        {
+          "id": "extra-2027-01-01-theme-46",
+          "en": "Open-plan",
+          "es": "Diáfano, de planta abierta",
+          "examples": [
+            "We have an [open-plan] kitchen.",
+            "The [open-plan] layout lets in more light."
+          ],
+          "variants": [
+            "Open-plan"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "5. Descripción"
+        },
+        {
+          "id": "extra-2027-01-01-theme-47",
+          "en": "Air out",
+          "es": "Ventilar",
+          "examples": [
+            "Open the windows to [air out] the room.",
+            "We need to [air out] the bedroom."
+          ],
+          "variants": [
+            "Air out"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-48",
+          "en": "Put together",
+          "es": "Montar",
+          "examples": [
+            "Can you [put together] the bookcase?",
+            "We need to [put together] the bed."
+          ],
+          "variants": [
+            "Put together"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-49",
+          "en": "Bleed a radiator",
+          "es": "Purgar un radiador",
+          "examples": [
+            "I need to [bleed a radiator].",
+            "Ask the plumber how to [bleed a radiator]."
+          ],
+          "variants": [
+            "Bleed a radiator"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-50",
+          "en": "Unblock",
+          "es": "Desatascar",
+          "examples": [
+            "We need to [unblock] the sink.",
+            "Can you [unblock] the drain?"
+          ],
+          "variants": [
+            "Unblock"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-51",
+          "en": "Plug in",
+          "es": "Enchufar",
+          "examples": [
+            "Please [plug in] the lamp.",
+            "Don't [plug in] a damaged appliance."
+          ],
+          "variants": [
+            "Plug in"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-52",
+          "en": "Unplug",
+          "es": "Desenchufar",
+          "examples": [
+            "Remember to [unplug] the iron.",
+            "Always [unplug] the toaster before cleaning."
+          ],
+          "variants": [
+            "Unplug"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-53",
+          "en": "Damp",
+          "es": "Humedad o húmedo",
+          "examples": [
+            "There's [damp] on the bedroom wall.",
+            "The towels are still [damp]."
+          ],
+          "variants": [
+            "Damp"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-54",
+          "en": "Drip",
+          "es": "Gotear",
+          "examples": [
+            "The tap continues to [drip].",
+            "Water began to [drip] from the ceiling."
+          ],
+          "variants": [
+            "Drip"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-55",
+          "en": "Leak",
+          "es": "Fuga",
+          "examples": [
+            "There's a [leak] under the sink.",
+            "The plumber repaired the [leak]."
+          ],
+          "variants": [
+            "Leak"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-56",
+          "en": "Crack",
+          "es": "Grieta",
+          "examples": [
+            "There's a [crack] in the ceiling.",
+            "The [crack] is getting wider."
+          ],
+          "variants": [
+            "Crack"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-57",
+          "en": "Peeling paint",
+          "es": "Pintura desconchada",
+          "examples": [
+            "The bathroom has [peeling paint].",
+            "Remove the [peeling paint] before redecorating."
+          ],
+          "variants": [
+            "Peeling paint"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-58",
+          "en": "Power cut",
+          "es": "Corte de luz",
+          "examples": [
+            "We had a [power cut] last night.",
+            "The freezer stopped during the [power cut]."
+          ],
+          "variants": [
+            "Power cut"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-59",
+          "en": "Blocked drain",
+          "es": "Desagüe atascado",
+          "examples": [
+            "There's a [blocked drain] in the bathroom.",
+            "The plumber cleared the [blocked drain]."
+          ],
+          "variants": [
+            "Blocked drain"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-60",
+          "en": "Condensation",
+          "es": "Condensación",
+          "examples": [
+            "There's [condensation] on the windows.",
+            "Ventilation helps reduce [condensation]."
+          ],
+          "variants": [
+            "Condensation"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-61",
+          "en": "Tenancy agreement",
+          "es": "Contrato de alquiler",
+          "examples": [
+            "Read the [tenancy agreement] carefully.",
+            "We signed the [tenancy agreement]."
+          ],
+          "variants": [
+            "Tenancy agreement"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-62",
+          "en": "Deposit",
+          "es": "Fianza",
+          "examples": [
+            "The landlord returned the [deposit].",
+            "We paid a [deposit] before moving in."
+          ],
+          "variants": [
+            "Deposit"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-63",
+          "en": "Removal van",
+          "es": "Furgoneta de mudanzas",
+          "examples": [
+            "We hired a [removal van].",
+            "The [removal van] arrived early."
+          ],
+          "variants": [
+            "Removal van"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-64",
+          "en": "Get a quote",
+          "es": "Pedir presupuesto",
+          "examples": [
+            "We need to [get a quote] for the repairs.",
+            "I'll [get a quote] from a plumber."
+          ],
+          "variants": [
+            "Get a quote"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-65",
+          "en": "The heating isn't working",
+          "es": "No funciona la calefacción",
+          "examples": [
+            "[The heating isn't working], so the house is cold.",
+            "I told the landlord, \"[The heating isn't working].\""
+          ],
+          "variants": [
+            "The heating isn't working"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-66",
+          "en": "The sink is blocked",
+          "es": "El fregadero está atascado",
+          "examples": [
+            "[The sink is blocked], so don't use it.",
+            "I called the plumber because [the sink is blocked]."
+          ],
+          "variants": [
+            "The sink is blocked"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-67",
+          "en": "The tap won't turn off",
+          "es": "El grifo no se cierra",
+          "examples": [
+            "[The tap won't turn off]; please help.",
+            "I called because [the tap won't turn off]."
+          ],
+          "variants": [
+            "The tap won't turn off"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-68",
+          "en": "Pulses",
+          "es": "Legumbres secas",
+          "examples": [
+            "[Pulses] are rich in fibre.",
+            "I cook [pulses] in large batches."
+          ],
+          "variants": [
+            "Pulses"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "1. Alimentos básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-69",
+          "en": "Chickpeas",
+          "es": "Garbanzos",
+          "examples": [
+            "Add [chickpeas] to the salad.",
+            "I make hummus with [chickpeas]."
+          ],
+          "variants": [
+            "Chickpeas"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "1. Alimentos básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-70",
+          "en": "Lentils",
+          "es": "Lentejas",
+          "examples": [
+            "Cook the [lentils] until tender.",
+            "We had [lentils] for lunch."
+          ],
+          "variants": [
+            "Lentils"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "1. Alimentos básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-71",
+          "en": "Kidney beans",
+          "es": "Alubias rojas",
+          "examples": [
+            "Add [kidney beans] to the chilli.",
+            "Rinse the canned [kidney beans]."
+          ],
+          "variants": [
+            "Kidney beans"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "1. Alimentos básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-72",
+          "en": "Oats",
+          "es": "Avena",
+          "examples": [
+            "I eat [oats] for breakfast.",
+            "Mix the [oats] with yoghurt."
+          ],
+          "variants": [
+            "Oats"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "1. Alimentos básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-73",
+          "en": "Buckwheat",
+          "es": "Trigo sarraceno",
+          "examples": [
+            "Cook the [buckwheat] in water.",
+            "[Buckwheat] is naturally gluten-free."
+          ],
+          "variants": [
+            "Buckwheat"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "1. Alimentos básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-74",
+          "en": "Cottage cheese",
+          "es": "Queso cottage",
+          "examples": [
+            "I added [cottage cheese] to the toast.",
+            "Keep the [cottage cheese] refrigerated."
+          ],
+          "variants": [
+            "Cottage cheese"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "1. Alimentos básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-75",
+          "en": "Wholemeal bread",
+          "es": "Pan integral",
+          "examples": [
+            "I prefer [wholemeal bread].",
+            "Toast two slices of [wholemeal bread]."
+          ],
+          "variants": [
+            "Wholemeal bread"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "1. Alimentos básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-76",
+          "en": "Blackberries",
+          "es": "Moras",
+          "examples": [
+            "We picked [blackberries] in the countryside.",
+            "Add [blackberries] to the yoghurt."
+          ],
+          "variants": [
+            "Blackberries"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "2. Variedades"
+        },
+        {
+          "id": "extra-2027-01-01-theme-77",
+          "en": "Gooseberries",
+          "es": "Grosellas espinosas",
+          "examples": [
+            "These [gooseberries] are tart.",
+            "She made jam with [gooseberries]."
+          ],
+          "variants": [
+            "Gooseberries"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "2. Variedades"
+        },
+        {
+          "id": "extra-2027-01-01-theme-78",
+          "en": "Raspberries",
+          "es": "Frambuesas",
+          "examples": [
+            "The [raspberries] are ripe.",
+            "Wash the [raspberries] gently."
+          ],
+          "variants": [
+            "Raspberries"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "2. Variedades"
+        },
+        {
+          "id": "extra-2027-01-01-theme-79",
+          "en": "Walnuts",
+          "es": "Nueces",
+          "examples": [
+            "Add chopped [walnuts] to the salad.",
+            "Store the [walnuts] in a cool place."
+          ],
+          "variants": [
+            "Walnuts"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "2. Variedades"
+        },
+        {
+          "id": "extra-2027-01-01-theme-80",
+          "en": "Hazelnuts",
+          "es": "Avellanas",
+          "examples": [
+            "Toast the [hazelnuts] gently.",
+            "The chocolate contains [hazelnuts]."
+          ],
+          "variants": [
+            "Hazelnuts"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "2. Variedades"
+        },
+        {
+          "id": "extra-2027-01-01-theme-81",
+          "en": "Pine nuts",
+          "es": "Piñones",
+          "examples": [
+            "Sprinkle [pine nuts] over the salad.",
+            "We made pesto with [pine nuts]."
+          ],
+          "variants": [
+            "Pine nuts"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "2. Variedades"
+        },
+        {
+          "id": "extra-2027-01-01-theme-82",
+          "en": "Peel",
+          "es": "Piel o cáscara de fruta",
+          "examples": [
+            "Remove the orange [peel].",
+            "Grate some lemon [peel]."
+          ],
+          "variants": [
+            "Peel"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "3. Partes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-83",
+          "en": "Rind",
+          "es": "Corteza gruesa",
+          "examples": [
+            "Cut off the watermelon [rind].",
+            "The cheese [rind] is quite hard."
+          ],
+          "variants": [
+            "Rind"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "3. Partes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-84",
+          "en": "Pip",
+          "es": "Pepita de fruta",
+          "examples": [
+            "Remove each [pip] from the apple.",
+            "I found a lemon [pip] in my drink."
+          ],
+          "variants": [
+            "Pip"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "3. Partes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-85",
+          "en": "Stone",
+          "es": "Hueso de fruta",
+          "examples": [
+            "Remove the peach [stone].",
+            "The avocado [stone] is large."
+          ],
+          "variants": [
+            "Stone"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "3. Partes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-86",
+          "en": "Stalk",
+          "es": "Tallo",
+          "examples": [
+            "Cut off the broccoli [stalk].",
+            "The celery [stalk] is crunchy."
+          ],
+          "variants": [
+            "Stalk"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "3. Partes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-87",
+          "en": "Pod",
+          "es": "Vaina",
+          "examples": [
+            "Open the pea [pod].",
+            "Each [pod] contains several peas."
+          ],
+          "variants": [
+            "Pod"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "3. Partes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-88",
+          "en": "Wholegrain",
+          "es": "De grano entero",
+          "examples": [
+            "Choose [wholegrain] cereal.",
+            "I bought [wholegrain] crackers."
+          ],
+          "variants": [
+            "Wholegrain"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "4. Características"
+        },
+        {
+          "id": "extra-2027-01-01-theme-89",
+          "en": "Unsweetened",
+          "es": "Sin azúcar añadido",
+          "examples": [
+            "I prefer [unsweetened] yoghurt.",
+            "Use [unsweetened] soya milk."
+          ],
+          "variants": [
+            "Unsweetened"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "4. Características"
+        },
+        {
+          "id": "extra-2027-01-01-theme-90",
+          "en": "Fortified",
+          "es": "Enriquecido con nutrientes",
+          "examples": [
+            "This milk is [fortified] with calcium.",
+            "I buy [fortified] cereal."
+          ],
+          "variants": [
+            "Fortified"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "4. Características"
+        },
+        {
+          "id": "extra-2027-01-01-theme-91",
+          "en": "Seedless",
+          "es": "Sin semillas",
+          "examples": [
+            "We bought [seedless] grapes.",
+            "This watermelon is [seedless]."
+          ],
+          "variants": [
+            "Seedless"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "4. Características"
+        },
+        {
+          "id": "extra-2027-01-01-theme-92",
+          "en": "Plant-based",
+          "es": "De origen vegetal",
+          "examples": [
+            "We tried a [plant-based] burger.",
+            "The café offers [plant-based] meals."
+          ],
+          "variants": [
+            "Plant-based"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "4. Características"
+        },
+        {
+          "id": "extra-2027-01-01-theme-93",
+          "en": "Crunchy",
+          "es": "Crujiente",
+          "examples": [
+            "The carrots are nice and [crunchy].",
+            "The croutons are still [crunchy]."
+          ],
+          "variants": [
+            "Crunchy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "5. Texturas y sabores"
+        },
+        {
+          "id": "extra-2027-01-01-theme-94",
+          "en": "Crispy",
+          "es": "Crujiente por fuera",
+          "examples": [
+            "The tofu is [crispy] outside.",
+            "I like [crispy] roast potatoes."
+          ],
+          "variants": [
+            "Crispy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "5. Texturas y sabores"
+        },
+        {
+          "id": "extra-2027-01-01-theme-95",
+          "en": "Tangy",
+          "es": "De sabor ácido intenso",
+          "examples": [
+            "The dressing is pleasantly [tangy].",
+            "This cheese has a [tangy] flavour."
+          ],
+          "variants": [
+            "Tangy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "5. Texturas y sabores"
+        },
+        {
+          "id": "extra-2027-01-01-theme-96",
+          "en": "Bland",
+          "es": "Soso",
+          "examples": [
+            "The soup tastes [bland].",
+            "The sauce is rather [bland]."
+          ],
+          "variants": [
+            "Bland"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "5. Texturas y sabores"
+        },
+        {
+          "id": "extra-2027-01-01-theme-97",
+          "en": "Astringent",
+          "es": "Astringente",
+          "examples": [
+            "Unripe persimmons can taste [astringent].",
+            "The tea has an [astringent] taste."
+          ],
+          "variants": [
+            "Astringent"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "5. Texturas y sabores"
+        },
+        {
+          "id": "extra-2027-01-01-theme-98",
+          "en": "Juicy",
+          "es": "Jugoso",
+          "examples": [
+            "The peach is very [juicy].",
+            "These oranges are sweet and [juicy]."
+          ],
+          "variants": [
+            "Juicy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "5. Texturas y sabores"
+        },
+        {
+          "id": "extra-2027-01-01-theme-99",
+          "en": "Ripen",
+          "es": "Madurar",
+          "examples": [
+            "Leave the pears to [ripen].",
+            "Bananas [ripen] quickly in warm rooms."
+          ],
+          "variants": [
+            "Ripen"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-100",
+          "en": "Thaw",
+          "es": "Descongelarse o descongelar",
+          "examples": [
+            "Leave the berries to [thaw] in the fridge.",
+            "The frozen dough needs time to [thaw]."
+          ],
+          "variants": [
+            "Thaw"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-101",
+          "en": "Go sour",
+          "es": "Agriarse",
+          "examples": [
+            "Milk can [go sour].",
+            "Don't let the cream [go sour]."
+          ],
+          "variants": [
+            "Go sour"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-102",
+          "en": "Go mouldy",
+          "es": "Enmohecerse",
+          "examples": [
+            "Bread can [go mouldy] in damp conditions.",
+            "The fruit may [go mouldy] if left too long."
+          ],
+          "variants": [
+            "Go mouldy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-103",
+          "en": "Unripe",
+          "es": "Sin madurar",
+          "examples": [
+            "These bananas are still [unripe].",
+            "The mango is [unripe]."
+          ],
+          "variants": [
+            "Unripe"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "7. Estado"
+        },
+        {
+          "id": "extra-2027-01-01-theme-104",
+          "en": "Overripe",
+          "es": "Demasiado maduro",
+          "examples": [
+            "These bananas are [overripe].",
+            "Use the [overripe] fruit in a smoothie."
+          ],
+          "variants": [
+            "Overripe"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "7. Estado"
+        },
+        {
+          "id": "extra-2027-01-01-theme-105",
+          "en": "Bruised",
+          "es": "Magullado",
+          "examples": [
+            "Some apples are [bruised].",
+            "Cut away the [bruised] part."
+          ],
+          "variants": [
+            "Bruised"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "7. Estado"
+        },
+        {
+          "id": "extra-2027-01-01-theme-106",
+          "en": "Shrivelled",
+          "es": "Arrugado por deshidratación",
+          "examples": [
+            "The grapes look [shrivelled].",
+            "These peppers are [shrivelled]."
+          ],
+          "variants": [
+            "Shrivelled"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "7. Estado"
+        },
+        {
+          "id": "extra-2027-01-01-theme-107",
+          "en": "Mushy",
+          "es": "Pastoso",
+          "examples": [
+            "The vegetables have gone [mushy].",
+            "The pasta is too [mushy]."
+          ],
+          "variants": [
+            "Mushy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "7. Estado"
+        },
+        {
+          "id": "extra-2027-01-01-theme-108",
+          "en": "Wilted",
+          "es": "Marchito",
+          "examples": [
+            "The lettuce leaves have [wilted].",
+            "The spinach looks [wilted]."
+          ],
+          "variants": [
+            "Wilted"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "7. Estado"
+        },
+        {
+          "id": "extra-2027-01-01-theme-109",
+          "en": "Perishable",
+          "es": "Perecedero",
+          "examples": [
+            "Keep [perishable] food refrigerated.",
+            "Milk is a [perishable] product."
+          ],
+          "variants": [
+            "Perishable"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "7. Estado"
+        },
+        {
+          "id": "extra-2027-01-01-theme-110",
+          "en": "Shelf life",
+          "es": "Vida útil",
+          "examples": [
+            "Milk has a short [shelf life].",
+            "Proper storage extends the [shelf life]."
+          ],
+          "variants": [
+            "Shelf life"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "8. Conservación y compra"
+        },
+        {
+          "id": "extra-2027-01-01-theme-111",
+          "en": "Use-by date",
+          "es": "Fecha de caducidad",
+          "examples": [
+            "Check the [use-by date].",
+            "Don't eat food after its [use-by date]."
+          ],
+          "variants": [
+            "Use-by date"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "8. Conservación y compra"
+        },
+        {
+          "id": "extra-2027-01-01-theme-112",
+          "en": "Best-before date",
+          "es": "Fecha de consumo preferente",
+          "examples": [
+            "Check the [best-before date].",
+            "The [best-before date] relates to quality."
+          ],
+          "variants": [
+            "Best-before date"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "8. Conservación y compra"
+        },
+        {
+          "id": "extra-2027-01-01-theme-113",
+          "en": "Airtight",
+          "es": "Hermético",
+          "examples": [
+            "Use an [airtight] container.",
+            "Make sure the lid is [airtight]."
+          ],
+          "variants": [
+            "Airtight"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "8. Conservación y compra"
+        },
+        {
+          "id": "extra-2027-01-01-theme-114",
+          "en": "Loose produce",
+          "es": "Fruta y verdura a granel",
+          "examples": [
+            "I buy [loose produce].",
+            "The shop sells [loose produce]."
+          ],
+          "variants": [
+            "Loose produce"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "8. Conservación y compra"
+        },
+        {
+          "id": "extra-2027-01-01-theme-115",
+          "en": "Dressing",
+          "es": "Aliño",
+          "examples": [
+            "I made a salad [dressing].",
+            "Pour the [dressing] over the salad."
+          ],
+          "variants": [
+            "Dressing"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-116",
+          "en": "Croutons",
+          "es": "Picatostes",
+          "examples": [
+            "Add [croutons] to the soup.",
+            "The [croutons] are crunchy."
+          ],
+          "variants": [
+            "Croutons"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-117",
+          "en": "It tastes a bit off",
+          "es": "Sabe un poco raro",
+          "examples": [
+            "[It tastes a bit off], so I won't eat it.",
+            "She said, \"[It tastes a bit off].\""
+          ],
+          "variants": [
+            "It tastes a bit off"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Food & Nutrition",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-118",
+          "en": "Saucepan",
+          "es": "Cazo o cacerola",
+          "examples": [
+            "Heat the milk in a [saucepan].",
+            "Wash the [saucepan]."
+          ],
+          "variants": [
+            "Saucepan"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "1. Utensilios básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-119",
+          "en": "Frying pan",
+          "es": "Sartén",
+          "examples": [
+            "Heat oil in a [frying pan].",
+            "The [frying pan] is hot."
+          ],
+          "variants": [
+            "Frying pan"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "1. Utensilios básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-120",
+          "en": "Baking tray",
+          "es": "Bandeja de horno",
+          "examples": [
+            "Place the vegetables on a [baking tray].",
+            "Grease the [baking tray]."
+          ],
+          "variants": [
+            "Baking tray"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "1. Utensilios básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-121",
+          "en": "Chopping board",
+          "es": "Tabla de cortar",
+          "examples": [
+            "Use a clean [chopping board].",
+            "Wash the [chopping board]."
+          ],
+          "variants": [
+            "Chopping board"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "1. Utensilios básicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-122",
+          "en": "Colander",
+          "es": "Escurridor",
+          "examples": [
+            "Drain the pasta in a [colander].",
+            "Rinse the vegetables in a [colander]."
+          ],
+          "variants": [
+            "Colander"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "2. Utensilios específicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-123",
+          "en": "Sieve",
+          "es": "Tamiz o colador fino",
+          "examples": [
+            "Pass the flour through a [sieve].",
+            "Strain the sauce using a [sieve]."
+          ],
+          "variants": [
+            "Sieve"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "2. Utensilios específicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-124",
+          "en": "Ladle",
+          "es": "Cucharón",
+          "examples": [
+            "Serve the soup with a [ladle].",
+            "Add a [ladle] of stock."
+          ],
+          "variants": [
+            "Ladle"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "2. Utensilios específicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-125",
+          "en": "Whisk",
+          "es": "Batidor de varillas",
+          "examples": [
+            "Beat the eggs with a [whisk].",
+            "Use a [whisk] to remove lumps."
+          ],
+          "variants": [
+            "Whisk"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "2. Utensilios específicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-126",
+          "en": "Grater",
+          "es": "Rallador",
+          "examples": [
+            "Use a [grater] for the carrots.",
+            "Wash the [grater]."
+          ],
+          "variants": [
+            "Grater"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "2. Utensilios específicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-127",
+          "en": "Peeler",
+          "es": "Pelador",
+          "examples": [
+            "Peel the potatoes with a [peeler].",
+            "This [peeler] is sharp."
+          ],
+          "variants": [
+            "Peeler"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "2. Utensilios específicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-128",
+          "en": "Tongs",
+          "es": "Pinzas de cocina",
+          "examples": [
+            "Turn the vegetables with [tongs].",
+            "Use [tongs] to lift the food."
+          ],
+          "variants": [
+            "Tongs"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "2. Utensilios específicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-129",
+          "en": "Rolling pin",
+          "es": "Rodillo",
+          "examples": [
+            "Roll out the dough with a [rolling pin].",
+            "Dust the [rolling pin] with flour."
+          ],
+          "variants": [
+            "Rolling pin"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "2. Utensilios específicos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-130",
+          "en": "Spout",
+          "es": "Pico vertedor",
+          "examples": [
+            "Pour through the [spout].",
+            "The kettle [spout] is blocked."
+          ],
+          "variants": [
+            "Spout"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-131",
+          "en": "Blade",
+          "es": "Cuchilla",
+          "examples": [
+            "The [blade] is sharp.",
+            "Remove the blender [blade] carefully."
+          ],
+          "variants": [
+            "Blade"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-132",
+          "en": "Hob",
+          "es": "Placa de cocina",
+          "examples": [
+            "Put the pan on the [hob].",
+            "Clean the [hob] after cooking."
+          ],
+          "variants": [
+            "Hob"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-133",
+          "en": "Non-stick",
+          "es": "Antiadherente",
+          "examples": [
+            "Use a [non-stick] pan.",
+            "The [non-stick] coating is scratched."
+          ],
+          "variants": [
+            "Non-stick"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "4. Materiales"
+        },
+        {
+          "id": "extra-2027-01-01-theme-134",
+          "en": "Cast iron",
+          "es": "Hierro fundido",
+          "examples": [
+            "This pan is made of [cast iron].",
+            "[Cast iron] retains heat well."
+          ],
+          "variants": [
+            "Cast iron"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "4. Materiales"
+        },
+        {
+          "id": "extra-2027-01-01-theme-135",
+          "en": "Ovenproof",
+          "es": "Apto para horno",
+          "examples": [
+            "Use an [ovenproof] dish.",
+            "Check that the bowl is [ovenproof]."
+          ],
+          "variants": [
+            "Ovenproof"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "4. Materiales"
+        },
+        {
+          "id": "extra-2027-01-01-theme-136",
+          "en": "Undercooked",
+          "es": "Poco hecho",
+          "examples": [
+            "The potatoes are [undercooked].",
+            "The rice is still [undercooked]."
+          ],
+          "variants": [
+            "Undercooked"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "5. Resultados"
+        },
+        {
+          "id": "extra-2027-01-01-theme-137",
+          "en": "Overcooked",
+          "es": "Demasiado hecho",
+          "examples": [
+            "The pasta is [overcooked].",
+            "These vegetables are [overcooked]."
+          ],
+          "variants": [
+            "Overcooked"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "5. Resultados"
+        },
+        {
+          "id": "extra-2027-01-01-theme-138",
+          "en": "Tender",
+          "es": "Tierno",
+          "examples": [
+            "Cook the lentils until [tender].",
+            "The roasted carrots are [tender]."
+          ],
+          "variants": [
+            "Tender"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "5. Resultados"
+        },
+        {
+          "id": "extra-2027-01-01-theme-139",
+          "en": "Dice",
+          "es": "Cortar en dados",
+          "examples": [
+            "[Dice] the onion into small cubes.",
+            "You need to [dice] the potatoes."
+          ],
+          "variants": [
+            "Dice"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "6. Técnicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-140",
+          "en": "Knead",
+          "es": "Amasar",
+          "examples": [
+            "[Knead] the dough for ten minutes.",
+            "You must [knead] the dough gently."
+          ],
+          "variants": [
+            "Knead"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "6. Técnicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-141",
+          "en": "Fold in",
+          "es": "Incorporar con movimientos envolventes",
+          "examples": [
+            "Gently [fold in] the flour.",
+            "[Fold in] the whipped egg whites."
+          ],
+          "variants": [
+            "Fold in"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "6. Técnicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-142",
+          "en": "Bring to the boil",
+          "es": "Llevar a ebullición",
+          "examples": [
+            "[Bring to the boil] before reducing the heat.",
+            "Add the stock and [bring to the boil]."
+          ],
+          "variants": [
+            "Bring to the boil"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "6. Técnicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-143",
+          "en": "Sauté",
+          "es": "Saltear",
+          "examples": [
+            "[Sauté] the onions in oil.",
+            "Gently [sauté] the mushrooms."
+          ],
+          "variants": [
+            "Sauté"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "6. Técnicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-144",
+          "en": "Baste",
+          "es": "Regar con jugos durante la cocción",
+          "examples": [
+            "[Baste] the vegetables with oil.",
+            "Use a spoon to [baste] the roast."
+          ],
+          "variants": [
+            "Baste"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "6. Técnicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-145",
+          "en": "Lumpy",
+          "es": "Con grumos",
+          "examples": [
+            "The sauce is [lumpy].",
+            "Whisk until the mixture is no longer [lumpy]."
+          ],
+          "variants": [
+            "Lumpy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-146",
+          "en": "Burnt",
+          "es": "Quemado",
+          "examples": [
+            "The toast is [burnt].",
+            "The bottom of the cake is [burnt]."
+          ],
+          "variants": [
+            "Burnt"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-147",
+          "en": "Curdled",
+          "es": "Cortado o cuajado de forma indeseada",
+          "examples": [
+            "The sauce has [curdled].",
+            "The milk looks [curdled]."
+          ],
+          "variants": [
+            "Curdled"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-148",
+          "en": "Batch cooking",
+          "es": "Cocinar por tandas",
+          "examples": [
+            "[Batch cooking] saves time.",
+            "I do [batch cooking] at weekends."
+          ],
+          "variants": [
+            "Batch cooking"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-149",
+          "en": "Meal prep",
+          "es": "Preparación anticipada de comidas",
+          "examples": [
+            "I spend Sunday on [meal prep].",
+            "These containers are useful for [meal prep]."
+          ],
+          "variants": [
+            "Meal prep"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-150",
+          "en": "Portion",
+          "es": "Ración",
+          "examples": [
+            "Freeze each [portion] separately.",
+            "I served a small [portion]."
+          ],
+          "variants": [
+            "Portion"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-151",
+          "en": "Season to taste",
+          "es": "Sazonar al gusto",
+          "examples": [
+            "[Season to taste] before serving.",
+            "Stir the soup and [season to taste]."
+          ],
+          "variants": [
+            "Season to taste"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-152",
+          "en": "Reduce the heat",
+          "es": "Bajar el fuego",
+          "examples": [
+            "[Reduce the heat] when the water boils.",
+            "Add the sauce and [reduce the heat]."
+          ],
+          "variants": [
+            "Reduce the heat"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-153",
+          "en": "Vacuum cleaner",
+          "es": "Aspiradora",
+          "examples": [
+            "The [vacuum cleaner] is upstairs.",
+            "Empty the [vacuum cleaner]."
+          ],
+          "variants": [
+            "Vacuum cleaner"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "1. Básico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-154",
+          "en": "Bucket",
+          "es": "Cubo",
+          "examples": [
+            "Fill the [bucket] with water.",
+            "Rinse the [bucket]."
+          ],
+          "variants": [
+            "Bucket"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "1. Básico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-155",
+          "en": "Sponge",
+          "es": "Esponja",
+          "examples": [
+            "Use a soft [sponge].",
+            "Rinse the [sponge] after use."
+          ],
+          "variants": [
+            "Sponge"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "1. Básico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-156",
+          "en": "Squeegee",
+          "es": "Limpiacristales de goma",
+          "examples": [
+            "Use a [squeegee] on the shower screen.",
+            "The [squeegee] removes excess water."
+          ],
+          "variants": [
+            "Squeegee"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-157",
+          "en": "Scrubbing brush",
+          "es": "Cepillo de fregar",
+          "examples": [
+            "Use a [scrubbing brush] on the tiles.",
+            "Rinse the [scrubbing brush]."
+          ],
+          "variants": [
+            "Scrubbing brush"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-158",
+          "en": "Lint roller",
+          "es": "Rodillo quitapelusas",
+          "examples": [
+            "Use a [lint roller] on the sofa.",
+            "The [lint roller] removes pet hair."
+          ],
+          "variants": [
+            "Lint roller"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-159",
+          "en": "Nozzle",
+          "es": "Boquilla",
+          "examples": [
+            "Attach the [nozzle] to the vacuum.",
+            "The spray [nozzle] is blocked."
+          ],
+          "variants": [
+            "Nozzle"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-160",
+          "en": "Filter",
+          "es": "Filtro",
+          "examples": [
+            "Clean the vacuum [filter].",
+            "Replace the [filter] regularly."
+          ],
+          "variants": [
+            "Filter"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-161",
+          "en": "Bristles",
+          "es": "Cerdas",
+          "examples": [
+            "The brush [bristles] are stiff.",
+            "Rinse dirt from the [bristles]."
+          ],
+          "variants": [
+            "Bristles"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "3. Componentes"
+        },
+        {
+          "id": "extra-2027-01-01-theme-162",
+          "en": "Bleach",
+          "es": "Lejía",
+          "examples": [
+            "Use [bleach] according to the label.",
+            "Never mix [bleach] with other cleaners."
+          ],
+          "variants": [
+            "Bleach"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "4. Productos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-163",
+          "en": "Degreaser",
+          "es": "Desengrasante",
+          "examples": [
+            "Apply [degreaser] to the greasy surface.",
+            "The [degreaser] removes oil."
+          ],
+          "variants": [
+            "Degreaser"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "4. Productos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-164",
+          "en": "Descaler",
+          "es": "Desincrustante antical",
+          "examples": [
+            "Use a suitable [descaler] for the kettle.",
+            "Follow the [descaler] instructions."
+          ],
+          "variants": [
+            "Descaler"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "4. Productos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-165",
+          "en": "Greasy",
+          "es": "Grasiento",
+          "examples": [
+            "The hob is [greasy].",
+            "The pan feels [greasy]."
+          ],
+          "variants": [
+            "Greasy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "5. Estado"
+        },
+        {
+          "id": "extra-2027-01-01-theme-166",
+          "en": "Dusty",
+          "es": "Polvoriento",
+          "examples": [
+            "The shelves are [dusty].",
+            "The room gets [dusty] quickly."
+          ],
+          "variants": [
+            "Dusty"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "5. Estado"
+        },
+        {
+          "id": "extra-2027-01-01-theme-167",
+          "en": "Grubby",
+          "es": "Sucio o mugriento",
+          "examples": [
+            "The door handles look [grubby].",
+            "These shoes are [grubby]."
+          ],
+          "variants": [
+            "Grubby"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "5. Estado"
+        },
+        {
+          "id": "extra-2027-01-01-theme-168",
+          "en": "Wipe down",
+          "es": "Limpiar pasando un paño",
+          "examples": [
+            "[Wipe down] the worktop.",
+            "Please [wipe down] the table."
+          ],
+          "variants": [
+            "Wipe down"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-169",
+          "en": "Scrub",
+          "es": "Frotar enérgicamente",
+          "examples": [
+            "[Scrub] the tiles with a brush.",
+            "We need to [scrub] the floor."
+          ],
+          "variants": [
+            "Scrub"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-170",
+          "en": "Sweep up",
+          "es": "Barrer y recoger",
+          "examples": [
+            "[Sweep up] the crumbs.",
+            "Please [sweep up] the broken glass."
+          ],
+          "variants": [
+            "Sweep up"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-171",
+          "en": "Soak",
+          "es": "Dejar en remojo",
+          "examples": [
+            "[Soak] the pan in warm water.",
+            "Leave the cloth to [soak]."
+          ],
+          "variants": [
+            "Soak"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-172",
+          "en": "Streak",
+          "es": "Marca o cerco al limpiar",
+          "examples": [
+            "There's a [streak] on the mirror.",
+            "Remove the [streak] with a clean cloth."
+          ],
+          "variants": [
+            "Streak"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-173",
+          "en": "Soap scum",
+          "es": "Residuos de jabón",
+          "examples": [
+            "Remove the [soap scum] from the shower.",
+            "[Soap scum] builds up on the tiles."
+          ],
+          "variants": [
+            "Soap scum"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-174",
+          "en": "Pet hair",
+          "es": "Pelo de mascota",
+          "examples": [
+            "The sofa is covered in [pet hair].",
+            "Vacuum the [pet hair] from the carpet."
+          ],
+          "variants": [
+            "Pet hair"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-175",
+          "en": "Spring cleaning",
+          "es": "Limpieza general a fondo",
+          "examples": [
+            "We're doing some [spring cleaning].",
+            "[Spring cleaning] takes all weekend."
+          ],
+          "variants": [
+            "Spring cleaning"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-176",
+          "en": "Laundry load",
+          "es": "Colada o carga de lavadora",
+          "examples": [
+            "Start a [laundry load].",
+            "Separate whites before each [laundry load]."
+          ],
+          "variants": [
+            "Laundry load"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-177",
+          "en": "Take the rubbish out",
+          "es": "Sacar la basura",
+          "examples": [
+            "Please [take the rubbish out].",
+            "I need to [take the rubbish out] tonight."
+          ],
+          "variants": [
+            "Take the rubbish out"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-178",
+          "en": "Hang out the washing",
+          "es": "Tender la ropa",
+          "examples": [
+            "I'll [hang out the washing].",
+            "It's sunny enough to [hang out the washing]."
+          ],
+          "variants": [
+            "Hang out the washing"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-179",
+          "en": "Wrist",
+          "es": "Muñeca",
+          "examples": [
+            "My [wrist] hurts when I type.",
+            "She wears a watch on her [wrist]."
+          ],
+          "variants": [
+            "Wrist"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "1. Básico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-180",
+          "en": "Forearm",
+          "es": "Antebrazo",
+          "examples": [
+            "I've got a scratch on my [forearm].",
+            "Rest your [forearm] on the table."
+          ],
+          "variants": [
+            "Forearm"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "1. Básico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-181",
+          "en": "Ankle",
+          "es": "Tobillo",
+          "examples": [
+            "I twisted my [ankle].",
+            "My [ankle] is swollen."
+          ],
+          "variants": [
+            "Ankle"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "1. Básico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-182",
+          "en": "Knuckle",
+          "es": "Nudillo",
+          "examples": [
+            "I've hurt my [knuckle].",
+            "He injured a [knuckle]."
+          ],
+          "variants": [
+            "Knuckle"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Partes específicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-183",
+          "en": "Palm",
+          "es": "Palma de la mano",
+          "examples": [
+            "Put the coin in your [palm].",
+            "My [palm] was sweaty."
+          ],
+          "variants": [
+            "Palm"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Partes específicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-184",
+          "en": "Calf",
+          "es": "Pantorrilla",
+          "examples": [
+            "I've got a cramp in my [calf].",
+            "Stretch your [calf] gently."
+          ],
+          "variants": [
+            "Calf"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Partes específicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-185",
+          "en": "Shin",
+          "es": "Espinilla",
+          "examples": [
+            "I bumped my [shin].",
+            "She's got a bruise on her [shin]."
+          ],
+          "variants": [
+            "Shin"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Partes específicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-186",
+          "en": "Heel",
+          "es": "Talón",
+          "examples": [
+            "These shoes rub against my [heel].",
+            "I've got a blister on my [heel]."
+          ],
+          "variants": [
+            "Heel"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Partes específicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-187",
+          "en": "Instep",
+          "es": "Empeine",
+          "examples": [
+            "These shoes are tight across my [instep].",
+            "I've hurt my [instep]."
+          ],
+          "variants": [
+            "Instep"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Partes específicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-188",
+          "en": "Shoulder blade",
+          "es": "Omóplato",
+          "examples": [
+            "I've got pain under my [shoulder blade].",
+            "Move your [shoulder blade] gently."
+          ],
+          "variants": [
+            "Shoulder blade"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Partes específicas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-189",
+          "en": "Tendon",
+          "es": "Tendón",
+          "examples": [
+            "A [tendon] connects muscle to bone.",
+            "She injured a [tendon]."
+          ],
+          "variants": [
+            "Tendon"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "3. Anatomía"
+        },
+        {
+          "id": "extra-2027-01-01-theme-190",
+          "en": "Ligament",
+          "es": "Ligamento",
+          "examples": [
+            "A [ligament] connects bones at a joint.",
+            "He damaged a [ligament]."
+          ],
+          "variants": [
+            "Ligament"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "3. Anatomía"
+        },
+        {
+          "id": "extra-2027-01-01-theme-191",
+          "en": "Cartilage",
+          "es": "Cartílago",
+          "examples": [
+            "The knee contains [cartilage].",
+            "The injury affected the [cartilage]."
+          ],
+          "variants": [
+            "Cartilage"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "3. Anatomía"
+        },
+        {
+          "id": "extra-2027-01-01-theme-192",
+          "en": "Spine",
+          "es": "Columna vertebral",
+          "examples": [
+            "Keep your [spine] straight.",
+            "The scan showed the [spine]."
+          ],
+          "variants": [
+            "Spine"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "3. Anatomía"
+        },
+        {
+          "id": "extra-2027-01-01-theme-193",
+          "en": "Bone marrow",
+          "es": "Médula ósea",
+          "examples": [
+            "Blood cells develop in [bone marrow].",
+            "The sample contained [bone marrow]."
+          ],
+          "variants": [
+            "Bone marrow"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "4. Tejidos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-194",
+          "en": "Muscle tissue",
+          "es": "Tejido muscular",
+          "examples": [
+            "Exercise affects [muscle tissue].",
+            "The scan showed [muscle tissue]."
+          ],
+          "variants": [
+            "Muscle tissue"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "4. Tejidos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-195",
+          "en": "Nerve ending",
+          "es": "Terminación nerviosa",
+          "examples": [
+            "A [nerve ending] detects stimuli.",
+            "The injury affected a [nerve ending]."
+          ],
+          "variants": [
+            "Nerve ending"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "4. Tejidos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-196",
+          "en": "Numb",
+          "es": "Entumecido",
+          "examples": [
+            "My fingers feel [numb].",
+            "My foot went [numb]."
+          ],
+          "variants": [
+            "Numb"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "5. Sensaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-197",
+          "en": "Stiff",
+          "es": "Rígido",
+          "examples": [
+            "My neck feels [stiff].",
+            "My shoulders are [stiff]."
+          ],
+          "variants": [
+            "Stiff"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "5. Sensaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-198",
+          "en": "Tingling",
+          "es": "Hormigueo",
+          "examples": [
+            "I felt [tingling] in my fingers.",
+            "The [tingling] gradually stopped."
+          ],
+          "variants": [
+            "Tingling"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "5. Sensaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-199",
+          "en": "Clench",
+          "es": "Apretar o cerrar con fuerza",
+          "examples": [
+            "Don't [clench] your jaw.",
+            "He began to [clench] his fists."
+          ],
+          "variants": [
+            "Clench"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "6. Movimiento"
+        },
+        {
+          "id": "extra-2027-01-01-theme-200",
+          "en": "Bend",
+          "es": "Doblar",
+          "examples": [
+            "[Bend] your knees slightly.",
+            "Try to [bend] your elbow."
+          ],
+          "variants": [
+            "Bend"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "6. Movimiento"
+        },
+        {
+          "id": "extra-2027-01-01-theme-201",
+          "en": "Shrug",
+          "es": "Encogerse de hombros",
+          "examples": [
+            "Don't [shrug] your shoulders during the exercise.",
+            "He could only [shrug] in response."
+          ],
+          "variants": [
+            "Shrug"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "6. Movimiento"
+        },
+        {
+          "id": "extra-2027-01-01-theme-202",
+          "en": "Blister",
+          "es": "Ampolla",
+          "examples": [
+            "I've got a [blister] on my heel.",
+            "The shoes caused a [blister]."
+          ],
+          "variants": [
+            "Blister"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-203",
+          "en": "Cramp",
+          "es": "Calambre",
+          "examples": [
+            "I've got a [cramp] in my calf.",
+            "The [cramp] woke me up."
+          ],
+          "variants": [
+            "Cramp"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-204",
+          "en": "Swelling",
+          "es": "Hinchazón",
+          "examples": [
+            "There's [swelling] around the ankle.",
+            "The [swelling] has gone down."
+          ],
+          "variants": [
+            "Swelling"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "7. Problemas"
+        },
+        {
+          "id": "extra-2027-01-01-theme-205",
+          "en": "Range of motion",
+          "es": "Amplitud de movimiento",
+          "examples": [
+            "The physiotherapist checked my [range of motion].",
+            "The exercise improves [range of motion]."
+          ],
+          "variants": [
+            "Range of motion"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-206",
+          "en": "Posture",
+          "es": "Postura corporal",
+          "examples": [
+            "Check your [posture] at your desk.",
+            "Good [posture] can reduce strain."
+          ],
+          "variants": [
+            "Posture"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-207",
+          "en": "I've got pins and needles",
+          "es": "Tengo hormigueo",
+          "examples": [
+            "[I've got pins and needles] in my foot.",
+            "I said, \"[I've got pins and needles].\""
+          ],
+          "variants": [
+            "I've got pins and needles"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-208",
+          "en": "My neck is stiff",
+          "es": "Tengo el cuello rígido",
+          "examples": [
+            "[My neck is stiff] after sleeping badly.",
+            "[My neck is stiff] this morning."
+          ],
+          "variants": [
+            "My neck is stiff"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-209",
+          "en": "Symptom",
+          "es": "Síntoma",
+          "examples": [
+            "A cough can be a [symptom].",
+            "Describe each [symptom] to the doctor."
+          ],
+          "variants": [
+            "Symptom"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "1. Básico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-210",
+          "en": "Prescription",
+          "es": "Receta médica",
+          "examples": [
+            "The doctor gave me a [prescription].",
+            "Collect the [prescription] from the pharmacy."
+          ],
+          "variants": [
+            "Prescription"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "1. Básico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-211",
+          "en": "Check-up",
+          "es": "Revisión médica",
+          "examples": [
+            "I booked a [check-up].",
+            "The dentist recommended a [check-up]."
+          ],
+          "variants": [
+            "Check-up"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "1. Básico"
+        },
+        {
+          "id": "extra-2027-01-01-theme-212",
+          "en": "Physiotherapist",
+          "es": "Fisioterapeuta",
+          "examples": [
+            "I saw a [physiotherapist].",
+            "The [physiotherapist] assessed my knee."
+          ],
+          "variants": [
+            "Physiotherapist"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "2. Especialidades"
+        },
+        {
+          "id": "extra-2027-01-01-theme-213",
+          "en": "Dermatologist",
+          "es": "Dermatólogo",
+          "examples": [
+            "The GP referred me to a [dermatologist].",
+            "The [dermatologist] examined my skin."
+          ],
+          "variants": [
+            "Dermatologist"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "2. Especialidades"
+        },
+        {
+          "id": "extra-2027-01-01-theme-214",
+          "en": "Optician",
+          "es": "Óptico",
+          "examples": [
+            "I booked an appointment with the [optician].",
+            "The [optician] checked my glasses."
+          ],
+          "variants": [
+            "Optician"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "2. Especialidades"
+        },
+        {
+          "id": "extra-2027-01-01-theme-215",
+          "en": "Blood test",
+          "es": "Análisis de sangre",
+          "examples": [
+            "I need a [blood test].",
+            "The [blood test] results arrived."
+          ],
+          "variants": [
+            "Blood test"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "3. Pruebas y material"
+        },
+        {
+          "id": "extra-2027-01-01-theme-216",
+          "en": "Swab",
+          "es": "Hisopo o muestra con hisopo",
+          "examples": [
+            "The nurse took a [swab].",
+            "The [swab] was sent to the laboratory."
+          ],
+          "variants": [
+            "Swab"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "3. Pruebas y material"
+        },
+        {
+          "id": "extra-2027-01-01-theme-217",
+          "en": "Stethoscope",
+          "es": "Estetoscopio",
+          "examples": [
+            "The doctor used a [stethoscope].",
+            "The [stethoscope] was cold."
+          ],
+          "variants": [
+            "Stethoscope"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "3. Pruebas y material"
+        },
+        {
+          "id": "extra-2027-01-01-theme-218",
+          "en": "Blood pressure cuff",
+          "es": "Manguito de tensión arterial",
+          "examples": [
+            "The nurse fitted a [blood pressure cuff].",
+            "The [blood pressure cuff] tightened."
+          ],
+          "variants": [
+            "Blood pressure cuff"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "3. Pruebas y material"
+        },
+        {
+          "id": "extra-2027-01-01-theme-219",
+          "en": "Ointment",
+          "es": "Pomada",
+          "examples": [
+            "Apply the [ointment] as directed.",
+            "The pharmacist supplied an [ointment]."
+          ],
+          "variants": [
+            "Ointment"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "4. Tratamientos y formatos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-220",
+          "en": "Eye drops",
+          "es": "Colirio",
+          "examples": [
+            "The doctor prescribed [eye drops].",
+            "Follow the instructions for the [eye drops]."
+          ],
+          "variants": [
+            "Eye drops"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "4. Tratamientos y formatos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-221",
+          "en": "Dressing pad",
+          "es": "Apósito",
+          "examples": [
+            "The nurse applied a [dressing pad].",
+            "Replace the [dressing pad] as instructed."
+          ],
+          "variants": [
+            "Dressing pad"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "4. Tratamientos y formatos"
+        },
+        {
+          "id": "extra-2027-01-01-theme-222",
+          "en": "Dizzy",
+          "es": "Mareado",
+          "examples": [
+            "I feel [dizzy] when I stand up.",
+            "She felt [dizzy] after the journey."
+          ],
+          "variants": [
+            "Dizzy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "5. Descripción"
+        },
+        {
+          "id": "extra-2027-01-01-theme-223",
+          "en": "Breathless",
+          "es": "Sin aliento",
+          "examples": [
+            "I felt [breathless] after climbing the stairs.",
+            "He became [breathless] during the walk."
+          ],
+          "variants": [
+            "Breathless"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "5. Descripción"
+        },
+        {
+          "id": "extra-2027-01-01-theme-224",
+          "en": "Hoarse",
+          "es": "Ronco",
+          "examples": [
+            "My voice is [hoarse].",
+            "She sounded [hoarse] this morning."
+          ],
+          "variants": [
+            "Hoarse"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "5. Descripción"
+        },
+        {
+          "id": "extra-2027-01-01-theme-225",
+          "en": "Recover from",
+          "es": "Recuperarse de",
+          "examples": [
+            "It takes time to [recover from] an operation.",
+            "She hopes to [recover from] the infection."
+          ],
+          "variants": [
+            "Recover from"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-226",
+          "en": "Come down with",
+          "es": "Empezar a padecer una enfermedad",
+          "examples": [
+            "I think I might [come down with] a cold.",
+            "People can [come down with] flu in winter."
+          ],
+          "variants": [
+            "Come down with"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-227",
+          "en": "Pass out",
+          "es": "Desmayarse",
+          "examples": [
+            "I felt as though I might [pass out].",
+            "He nearly managed to [pass out] in the heat."
+          ],
+          "variants": [
+            "Pass out"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "6. Acciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-228",
+          "en": "Sore throat",
+          "es": "Dolor de garganta",
+          "examples": [
+            "I've got a [sore throat].",
+            "The [sore throat] started yesterday."
+          ],
+          "variants": [
+            "Sore throat"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "7. Afecciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-229",
+          "en": "Runny nose",
+          "es": "Moqueo nasal",
+          "examples": [
+            "I've got a [runny nose].",
+            "A cold can cause a [runny nose]."
+          ],
+          "variants": [
+            "Runny nose"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "7. Afecciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-230",
+          "en": "Sprain",
+          "es": "Esguince",
+          "examples": [
+            "The doctor diagnosed a [sprain].",
+            "The [sprain] affected my ankle."
+          ],
+          "variants": [
+            "Sprain"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "7. Afecciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-231",
+          "en": "Rash",
+          "es": "Erupción cutánea",
+          "examples": [
+            "I've developed a [rash].",
+            "The doctor examined the [rash]."
+          ],
+          "variants": [
+            "Rash"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "7. Afecciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-232",
+          "en": "Follow-up appointment",
+          "es": "Cita de seguimiento",
+          "examples": [
+            "I booked a [follow-up appointment].",
+            "The [follow-up appointment] is next week."
+          ],
+          "variants": [
+            "Follow-up appointment"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-233",
+          "en": "Waiting list",
+          "es": "Lista de espera",
+          "examples": [
+            "I'm on the [waiting list].",
+            "The hospital has a long [waiting list]."
+          ],
+          "variants": [
+            "Waiting list"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-234",
+          "en": "Medical history",
+          "es": "Historial médico",
+          "examples": [
+            "The doctor asked about my [medical history].",
+            "Bring details of your [medical history]."
+          ],
+          "variants": [
+            "Medical history"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "8. Situaciones"
+        },
+        {
+          "id": "extra-2027-01-01-theme-235",
+          "en": "I'd like to book an appointment",
+          "es": "Quisiera pedir cita",
+          "examples": [
+            "[I'd like to book an appointment] with my GP.",
+            "I rang the surgery and said, \"[I'd like to book an appointment].\""
+          ],
+          "variants": [
+            "I'd like to book an appointment"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "9. Frases"
+        },
+        {
+          "id": "extra-2027-01-01-theme-236",
+          "en": "I'm feeling under the weather",
+          "es": "No me encuentro muy bien",
+          "examples": [
+            "[I'm feeling under the weather] today.",
+            "I told my colleague, \"[I'm feeling under the weather].\""
+          ],
+          "variants": [
+            "I'm feeling under the weather"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "9. Frases"
+        }
+      ]
     }
   ]
 }
