@@ -1451,7 +1451,8 @@
           ],
           "block": 2,
           "topic": "Food storage and leftovers",
-          "kind": ""
+          "kind": "",
+          "imageQuery": "stale sliced bread"
         },
         {
           "id": "daily-2026-12-21-storage-1",
@@ -1496,7 +1497,8 @@
           ],
           "block": 2,
           "topic": "Food storage and leftovers",
-          "kind": ""
+          "kind": "",
+          "imageQuery": "soggy bread"
         },
         {
           "id": "daily-2026-12-21-storage-4",
@@ -1511,7 +1513,8 @@
           ],
           "block": 2,
           "topic": "Food storage and leftovers",
-          "kind": ""
+          "kind": "",
+          "imageQuery": "mouldy bread"
         },
         {
           "id": "daily-2026-12-21-storage-5",
@@ -1526,7 +1529,8 @@
           ],
           "block": 2,
           "topic": "Food storage and leftovers",
-          "kind": ""
+          "kind": "",
+          "imageQuery": "rotten fruit"
         },
         {
           "id": "daily-2026-12-21-storage-6",
@@ -1541,7 +1545,8 @@
           ],
           "block": 2,
           "topic": "Food storage and leftovers",
-          "kind": ""
+          "kind": "",
+          "imageQuery": "old cooking oil"
         },
         {
           "id": "daily-2026-12-21-storage-7",
@@ -1820,7 +1825,8 @@
           "variants": [
             "Plug"
           ],
-          "block": 2
+          "block": 2,
+          "imageQuery": "British electrical plug Type G"
         },
         {
           "id": "daily-2026-12-25-12",
@@ -2841,7 +2847,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "1. Vocabulario básico",
-          "ipa": "/ˈtæŋk tɒp/"
+          "ipa": "/ˈtæŋk tɒp/",
+          "imageQuery": "sleeveless tank top shirt"
         },
         {
           "id": "extra-2026-12-28-clothes-6",
@@ -2862,7 +2869,8 @@
           "topic": "Clothes & Clothing",
           "section": "1. Vocabulario básico",
           "ipa": "/vest tɒp/",
-          "note": "BrE; US tank top"
+          "note": "BrE; US tank top",
+          "imageQuery": "sleeveless vest top shirt"
         },
         {
           "id": "extra-2026-12-28-clothes-7",
@@ -2903,7 +2911,8 @@
           "topic": "Clothes & Clothing",
           "section": "1. Vocabulario básico",
           "ipa": "/ˈweɪskəʊt/",
-          "note": "US vest; BrE vest suele referirse a camiseta interior"
+          "note": "US vest; BrE vest suele referirse a camiseta interior",
+          "imageQuery": "formal sleeveless waistcoat suit"
         },
         {
           "id": "extra-2026-12-28-clothes-9",
@@ -2923,7 +2932,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "1. Vocabulario básico",
-          "ipa": "/ˈʒiːleɪ/"
+          "ipa": "/ˈʒiːleɪ/",
+          "imageQuery": "padded sleeveless gilet jacket"
         },
         {
           "id": "extra-2026-12-28-clothes-10",
@@ -3003,7 +3013,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "1. Vocabulario básico",
-          "ipa": "/fliːs/"
+          "ipa": "/fliːs/",
+          "imageQuery": "fleece jacket clothing"
         },
         {
           "id": "extra-2026-12-28-clothes-14",
@@ -3244,7 +3255,8 @@
           "topic": "Clothes & Clothing",
           "section": "2. Específico y variedades",
           "ipa": "/taɪts/",
-          "note": "prenda completa hasta la cintura; stockings = medias separadas"
+          "note": "prenda completa hasta la cintura; stockings = medias separadas",
+          "imageQuery": "women opaque tights full length"
         },
         {
           "id": "extra-2026-12-28-clothes-26",
@@ -3265,7 +3277,8 @@
           "topic": "Clothes & Clothing",
           "section": "2. Específico y variedades",
           "ipa": "/ˈstɒkɪŋz/",
-          "note": "medias separadas, hasta el muslo; tights = pantis completos"
+          "note": "medias separadas, hasta el muslo; tights = pantis completos",
+          "imageQuery": "thigh high stockings"
         },
         {
           "id": "extra-2026-12-28-clothes-27",
@@ -3427,7 +3440,8 @@
           "topic": "Clothes & Clothing",
           "section": "2. Específico y variedades",
           "ipa": "/breɪsɪz/",
-          "note": "US suspenders; UK suspenders son ligas/tirantes de medias"
+          "note": "US suspenders; UK suspenders son ligas/tirantes de medias",
+          "imageQuery": "trouser suspenders braces"
         },
         {
           "id": "extra-2026-12-28-clothes-35",
@@ -3507,7 +3521,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "2. Específico y variedades",
-          "ipa": "/səʊl/"
+          "ipa": "/səʊl/",
+          "imageQuery": "sole human foot anatomy"
         },
         {
           "id": "extra-2026-12-28-clothes-39",
@@ -4047,7 +4062,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "4. Materiales y características",
-          "ipa": "/tʃekt/"
+          "ipa": "/tʃekt/",
+          "imageQuery": "checked fabric clothing"
         },
         {
           "id": "extra-2026-12-28-clothes-66",
@@ -4107,7 +4123,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "4. Materiales y características",
-          "ipa": "/pleɪn/"
+          "ipa": "/pleɪn/",
+          "imageQuery": "plain solid colour shirt"
         },
         {
           "id": "extra-2026-12-28-clothes-69",
@@ -4147,7 +4164,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "4. Materiales y características",
-          "ipa": "/ʃɪə/"
+          "ipa": "/ʃɪə/",
+          "imageQuery": "sheer transparent fabric"
         },
         {
           "id": "extra-2026-12-28-clothes-71",
@@ -4187,7 +4205,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "5. Descripción y valoración",
-          "ipa": "/taɪt/"
+          "ipa": "/taɪt/",
+          "imageQuery": "tight fitting trousers"
         },
         {
           "id": "extra-2026-12-28-clothes-73",
@@ -4207,7 +4226,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "5. Descripción y valoración",
-          "ipa": "/luːs/"
+          "ipa": "/luːs/",
+          "imageQuery": "loose fitting clothing"
         },
         {
           "id": "extra-2026-12-28-clothes-74",
@@ -4227,7 +4247,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "5. Descripción y valoración",
-          "ipa": "/ˈbæɡi/"
+          "ipa": "/ˈbæɡi/",
+          "imageQuery": "baggy trousers"
         },
         {
           "id": "extra-2026-12-28-clothes-75",
@@ -4247,7 +4268,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "5. Descripción y valoración",
-          "ipa": "/snʌɡ/"
+          "ipa": "/snʌɡ/",
+          "imageQuery": "close fitting sweater"
         },
         {
           "id": "extra-2026-12-28-clothes-76",
@@ -4287,7 +4309,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "5. Descripción y valoración",
-          "ipa": "/ˈfɪtɪd/"
+          "ipa": "/ˈfɪtɪd/",
+          "imageQuery": "fitted jacket tailoring"
         },
         {
           "id": "extra-2026-12-28-clothes-78",
@@ -4387,7 +4410,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "5. Descripción y valoración",
-          "ipa": "/ˈsiː θruː/"
+          "ipa": "/ˈsiː θruː/",
+          "imageQuery": "transparent sheer clothing fabric"
         },
         {
           "id": "extra-2026-12-28-clothes-83",
@@ -4428,7 +4452,8 @@
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
           "ipa": "/tə fɪt/",
-          "note": "fit = quedar de talla; suit = favorecer; match = combinar"
+          "note": "fit = quedar de talla; suit = favorecer; match = combinar",
+          "imageQuery": "person trying on trousers fitting room"
         },
         {
           "id": "extra-2026-12-28-clothes-85",
@@ -4449,7 +4474,8 @@
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
           "ipa": "/tə suːt/",
-          "note": "suit = favorecer o ser apropiado; fit = quedar de talla"
+          "note": "suit = favorecer o ser apropiado; fit = quedar de talla",
+          "imageQuery": "person trying on flattering jacket"
         },
         {
           "id": "extra-2026-12-28-clothes-86",
@@ -4470,7 +4496,8 @@
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
           "ipa": "/tə mætʃ/",
-          "note": "match = combinar; go with = combinar con"
+          "note": "match = combinar; go with = combinar con",
+          "imageQuery": "matching clothing outfit shoes bag"
         },
         {
           "id": "extra-2026-12-28-clothes-87",
@@ -4592,7 +4619,8 @@
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
           "ipa": "/tə dres ʌp/",
-          "note": "dress up for a party = arreglarse; dress up as = disfrazarse de"
+          "note": "dress up for a party = arreglarse; dress up as = disfrazarse de",
+          "imageQuery": "person dressed formally"
         },
         {
           "id": "extra-2026-12-28-clothes-93",
@@ -4635,7 +4663,8 @@
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
           "ipa": "/tə duː ʌp/",
-          "note": "do up your buttons/zip/belt; tie shoelaces = atar cordones"
+          "note": "do up your buttons/zip/belt; tie shoelaces = atar cordones",
+          "imageQuery": "hands buttoning shirt"
         },
         {
           "id": "extra-2026-12-28-clothes-95",
@@ -4655,7 +4684,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
-          "ipa": "/tə ʌnˈduː/"
+          "ipa": "/tə ʌnˈduː/",
+          "imageQuery": "hands unbuttoning shirt"
         },
         {
           "id": "extra-2026-12-28-clothes-96",
@@ -4695,7 +4725,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
-          "ipa": "/tə tʌk ɪn/"
+          "ipa": "/tə tʌk ɪn/",
+          "imageQuery": "person tucking shirt into trousers"
         },
         {
           "id": "extra-2026-12-28-clothes-98",
@@ -4715,7 +4746,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
-          "ipa": "/tə rəʊl ʌp/"
+          "ipa": "/tə rəʊl ʌp/",
+          "imageQuery": "person rolling shirt sleeves"
         },
         {
           "id": "extra-2026-12-28-clothes-99",
@@ -4816,7 +4848,8 @@
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
           "ipa": "/tə teɪk ɪn/",
-          "note": "estrechar una prenda; opposite let out"
+          "note": "estrechar una prenda; opposite let out",
+          "imageQuery": "tailor pinning waist of trousers"
         },
         {
           "id": "extra-2026-12-28-clothes-104",
@@ -4837,7 +4870,8 @@
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
           "ipa": "/tə let aʊt/",
-          "note": "ensanchar una prenda; opposite take in"
+          "note": "ensanchar una prenda; opposite take in",
+          "imageQuery": "tailoring trouser seam"
         },
         {
           "id": "extra-2026-12-28-clothes-105",
@@ -4858,7 +4892,8 @@
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
           "ipa": "/tə teɪk ʌp/",
-          "note": "shorten a hem; I need to take these trousers up = lo hago yo; have them taken up = me lo hacen"
+          "note": "shorten a hem; I need to take these trousers up = lo hago yo; have them taken up = me lo hacen",
+          "imageQuery": "sewing trousers hem shortening"
         },
         {
           "id": "extra-2026-12-28-clothes-106",
@@ -4878,7 +4913,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
-          "ipa": "/tə səʊ/"
+          "ipa": "/tə səʊ/",
+          "imageQuery": "needle sewing fabric"
         },
         {
           "id": "extra-2026-12-28-clothes-107",
@@ -4898,7 +4934,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
-          "ipa": "/tə ˈaɪən/"
+          "ipa": "/tə ˈaɪən/",
+          "imageQuery": "ironing shirt ironing board"
         },
         {
           "id": "extra-2026-12-28-clothes-108",
@@ -4939,7 +4976,8 @@
           "topic": "Clothes & Clothing",
           "section": "7. Estado y problemas",
           "ipa": "/tɔːn/",
-          "note": "torn = rasgado; past participle de tear; ripped suele sugerir desgarro o estilo de vaqueros rotos"
+          "note": "torn = rasgado; past participle de tear; ripped suele sugerir desgarro o estilo de vaqueros rotos",
+          "imageQuery": "torn fabric clothing tear"
         },
         {
           "id": "extra-2026-12-28-clothes-110",
@@ -4960,7 +4998,8 @@
           "topic": "Clothes & Clothing",
           "section": "7. Estado y problemas",
           "ipa": "/rɪpt/",
-          "note": "ripped = rasgado/roto; puede ser intencional (ripped jeans); torn es general"
+          "note": "ripped = rasgado/roto; puede ser intencional (ripped jeans); torn es general",
+          "imageQuery": "ripped jeans knees"
         },
         {
           "id": "extra-2026-12-28-clothes-111",
@@ -4980,7 +5019,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "7. Estado y problemas",
-          "ipa": "/freɪd/"
+          "ipa": "/freɪd/",
+          "imageQuery": "frayed hem denim fabric"
         },
         {
           "id": "extra-2026-12-28-clothes-112",
@@ -5040,7 +5080,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "7. Estado y problemas",
-          "ipa": "/ˈθredbeə/"
+          "ipa": "/ˈθredbeə/",
+          "imageQuery": "worn threadbare fabric"
         },
         {
           "id": "extra-2026-12-28-clothes-115",
@@ -5060,7 +5101,8 @@
           "date": "2026-12-28",
           "topic": "Clothes & Clothing",
           "section": "7. Estado y problemas",
-          "ipa": "/ˈbɒbəlz/"
+          "ipa": "/ˈbɒbəlz/",
+          "imageQuery": "fabric pilling wool jumper"
         },
         {
           "id": "extra-2026-12-28-clothes-116",
@@ -5511,7 +5553,8 @@
           "topic": "Clothes & Clothing",
           "section": "2. Específico y variedades",
           "ipa": "/ə ˈlædə/",
-          "note": "a ladder in BrE tights = carrera, US run"
+          "note": "a ladder in BrE tights = carrera, US run",
+          "imageQuery": "ladder run in nylon tights"
         }
       ]
     },
@@ -5916,7 +5959,8 @@
           "date": "2026-12-30",
           "topic": "Clothes & Clothing",
           "section": "6. Verbos y phrasal verbs",
-          "ipa": "/dres ʌp æz/"
+          "ipa": "/dres ʌp æz/",
+          "imageQuery": "person wearing fancy dress costume"
         },
         {
           "id": "extra-2026-12-30-clothing-collocations-22",
@@ -5996,7 +6040,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "1. Vivienda y espacios",
-          "ipa": "/flæt/"
+          "ipa": "/flæt/",
+          "imageQuery": "apartment building interior"
         },
         {
           "id": "extra-2027-01-01-theme-2",
@@ -6064,7 +6109,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "1. Vivienda y espacios",
-          "ipa": "/ˈlændɪŋ/"
+          "ipa": "/ˈlændɪŋ/",
+          "imageQuery": "stair landing domestic staircase"
         },
         {
           "id": "extra-2027-01-01-theme-6",
@@ -6098,7 +6144,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "1. Vivienda y espacios",
-          "ipa": "/lɒft/"
+          "ipa": "/lɒft/",
+          "imageQuery": "house attic loft"
         },
         {
           "id": "extra-2027-01-01-theme-8",
@@ -6336,7 +6383,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "3. Componentes",
-          "ipa": "/hɪndʒ/"
+          "ipa": "/hɪndʒ/",
+          "imageQuery": "door hinge mounted metal"
         },
         {
           "id": "extra-2027-01-01-theme-22",
@@ -6387,7 +6435,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "3. Componentes",
-          "ipa": "/lætʃ/"
+          "ipa": "/lætʃ/",
+          "imageQuery": "door latch bolt"
         },
         {
           "id": "extra-2027-01-01-theme-25",
@@ -6405,7 +6454,8 @@
           "topic": "Home & Household",
           "section": "3. Componentes",
           "ipa": "/ˈsɒkɪt/",
-          "note": "wall socket; plug = clavija"
+          "note": "wall socket; plug = clavija",
+          "imageQuery": "British electrical wall socket Type G"
         },
         {
           "id": "extra-2027-01-01-theme-26",
@@ -6423,7 +6473,8 @@
           "topic": "Home & Household",
           "section": "3. Componentes",
           "ipa": "/ɪkˈstenʃən liːd/",
-          "note": "US extension cord"
+          "note": "US extension cord",
+          "imageQuery": "UK electrical extension lead multi socket"
         },
         {
           "id": "extra-2027-01-01-theme-27",
@@ -6441,7 +6492,8 @@
           "topic": "Home & Household",
           "section": "3. Componentes",
           "ipa": "/fjuːz bɒks/",
-          "note": "consumer unit = cuadro moderno"
+          "note": "consumer unit = cuadro moderno",
+          "imageQuery": "residential electrical fuse box consumer unit"
         },
         {
           "id": "extra-2027-01-01-theme-28",
@@ -6459,7 +6511,8 @@
           "topic": "Home & Household",
           "section": "3. Componentes",
           "ipa": "/ˈbɔɪlə/",
-          "note": "have the boiler serviced"
+          "note": "have the boiler serviced",
+          "imageQuery": "domestic wall mounted boiler"
         },
         {
           "id": "extra-2027-01-01-theme-29",
@@ -6477,7 +6530,8 @@
           "topic": "Home & Household",
           "section": "3. Componentes",
           "ipa": "/ˈreɪdieɪtə/",
-          "note": "bleed a radiator"
+          "note": "bleed a radiator",
+          "imageQuery": "domestic central heating radiator"
         },
         {
           "id": "extra-2027-01-01-theme-30",
@@ -6494,7 +6548,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "3. Componentes",
-          "ipa": "/ˈθɜːməstæt/"
+          "ipa": "/ˈθɜːməstæt/",
+          "imageQuery": "home heating thermostat wall"
         },
         {
           "id": "extra-2027-01-01-theme-31",
@@ -6512,7 +6567,8 @@
           "topic": "Home & Household",
           "section": "3. Componentes",
           "ipa": "/ˈplʌɡhəʊl/",
-          "note": "drain = desagüe en sentido general"
+          "note": "drain = desagüe en sentido general",
+          "imageQuery": "sink drain plughole"
         },
         {
           "id": "extra-2027-01-01-theme-32",
@@ -6529,7 +6585,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "3. Componentes",
-          "ipa": "/ˈjuː bend/"
+          "ipa": "/ˈjuː bend/",
+          "imageQuery": "sink plumbing U bend trap"
         },
         {
           "id": "extra-2027-01-01-theme-33",
@@ -6546,7 +6603,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "3. Componentes",
-          "ipa": "/ˈstɒpkɒk/"
+          "ipa": "/ˈstɒpkɒk/",
+          "imageQuery": "water supply stopcock valve"
         },
         {
           "id": "extra-2027-01-01-theme-34",
@@ -6631,7 +6689,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "4. Materiales",
-          "ipa": "/ˈplɑːstə/"
+          "ipa": "/ˈplɑːstə/",
+          "imageQuery": "adhesive bandage plaster on finger"
         },
         {
           "id": "extra-2027-01-01-theme-39",
@@ -6887,7 +6946,8 @@
           "topic": "Home & Household",
           "section": "7. Problemas",
           "ipa": "/dæmp/",
-          "note": "damp walls; dampness = humedad"
+          "note": "damp walls; dampness = humedad",
+          "imageQuery": "damp patch on interior wall"
         },
         {
           "id": "extra-2027-01-01-theme-54",
@@ -6905,7 +6965,8 @@
           "topic": "Home & Household",
           "section": "7. Problemas",
           "ipa": "/drɪp/",
-          "note": "a dripping tap; leak = fuga (no necesariamente gotas)"
+          "note": "a dripping tap; leak = fuga (no necesariamente gotas)",
+          "imageQuery": "water dripping from kitchen tap"
         },
         {
           "id": "extra-2027-01-01-theme-55",
@@ -6923,7 +6984,8 @@
           "topic": "Home & Household",
           "section": "7. Problemas",
           "ipa": "/liːk/",
-          "note": "leaking pipe"
+          "note": "leaking pipe",
+          "imageQuery": "leaking water pipe under sink"
         },
         {
           "id": "extra-2027-01-01-theme-56",
@@ -6941,7 +7003,8 @@
           "topic": "Home & Household",
           "section": "7. Problemas",
           "ipa": "/kræk/",
-          "note": "hairline crack"
+          "note": "hairline crack",
+          "imageQuery": "cracked plaster wall"
         },
         {
           "id": "extra-2027-01-01-theme-57",
@@ -6958,7 +7021,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "7. Problemas",
-          "ipa": "/ˈpiːlɪŋ peɪnt/"
+          "ipa": "/ˈpiːlɪŋ peɪnt/",
+          "imageQuery": "peeling paint on wall"
         },
         {
           "id": "extra-2027-01-01-theme-58",
@@ -6975,7 +7039,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "7. Problemas",
-          "ipa": "/ˈpaʊə kʌt/"
+          "ipa": "/ˈpaʊə kʌt/",
+          "imageQuery": "dark household lit by candle"
         },
         {
           "id": "extra-2027-01-01-theme-59",
@@ -6992,7 +7057,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "7. Problemas",
-          "ipa": "/blɒkt dreɪn/"
+          "ipa": "/blɒkt dreɪn/",
+          "imageQuery": "blocked kitchen sink drain water"
         },
         {
           "id": "extra-2027-01-01-theme-60",
@@ -7009,7 +7075,8 @@
           "date": "2027-01-01",
           "topic": "Home & Household",
           "section": "7. Problemas",
-          "ipa": "/ˌkɒndenˈseɪʃən/"
+          "ipa": "/ˌkɒndenˈseɪʃən/",
+          "imageQuery": "condensation drops on window"
         },
         {
           "id": "extra-2027-01-01-theme-61",
@@ -7401,7 +7468,8 @@
           "topic": "Food & Nutrition",
           "section": "3. Partes",
           "ipa": "/raɪnd/",
-          "note": "outer rind; peel = piel que se retira; crust = corteza de pan"
+          "note": "outer rind; peel = piel que se retira; crust = corteza de pan",
+          "imageQuery": "orange rind peel"
         },
         {
           "id": "extra-2027-01-01-theme-84",
@@ -7419,7 +7487,8 @@
           "topic": "Food & Nutrition",
           "section": "3. Partes",
           "ipa": "/pɪp/",
-          "note": "apple pip; stone = hueso de fruta"
+          "note": "apple pip; stone = hueso de fruta",
+          "imageQuery": "apple seeds pips cut apple"
         },
         {
           "id": "extra-2027-01-01-theme-85",
@@ -7437,7 +7506,8 @@
           "topic": "Food & Nutrition",
           "section": "3. Partes",
           "ipa": "/stəʊn/",
-          "note": "peach stone; US pit"
+          "note": "peach stone; US pit",
+          "imageQuery": "peach stone pit cut fruit"
         },
         {
           "id": "extra-2027-01-01-theme-86",
@@ -7454,7 +7524,8 @@
           "date": "2027-01-01",
           "topic": "Food & Nutrition",
           "section": "3. Partes",
-          "ipa": "/stɔːk/"
+          "ipa": "/stɔːk/",
+          "imageQuery": "celery stalk"
         },
         {
           "id": "extra-2027-01-01-theme-87",
@@ -7471,7 +7542,8 @@
           "date": "2027-01-01",
           "topic": "Food & Nutrition",
           "section": "3. Partes",
-          "ipa": "/pɒd/"
+          "ipa": "/pɒd/",
+          "imageQuery": "pea pod open"
         },
         {
           "id": "extra-2027-01-01-theme-88",
@@ -7609,7 +7681,8 @@
           "date": "2027-01-01",
           "topic": "Food & Nutrition",
           "section": "5. Texturas y sabores",
-          "ipa": "/ˈtæŋi/"
+          "ipa": "/ˈtæŋi/",
+          "imageQuery": "lemon sliced"
         },
         {
           "id": "extra-2027-01-01-theme-96",
@@ -7835,7 +7908,8 @@
           "topic": "Food & Nutrition",
           "section": "7. Estado",
           "ipa": "/ˈwɪltɪd/",
-          "note": "wilted lettuce = lechuga mustia"
+          "note": "wilted lettuce = lechuga mustia",
+          "imageQuery": "wilted lettuce leaves"
         },
         {
           "id": "extra-2027-01-01-theme-109",
@@ -8935,7 +9009,8 @@
           "topic": "Cleaning",
           "section": "7. Problemas",
           "ipa": "/striːk/",
-          "note": "streak on a mirror"
+          "note": "streak on a mirror",
+          "imageQuery": "streaks on glass window"
         },
         {
           "id": "extra-2027-01-01-theme-173",
@@ -8953,7 +9028,8 @@
           "topic": "Cleaning",
           "section": "7. Problemas",
           "ipa": "/səʊp skʌm/",
-          "note": "soap scum on tiles"
+          "note": "soap scum on tiles",
+          "imageQuery": "soap scum shower glass"
         },
         {
           "id": "extra-2027-01-01-theme-174",
@@ -9123,7 +9199,8 @@
           "date": "2027-01-01",
           "topic": "Human Body",
           "section": "2. Partes específicas",
-          "ipa": "/pɑːm/"
+          "ipa": "/pɑːm/",
+          "imageQuery": "open human hand palm"
         },
         {
           "id": "extra-2027-01-01-theme-184",
@@ -9141,7 +9218,8 @@
           "topic": "Human Body",
           "section": "2. Partes específicas",
           "ipa": "/kɑːf/",
-          "note": "calf muscle; plural calves"
+          "note": "calf muscle; plural calves",
+          "imageQuery": "human lower leg calf anatomy"
         },
         {
           "id": "extra-2027-01-01-theme-185",
@@ -9402,7 +9480,8 @@
           "topic": "Human Body",
           "section": "6. Movimiento",
           "ipa": "/klentʃ/",
-          "note": "clench your jaw or fist"
+          "note": "clench your jaw or fist",
+          "imageQuery": "clenched human fist"
         },
         {
           "id": "extra-2027-01-01-theme-200",
@@ -9437,7 +9516,8 @@
           "topic": "Human Body",
           "section": "6. Movimiento",
           "ipa": "/ʃrʌɡ/",
-          "note": "shrug your shoulders"
+          "note": "shrug your shoulders",
+          "imageQuery": "person shrugging shoulders"
         },
         {
           "id": "extra-2027-01-01-theme-202",
@@ -9592,7 +9672,8 @@
           "date": "2027-01-01",
           "topic": "Health",
           "section": "1. Básico",
-          "ipa": "/prɪˈskrɪpʃən/"
+          "ipa": "/prɪˈskrɪpʃən/",
+          "imageQuery": "medical prescription paper"
         },
         {
           "id": "extra-2027-01-01-theme-211",
@@ -9798,7 +9879,8 @@
           "topic": "Health",
           "section": "5. Descripción",
           "ipa": "/ˈdɪzi/",
-          "note": "feel dizzy; light-headed = sensación de desvanecimiento"
+          "note": "feel dizzy; light-headed = sensación de desvanecimiento",
+          "imageQuery": "person experiencing dizziness"
         },
         {
           "id": "extra-2027-01-01-theme-223",
@@ -9833,7 +9915,8 @@
           "topic": "Health",
           "section": "5. Descripción",
           "ipa": "/hɔːs/",
-          "note": "hoarse voice"
+          "note": "hoarse voice",
+          "imageQuery": "person holding throat"
         },
         {
           "id": "extra-2027-01-01-theme-225",
@@ -10374,7 +10457,8 @@
           "category": "supplementary",
           "date": "2027-01-01",
           "topic": "Home & Household",
-          "section": "3. Partes y componentes"
+          "section": "3. Partes y componentes",
+          "imageQuery": "UK electrical consumer unit circuit breaker"
         },
         {
           "id": "extra-2027-01-01-deep-19",
@@ -10680,7 +10764,8 @@
           "category": "supplementary",
           "date": "2027-01-01",
           "topic": "Home & Household",
-          "section": "7. Estado y problemas"
+          "section": "7. Estado y problemas",
+          "imageQuery": "loose fitting clothing"
         },
         {
           "id": "extra-2027-01-01-deep-36",
@@ -11328,7 +11413,8 @@
           "category": "supplementary",
           "date": "2027-01-01",
           "topic": "Food & Nutrition",
-          "section": "7. Estado y problemas"
+          "section": "7. Estado y problemas",
+          "imageQuery": "sliced lemon"
         },
         {
           "id": "extra-2027-01-01-deep-72",
@@ -12246,7 +12332,8 @@
           "category": "supplementary",
           "date": "2027-01-01",
           "topic": "Cleaning",
-          "section": "2. Específico y variedades"
+          "section": "2. Específico y variedades",
+          "imageQuery": "laundry stain remover bottle"
         },
         {
           "id": "extra-2027-01-01-deep-123",
@@ -12768,7 +12855,8 @@
           "category": "supplementary",
           "date": "2027-01-01",
           "topic": "Human Body",
-          "section": "2. Específico y variedades"
+          "section": "2. Específico y variedades",
+          "imageQuery": "human head temple anatomy"
         },
         {
           "id": "extra-2027-01-01-deep-152",
@@ -12786,7 +12874,8 @@
           "category": "supplementary",
           "date": "2027-01-01",
           "topic": "Human Body",
-          "section": "2. Específico y variedades"
+          "section": "2. Específico y variedades",
+          "imageQuery": "back of neck human nape"
         },
         {
           "id": "extra-2027-01-01-deep-153",
@@ -13092,7 +13181,8 @@
           "category": "supplementary",
           "date": "2027-01-01",
           "topic": "Human Body",
-          "section": "2. Específico y variedades"
+          "section": "2. Específico y variedades",
+          "imageQuery": "sole human foot anatomy"
         },
         {
           "id": "extra-2027-01-01-deep-170",
@@ -13866,7 +13956,8 @@
           "category": "supplementary",
           "date": "2027-01-01",
           "topic": "Health",
-          "section": "4. Materiales y características"
+          "section": "4. Materiales y características",
+          "imageQuery": "adhesive bandage plaster on finger"
         },
         {
           "id": "extra-2027-01-01-deep-213",
@@ -14694,6 +14785,3018 @@
           "category": "supplementary",
           "date": "2027-01-01",
           "topic": "Clothes & Clothing",
+          "section": "9. Frases cotidianas"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "note": "Further thematic expansion with British IPA and contextual examples",
+      "items": [
+        {
+          "id": "extra-2027-01-01-deep-259",
+          "en": "Rubbish",
+          "es": "Basura",
+          "ipa": "/ˈrʌbɪʃ/",
+          "note": "take out the rubbish",
+          "examples": [
+            "The [rubbish] is piling up.",
+            "Put the [rubbish] outside."
+          ],
+          "variants": [
+            "Rubbish"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-260",
+          "en": "Recycling bin",
+          "es": "Cubo de reciclaje",
+          "ipa": "/riːˈsaɪklɪŋ bɪn/",
+          "note": "empty the recycling bin",
+          "examples": [
+            "Put the paper in the [recycling bin].",
+            "The [recycling bin] is full."
+          ],
+          "variants": [
+            "Recycling bin"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-261",
+          "en": "Clothes horse",
+          "es": "Tendedero plegable",
+          "ipa": "/kləʊðz hɔːs/",
+          "note": "folding clothes horse",
+          "examples": [
+            "The towels are on the [clothes horse].",
+            "We put the [clothes horse] by the window."
+          ],
+          "variants": [
+            "Clothes horse"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-262",
+          "en": "Washing machine",
+          "es": "Lavadora",
+          "ipa": "/ˈwɒʃɪŋ məˌʃiːn/",
+          "note": "load the washing machine",
+          "examples": [
+            "The [washing machine] is running.",
+            "I emptied the [washing machine]."
+          ],
+          "variants": [
+            "Washing machine"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-263",
+          "en": "Tumble dryer",
+          "es": "Secadora",
+          "ipa": "/ˈtʌmbəl ˌdraɪə/",
+          "note": "tumble dryer filter",
+          "examples": [
+            "The [tumble dryer] is full.",
+            "This shirt can't go in the [tumble dryer]."
+          ],
+          "variants": [
+            "Tumble dryer"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-264",
+          "en": "Dishwasher",
+          "es": "Lavavajillas",
+          "ipa": "/ˈdɪʃwɒʃə/",
+          "note": "load the dishwasher",
+          "examples": [
+            "The [dishwasher] has finished.",
+            "Please empty the [dishwasher]."
+          ],
+          "variants": [
+            "Dishwasher"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-265",
+          "en": "Ironing board",
+          "es": "Tabla de planchar",
+          "ipa": "/ˈaɪənɪŋ bɔːd/",
+          "note": "fold up the ironing board",
+          "examples": [
+            "The [ironing board] is in the cupboard.",
+            "Set up the [ironing board]."
+          ],
+          "variants": [
+            "Ironing board"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-266",
+          "en": "Iron",
+          "es": "Plancha",
+          "ipa": "/ˈaɪən/",
+          "note": "steam iron",
+          "examples": [
+            "The [iron] is still hot.",
+            "I switched off the [iron]."
+          ],
+          "variants": [
+            "Iron"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-267",
+          "en": "Carpet cleaner",
+          "es": "Limpiador de alfombras",
+          "ipa": "/ˈkɑːpɪt ˌkliːnə/",
+          "note": "carpet cleaning machine",
+          "examples": [
+            "We hired a [carpet cleaner].",
+            "The [carpet cleaner] removed the marks."
+          ],
+          "variants": [
+            "Carpet cleaner"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-268",
+          "en": "Floor brush",
+          "es": "Cepillo para suelos",
+          "ipa": "/flɔː brʌʃ/",
+          "note": "stiff floor brush",
+          "examples": [
+            "Use a [floor brush] on the tiles.",
+            "The [floor brush] has worn bristles."
+          ],
+          "variants": [
+            "Floor brush"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-269",
+          "en": "Handheld vacuum",
+          "es": "Aspiradora de mano",
+          "ipa": "/ˈhændheld ˈvækjuːm/",
+          "note": "cordless handheld vacuum",
+          "examples": [
+            "I used a [handheld vacuum] on the sofa.",
+            "The [handheld vacuum] needs charging."
+          ],
+          "variants": [
+            "Handheld vacuum"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-270",
+          "en": "Window scraper",
+          "es": "Rascador de cristales",
+          "ipa": "/ˈwɪndəʊ ˌskreɪpə/",
+          "note": "glass window scraper",
+          "examples": [
+            "The [window scraper] is in the drawer.",
+            "I bought a [window scraper] for the paint spots."
+          ],
+          "variants": [
+            "Window scraper"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-271",
+          "en": "Spray bottle",
+          "es": "Pulverizador",
+          "ipa": "/spreɪ ˈbɒtəl/",
+          "note": "empty spray bottle",
+          "examples": [
+            "The [spray bottle] is almost empty.",
+            "Label the [spray bottle] clearly."
+          ],
+          "variants": [
+            "Spray bottle"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-272",
+          "en": "Cleaning caddy",
+          "es": "Cesta para productos de limpieza",
+          "ipa": "/ˈkliːnɪŋ ˌkædi/",
+          "note": "portable cleaning caddy",
+          "examples": [
+            "The cloths are in the [cleaning caddy].",
+            "Carry the [cleaning caddy] upstairs."
+          ],
+          "variants": [
+            "Cleaning caddy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-273",
+          "en": "Drum",
+          "es": "Tambor de lavadora",
+          "ipa": "/drʌm/",
+          "note": "washing machine drum",
+          "examples": [
+            "The [drum] is full of clothes.",
+            "There's a coin inside the [drum]."
+          ],
+          "variants": [
+            "Drum"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-274",
+          "en": "Lint filter",
+          "es": "Filtro de pelusas",
+          "ipa": "/lɪnt ˈfɪltə/",
+          "note": "clean the lint filter",
+          "examples": [
+            "The [lint filter] is clogged.",
+            "I checked the [lint filter]."
+          ],
+          "variants": [
+            "Lint filter"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-275",
+          "en": "Brush head",
+          "es": "Cabezal del cepillo",
+          "ipa": "/brʌʃ hed/",
+          "note": "replacement brush head",
+          "examples": [
+            "The [brush head] is worn.",
+            "Fit the new [brush head]."
+          ],
+          "variants": [
+            "Brush head"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-276",
+          "en": "Door seal",
+          "es": "Junta de la puerta",
+          "ipa": "/dɔː siːl/",
+          "note": "washing machine door seal",
+          "examples": [
+            "Water collects in the [door seal].",
+            "The [door seal] has a tear."
+          ],
+          "variants": [
+            "Door seal"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-277",
+          "en": "Dust compartment",
+          "es": "Depósito de polvo",
+          "ipa": "/dʌst kəmˈpɑːtmənt/",
+          "note": "empty the dust compartment",
+          "examples": [
+            "The [dust compartment] is full.",
+            "I rinsed the [dust compartment]."
+          ],
+          "variants": [
+            "Dust compartment"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-278",
+          "en": "Liquid detergent",
+          "es": "Detergente líquido",
+          "ipa": "/ˈlɪkwɪd dɪˈtɜːdʒənt/",
+          "note": "laundry liquid detergent",
+          "examples": [
+            "We use [liquid detergent].",
+            "The [liquid detergent] is in the cupboard."
+          ],
+          "variants": [
+            "Liquid detergent"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-279",
+          "en": "Laundry capsule",
+          "es": "Cápsula de detergente",
+          "ipa": "/ˈlɔːndri ˌkæpsjuːl/",
+          "note": "laundry detergent capsule",
+          "examples": [
+            "I put a [laundry capsule] in the drum.",
+            "The [laundry capsule] dissolved during the wash."
+          ],
+          "variants": [
+            "Laundry capsule"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-280",
+          "en": "Dishwasher tablet",
+          "es": "Pastilla de lavavajillas",
+          "ipa": "/ˈdɪʃwɒʃə ˈtæblət/",
+          "note": "dishwasher tablet compartment",
+          "examples": [
+            "Put a [dishwasher tablet] in the dispenser.",
+            "The [dishwasher tablet] didn't dissolve."
+          ],
+          "variants": [
+            "Dishwasher tablet"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-281",
+          "en": "Rinse aid",
+          "es": "Abrillantador de lavavajillas",
+          "ipa": "/rɪns eɪd/",
+          "note": "dishwasher rinse aid",
+          "examples": [
+            "The [rinse aid] light is on.",
+            "The bottle contains [rinse aid]."
+          ],
+          "variants": [
+            "Rinse aid"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-282",
+          "en": "Furniture polish",
+          "es": "Limpiamuebles o abrillantador",
+          "ipa": "/ˈfɜːnɪtʃə ˌpɒlɪʃ/",
+          "note": "wood furniture polish",
+          "examples": [
+            "The [furniture polish] is under the sink.",
+            "I used [furniture polish] on the sideboard."
+          ],
+          "variants": [
+            "Furniture polish"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-283",
+          "en": "Glass cleaner",
+          "es": "Limpiacristales",
+          "ipa": "/ɡlɑːs ˈkliːnə/",
+          "note": "streak-free glass cleaner",
+          "examples": [
+            "The [glass cleaner] is nearly empty.",
+            "I bought a new [glass cleaner]."
+          ],
+          "variants": [
+            "Glass cleaner"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-284",
+          "en": "Non-abrasive",
+          "es": "No abrasivo",
+          "ipa": "/ˌnɒn əˈbreɪsɪv/",
+          "note": "non-abrasive cleaner",
+          "examples": [
+            "Use a [non-abrasive] cloth.",
+            "This cleaner is [non-abrasive]."
+          ],
+          "variants": [
+            "Non-abrasive"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-285",
+          "en": "Sparkling",
+          "es": "Reluciente",
+          "ipa": "/ˈspɑːklɪŋ/",
+          "note": "sparkling clean",
+          "examples": [
+            "The sink is [sparkling] clean.",
+            "The glasses are [sparkling]."
+          ],
+          "variants": [
+            "Sparkling"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-286",
+          "en": "Sticky",
+          "es": "Pegajoso",
+          "ipa": "/ˈstɪki/",
+          "note": "sticky residue",
+          "examples": [
+            "The worktop feels [sticky].",
+            "The floor is still [sticky]."
+          ],
+          "variants": [
+            "Sticky"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-287",
+          "en": "Gunky",
+          "es": "Sucio con sustancia pegajosa",
+          "ipa": "/ˈɡʌŋki/",
+          "note": "informal: gunky filter",
+          "examples": [
+            "The filter is [gunky].",
+            "The plughole looks [gunky]."
+          ],
+          "variants": [
+            "Gunky"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-288",
+          "en": "Dust-free",
+          "es": "Sin polvo",
+          "ipa": "/ˈdʌst friː/",
+          "note": "dust-free surface",
+          "examples": [
+            "Keep the keyboard [dust-free].",
+            "The shelf is finally [dust-free]."
+          ],
+          "variants": [
+            "Dust-free"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-289",
+          "en": "Wipe off",
+          "es": "Quitar pasando un paño",
+          "ipa": "/waɪp ɒf/",
+          "note": "wipe off crumbs",
+          "examples": [
+            "I'll [wipe off] the marks.",
+            "Can you [wipe off] the excess polish?"
+          ],
+          "variants": [
+            "Wipe off"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-290",
+          "en": "Clean out",
+          "es": "Vaciar y limpiar",
+          "ipa": "/kliːn aʊt/",
+          "note": "clean out the fridge",
+          "examples": [
+            "I need to [clean out] the fridge.",
+            "Let's [clean out] the cupboard."
+          ],
+          "variants": [
+            "Clean out"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-291",
+          "en": "Clear away",
+          "es": "Retirar y recoger",
+          "ipa": "/klɪər əˈweɪ/",
+          "note": "clear away the plates",
+          "examples": [
+            "I'll [clear away] the plates.",
+            "Can you [clear away] the rubbish?"
+          ],
+          "variants": [
+            "Clear away"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-292",
+          "en": "Sweep",
+          "es": "Barrer",
+          "ipa": "/swiːp/",
+          "note": "sweep the floor",
+          "examples": [
+            "I'll [sweep] the kitchen.",
+            "Remember to [sweep] under the table."
+          ],
+          "variants": [
+            "Sweep"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-293",
+          "en": "Wash down",
+          "es": "Lavar una superficie",
+          "ipa": "/wɒʃ daʊn/",
+          "note": "wash down the walls",
+          "examples": [
+            "We need to [wash down] the walls.",
+            "Can you [wash down] the tiles?"
+          ],
+          "variants": [
+            "Wash down"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-294",
+          "en": "Polish",
+          "es": "Abrillantar",
+          "ipa": "/ˈpɒlɪʃ/",
+          "note": "polish the furniture",
+          "examples": [
+            "I'll [polish] the table.",
+            "We need to [polish] the silver."
+          ],
+          "variants": [
+            "Polish"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-295",
+          "en": "Air-dry",
+          "es": "Secar al aire",
+          "ipa": "/ˈeə draɪ/",
+          "note": "air-dry clothes",
+          "examples": [
+            "Leave the dishes to [air-dry].",
+            "I prefer to [air-dry] my laundry."
+          ],
+          "variants": [
+            "Air-dry"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-296",
+          "en": "Fold up",
+          "es": "Doblar",
+          "ipa": "/fəʊld ʌp/",
+          "note": "fold up towels",
+          "examples": [
+            "Could you [fold up] the towels?",
+            "I need to [fold up] the sheets."
+          ],
+          "variants": [
+            "Fold up"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-297",
+          "en": "Sort the laundry",
+          "es": "Separar la colada",
+          "ipa": "/sɔːt ðə ˈlɔːndri/",
+          "note": "sort by colour",
+          "examples": [
+            "I'll [sort the laundry] before washing.",
+            "Can you [sort the laundry] into different piles?"
+          ],
+          "variants": [
+            "Sort the laundry"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-298",
+          "en": "Unclog",
+          "es": "Desatascar",
+          "ipa": "/ʌnˈklɒɡ/",
+          "note": "unclog a drain",
+          "examples": [
+            "We need to [unclog] the drain.",
+            "I'll try to [unclog] the nozzle."
+          ],
+          "variants": [
+            "Unclog"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-299",
+          "en": "Residue",
+          "es": "Residuo adherido",
+          "ipa": "/ˈrezɪdjuː/",
+          "note": "sticky residue",
+          "examples": [
+            "There's [residue] on the glass.",
+            "The cleaner left a white [residue]."
+          ],
+          "variants": [
+            "Residue"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-300",
+          "en": "Lint",
+          "es": "Pelusa textil",
+          "ipa": "/lɪnt/",
+          "note": "remove lint",
+          "examples": [
+            "There's [lint] on my trousers.",
+            "The filter collects [lint]."
+          ],
+          "variants": [
+            "Lint"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-301",
+          "en": "Crumbs",
+          "es": "Migas",
+          "ipa": "/krʌmz/",
+          "note": "sweep up crumbs",
+          "examples": [
+            "There are [crumbs] under the table.",
+            "I brushed the [crumbs] off the seat."
+          ],
+          "variants": [
+            "Crumbs"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-302",
+          "en": "Smudge",
+          "es": "Borrón o marca difusa",
+          "ipa": "/smʌdʒ/",
+          "note": "fingerprint smudge",
+          "examples": [
+            "There's a [smudge] on the mirror.",
+            "The cloth removed the [smudge]."
+          ],
+          "variants": [
+            "Smudge"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-303",
+          "en": "Scuff mark",
+          "es": "Marca de roce",
+          "ipa": "/skʌf mɑːk/",
+          "note": "black scuff mark",
+          "examples": [
+            "There's a [scuff mark] on the floor.",
+            "I noticed a [scuff mark] on the skirting board."
+          ],
+          "variants": [
+            "Scuff mark"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-304",
+          "en": "Clump",
+          "es": "Grumo o pegote",
+          "ipa": "/klʌmp/",
+          "note": "clump of hair",
+          "examples": [
+            "There's a [clump] of hair in the brush.",
+            "A [clump] of dust fell out."
+          ],
+          "variants": [
+            "Clump"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-305",
+          "en": "Household chores",
+          "es": "Tareas domésticas",
+          "ipa": "/ˈhaʊshəʊld tʃɔːz/",
+          "note": "share household chores",
+          "examples": [
+            "We share the [household chores].",
+            "I usually do the [household chores] on Saturday."
+          ],
+          "variants": [
+            "Household chores"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "8. Situaciones prácticas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-306",
+          "en": "Hand wash only",
+          "es": "Solo lavado a mano",
+          "ipa": "/hænd wɒʃ ˈəʊnli/",
+          "note": "care label instruction",
+          "examples": [
+            "The label says [hand wash only].",
+            "This garment is [hand wash only]."
+          ],
+          "variants": [
+            "Hand wash only"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "8. Situaciones prácticas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-307",
+          "en": "Wash separately",
+          "es": "Lavar por separado",
+          "ipa": "/wɒʃ ˈseprətli/",
+          "note": "wash separately on first wash",
+          "examples": [
+            "The label says to [wash separately].",
+            "Remember to [wash separately] on the first wash."
+          ],
+          "variants": [
+            "Wash separately"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "8. Situaciones prácticas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-308",
+          "en": "Deep clean",
+          "es": "Limpieza a fondo",
+          "ipa": "/diːp kliːn/",
+          "note": "give a room a deep clean",
+          "examples": [
+            "The kitchen needs a [deep clean].",
+            "We arranged a [deep clean] before moving in."
+          ],
+          "variants": [
+            "Deep clean"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "8. Situaciones prácticas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-309",
+          "en": "I've got a load of washing on",
+          "es": "Tengo una lavadora puesta",
+          "ipa": "/aɪv ɡɒt ə ləʊd əv ˈwɒʃɪŋ ɒn/",
+          "note": "put a load of washing on",
+          "examples": [
+            "[I've got a load of washing on] at the moment.",
+            "I can't leave yet; [I've got a load of washing on]."
+          ],
+          "variants": [
+            "I've got a load of washing on"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "9. Frases cotidianas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-310",
+          "en": "The bin needs emptying",
+          "es": "Hay que vaciar el cubo",
+          "ipa": "/ðə bɪn niːdz ˈemptiɪŋ/",
+          "note": "need + -ing",
+          "examples": [
+            "[The bin needs emptying] before we leave.",
+            "[The bin needs emptying]; it's overflowing."
+          ],
+          "variants": [
+            "The bin needs emptying"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "9. Frases cotidianas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-311",
+          "en": "The floor is still wet",
+          "es": "El suelo sigue mojado",
+          "ipa": "/ðə flɔː ɪz stɪl wet/",
+          "note": "wet floor",
+          "examples": [
+            "[The floor is still wet] after mopping.",
+            "Be careful: [the floor is still wet]."
+          ],
+          "variants": [
+            "The floor is still wet"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cleaning",
+          "section": "9. Frases cotidianas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-312",
+          "en": "Face",
+          "es": "Cara",
+          "ipa": "/feɪs/",
+          "note": "wash your face",
+          "examples": [
+            "Wash your [face].",
+            "I covered my [face]."
+          ],
+          "variants": [
+            "Face"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-313",
+          "en": "Chest",
+          "es": "Pecho, tórax",
+          "ipa": "/tʃest/",
+          "note": "upper chest",
+          "examples": [
+            "My [chest] feels tight.",
+            "The strap crosses my [chest]."
+          ],
+          "variants": [
+            "Chest"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-314",
+          "en": "Abdomen",
+          "es": "Abdomen",
+          "ipa": "/ˈæbdəmən/",
+          "note": "lower abdomen",
+          "examples": [
+            "The scan shows the [abdomen].",
+            "The doctor examined my [abdomen]."
+          ],
+          "variants": [
+            "Abdomen"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-315",
+          "en": "Scalp",
+          "es": "Cuero cabelludo",
+          "ipa": "/skælp/",
+          "note": "dry scalp",
+          "examples": [
+            "My [scalp] feels itchy.",
+            "The shampoo irritated my [scalp]."
+          ],
+          "variants": [
+            "Scalp"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-316",
+          "en": "Forehead",
+          "es": "Frente",
+          "ipa": "/ˈfɔːhed/",
+          "note": "wrinkled forehead",
+          "examples": [
+            "He wiped his [forehead].",
+            "She frowned and wrinkled her [forehead]."
+          ],
+          "variants": [
+            "Forehead"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-317",
+          "en": "Cheek",
+          "es": "Mejilla",
+          "ipa": "/tʃiːk/",
+          "note": "left cheek",
+          "examples": [
+            "A tear ran down her [cheek].",
+            "I've got a mark on my [cheek]."
+          ],
+          "variants": [
+            "Cheek"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-318",
+          "en": "Gum",
+          "es": "Encía",
+          "ipa": "/ɡʌm/",
+          "note": "sore gum",
+          "examples": [
+            "My [gum] is swollen.",
+            "The dentist examined the [gum]."
+          ],
+          "variants": [
+            "Gum"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-319",
+          "en": "Tongue",
+          "es": "Lengua",
+          "ipa": "/tʌŋ/",
+          "note": "stick out your tongue",
+          "examples": [
+            "I burnt my [tongue].",
+            "Stick out your [tongue]."
+          ],
+          "variants": [
+            "Tongue"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-320",
+          "en": "Palate",
+          "es": "Paladar",
+          "ipa": "/ˈpælət/",
+          "note": "roof of the mouth",
+          "examples": [
+            "The food burnt my [palate].",
+            "The dentist checked my [palate]."
+          ],
+          "variants": [
+            "Palate"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-321",
+          "en": "Tooth",
+          "es": "Diente",
+          "ipa": "/tuːθ/",
+          "note": "plural teeth",
+          "examples": [
+            "I've chipped a [tooth].",
+            "The [tooth] is sensitive."
+          ],
+          "variants": [
+            "Tooth"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-322",
+          "en": "Molar",
+          "es": "Muela",
+          "ipa": "/ˈməʊlə/",
+          "note": "back molar",
+          "examples": [
+            "The dentist examined my [molar].",
+            "A [molar] has a broad chewing surface."
+          ],
+          "variants": [
+            "Molar"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-323",
+          "en": "Wisdom tooth",
+          "es": "Muela del juicio",
+          "ipa": "/ˈwɪzdəm tuːθ/",
+          "note": "impacted wisdom tooth",
+          "examples": [
+            "My [wisdom tooth] hurts.",
+            "The X-ray showed a [wisdom tooth]."
+          ],
+          "variants": [
+            "Wisdom tooth"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-324",
+          "en": "Upper arm",
+          "es": "Parte superior del brazo",
+          "ipa": "/ˌʌpər ˈɑːm/",
+          "note": "upper arm muscle",
+          "examples": [
+            "I've got a bruise on my [upper arm].",
+            "The cuff goes around the [upper arm]."
+          ],
+          "variants": [
+            "Upper arm"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-325",
+          "en": "Elbow",
+          "es": "Codo",
+          "ipa": "/ˈelbəʊ/",
+          "note": "bend your elbow",
+          "examples": [
+            "I bumped my [elbow].",
+            "Rest your [elbow] on the table."
+          ],
+          "variants": [
+            "Elbow"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-326",
+          "en": "Fingertip",
+          "es": "Punta del dedo",
+          "ipa": "/ˈfɪŋɡətɪp/",
+          "note": "touch with a fingertip",
+          "examples": [
+            "I pricked my [fingertip].",
+            "Press lightly with your [fingertip]."
+          ],
+          "variants": [
+            "Fingertip"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-327",
+          "en": "Thumb",
+          "es": "Pulgar",
+          "ipa": "/θʌm/",
+          "note": "thumb joint",
+          "examples": [
+            "I hurt my [thumb].",
+            "Hold the paper with your [thumb]."
+          ],
+          "variants": [
+            "Thumb"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-328",
+          "en": "Index finger",
+          "es": "Dedo índice",
+          "ipa": "/ˈɪndeks ˌfɪŋɡə/",
+          "note": "point with your index finger",
+          "examples": [
+            "She pointed with her [index finger].",
+            "I cut my [index finger]."
+          ],
+          "variants": [
+            "Index finger"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-329",
+          "en": "Middle finger",
+          "es": "Dedo corazón",
+          "ipa": "/ˈmɪdəl ˌfɪŋɡə/",
+          "note": "middle finger joint",
+          "examples": [
+            "My [middle finger] feels stiff.",
+            "The ring is on my [middle finger]."
+          ],
+          "variants": [
+            "Middle finger"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-330",
+          "en": "Ring finger",
+          "es": "Dedo anular",
+          "ipa": "/ˈrɪŋ ˌfɪŋɡə/",
+          "note": "wedding ring finger",
+          "examples": [
+            "The ring fits my [ring finger].",
+            "I injured my [ring finger]."
+          ],
+          "variants": [
+            "Ring finger"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-331",
+          "en": "Little finger",
+          "es": "Dedo meñique",
+          "ipa": "/ˈlɪtəl ˌfɪŋɡə/",
+          "note": "US pinky",
+          "examples": [
+            "My [little finger] is swollen.",
+            "She held out her [little finger]."
+          ],
+          "variants": [
+            "Little finger"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-332",
+          "en": "Fingernail",
+          "es": "Uña de la mano",
+          "ipa": "/ˈfɪŋɡəneɪl/",
+          "note": "broken fingernail",
+          "examples": [
+            "I broke a [fingernail].",
+            "There's a mark on my [fingernail]."
+          ],
+          "variants": [
+            "Fingernail"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-333",
+          "en": "Toenail",
+          "es": "Uña del pie",
+          "ipa": "/ˈtəʊneɪl/",
+          "note": "ingrown toenail",
+          "examples": [
+            "My [toenail] is sore.",
+            "The podiatrist examined the [toenail]."
+          ],
+          "variants": [
+            "Toenail"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-334",
+          "en": "Waist",
+          "es": "Cintura",
+          "ipa": "/weɪst/",
+          "note": "waist measurement",
+          "examples": [
+            "The belt sits at my [waist].",
+            "Measure around your [waist]."
+          ],
+          "variants": [
+            "Waist"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-335",
+          "en": "Navel",
+          "es": "Ombligo",
+          "ipa": "/ˈneɪvəl/",
+          "note": "belly button (informal)",
+          "examples": [
+            "The [navel] is in the centre of the abdomen.",
+            "The image shows the [navel]."
+          ],
+          "variants": [
+            "Navel"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-336",
+          "en": "Buttock",
+          "es": "Nalga",
+          "ipa": "/ˈbʌtək/",
+          "note": "left buttock",
+          "examples": [
+            "I landed on my left [buttock].",
+            "The injection site was on the [buttock]."
+          ],
+          "variants": [
+            "Buttock"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-337",
+          "en": "Groin",
+          "es": "Ingle",
+          "ipa": "/ɡrɔɪn/",
+          "note": "groin area",
+          "examples": [
+            "I felt pain in my [groin].",
+            "The diagram labels the [groin]."
+          ],
+          "variants": [
+            "Groin"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-338",
+          "en": "Hamstring",
+          "es": "Isquiotibial",
+          "ipa": "/ˈhæmstrɪŋ/",
+          "note": "hamstring muscle",
+          "examples": [
+            "My [hamstring] feels tight.",
+            "He injured a [hamstring]."
+          ],
+          "variants": [
+            "Hamstring"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-339",
+          "en": "Achilles tendon",
+          "es": "Tendón de Aquiles",
+          "ipa": "/əˈkɪliːz ˈtendən/",
+          "note": "Achilles tendon injury",
+          "examples": [
+            "The [Achilles tendon] connects to the heel.",
+            "My [Achilles tendon] feels sore."
+          ],
+          "variants": [
+            "Achilles tendon"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-340",
+          "en": "Skull",
+          "es": "Cráneo",
+          "ipa": "/skʌl/",
+          "note": "human skull",
+          "examples": [
+            "The diagram shows the [skull].",
+            "The [skull] protects the brain."
+          ],
+          "variants": [
+            "Skull"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-341",
+          "en": "Vertebra",
+          "es": "Vértebra",
+          "ipa": "/ˈvɜːtɪbrə/",
+          "note": "plural vertebrae",
+          "examples": [
+            "A [vertebra] is a bone in the spine.",
+            "The scan shows a [vertebra]."
+          ],
+          "variants": [
+            "Vertebra"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-342",
+          "en": "Pelvis",
+          "es": "Pelvis",
+          "ipa": "/ˈpelvɪs/",
+          "note": "pelvic bone",
+          "examples": [
+            "The [pelvis] supports the upper body.",
+            "The X-ray shows the [pelvis]."
+          ],
+          "variants": [
+            "Pelvis"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-343",
+          "en": "Femur",
+          "es": "Fémur",
+          "ipa": "/ˈfiːmə/",
+          "note": "thigh bone",
+          "examples": [
+            "The [femur] is the thigh bone.",
+            "The scan shows the [femur]."
+          ],
+          "variants": [
+            "Femur"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-344",
+          "en": "Small intestine",
+          "es": "Intestino delgado",
+          "ipa": "/smɔːl ɪnˈtestɪn/",
+          "note": "small intestinal tract",
+          "examples": [
+            "Food moves through the [small intestine].",
+            "The diagram labels the [small intestine]."
+          ],
+          "variants": [
+            "Small intestine"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-345",
+          "en": "Large intestine",
+          "es": "Intestino grueso",
+          "ipa": "/lɑːdʒ ɪnˈtestɪn/",
+          "note": "colon is part of large intestine",
+          "examples": [
+            "The diagram shows the [large intestine].",
+            "The [large intestine] absorbs water."
+          ],
+          "variants": [
+            "Large intestine"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-346",
+          "en": "Pancreas",
+          "es": "Páncreas",
+          "ipa": "/ˈpæŋkriəs/",
+          "note": "pancreatic tissue",
+          "examples": [
+            "The [pancreas] is an internal organ.",
+            "The scan shows the [pancreas]."
+          ],
+          "variants": [
+            "Pancreas"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-347",
+          "en": "Skin",
+          "es": "Piel",
+          "ipa": "/skɪn/",
+          "note": "dry skin",
+          "examples": [
+            "My [skin] feels dry.",
+            "The [skin] protects the body."
+          ],
+          "variants": [
+            "Skin"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-348",
+          "en": "Fatty tissue",
+          "es": "Tejido adiposo",
+          "ipa": "/ˈfæti ˌtɪʃuː/",
+          "note": "adipose tissue",
+          "examples": [
+            "The diagram shows [fatty tissue].",
+            "The image distinguishes [fatty tissue] from muscle."
+          ],
+          "variants": [
+            "Fatty tissue"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-349",
+          "en": "Capillary",
+          "es": "Capilar",
+          "ipa": "/kəˈpɪləri/",
+          "note": "tiny blood vessel",
+          "examples": [
+            "A [capillary] is a tiny blood vessel.",
+            "The microscope image shows a [capillary]."
+          ],
+          "variants": [
+            "Capillary"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-350",
+          "en": "Itchy",
+          "es": "Que pica, con picor",
+          "ipa": "/ˈɪtʃi/",
+          "note": "itchy skin",
+          "examples": [
+            "My scalp is [itchy].",
+            "The rash feels [itchy]."
+          ],
+          "variants": [
+            "Itchy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-351",
+          "en": "Swollen",
+          "es": "Hinchado",
+          "ipa": "/ˈswəʊlən/",
+          "note": "swollen ankle",
+          "examples": [
+            "My ankle is [swollen].",
+            "The joint looks [swollen]."
+          ],
+          "variants": [
+            "Swollen"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-352",
+          "en": "Flexible",
+          "es": "Flexible",
+          "ipa": "/ˈfleksəbəl/",
+          "note": "flexible joints",
+          "examples": [
+            "My wrists are quite [flexible].",
+            "The material is [flexible] enough to support the wrist."
+          ],
+          "variants": [
+            "Flexible"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-353",
+          "en": "Blink",
+          "es": "Parpadear",
+          "ipa": "/blɪŋk/",
+          "note": "blink rapidly",
+          "examples": [
+            "My eyes were dry and I needed to [blink].",
+            "I tend to [blink] when the light is bright."
+          ],
+          "variants": [
+            "Blink"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-354",
+          "en": "Frown",
+          "es": "Fruncir el ceño",
+          "ipa": "/fraʊn/",
+          "note": "frown at someone",
+          "examples": [
+            "She began to [frown].",
+            "He tends to [frown] when concentrating."
+          ],
+          "variants": [
+            "Frown"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-355",
+          "en": "Nod",
+          "es": "Asentir con la cabeza",
+          "ipa": "/nɒd/",
+          "note": "nod your head",
+          "examples": [
+            "He could only [nod].",
+            "Please [nod] if you agree."
+          ],
+          "variants": [
+            "Nod"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-356",
+          "en": "Yawn",
+          "es": "Bostezar",
+          "ipa": "/jɔːn/",
+          "note": "yawn loudly",
+          "examples": [
+            "I started to [yawn].",
+            "She couldn't help but [yawn]."
+          ],
+          "variants": [
+            "Yawn"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-357",
+          "en": "Wince",
+          "es": "Hacer una mueca de dolor",
+          "ipa": "/wɪns/",
+          "note": "wince in pain",
+          "examples": [
+            "The movement made him [wince].",
+            "I couldn't help but [wince]."
+          ],
+          "variants": [
+            "Wince"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-358",
+          "en": "Scar",
+          "es": "Cicatriz",
+          "ipa": "/skɑː/",
+          "note": "faint scar",
+          "examples": [
+            "There's a [scar] on my knee.",
+            "The [scar] is barely visible."
+          ],
+          "variants": [
+            "Scar"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-359",
+          "en": "Callus",
+          "es": "Callo",
+          "ipa": "/ˈkæləs/",
+          "note": "callus on your heel",
+          "examples": [
+            "I've got a [callus] on my foot.",
+            "The shoe rubbed against the [callus]."
+          ],
+          "variants": [
+            "Callus"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-360",
+          "en": "Facial expression",
+          "es": "Expresión facial",
+          "ipa": "/ˈfeɪʃəl ɪkˌspreʃən/",
+          "note": "read a facial expression",
+          "examples": [
+            "Her [facial expression] changed.",
+            "I couldn't read his [facial expression]."
+          ],
+          "variants": [
+            "Facial expression"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "8. Situaciones prácticas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-361",
+          "en": "Hand grip",
+          "es": "Agarre de la mano",
+          "ipa": "/hænd ɡrɪp/",
+          "note": "strong hand grip",
+          "examples": [
+            "The physiotherapist tested my [hand grip].",
+            "I have a weak [hand grip]."
+          ],
+          "variants": [
+            "Hand grip"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "8. Situaciones prácticas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-362",
+          "en": "My foot has gone numb",
+          "es": "Se me ha dormido el pie",
+          "ipa": "/maɪ fʊt hæz ɡɒn nʌm/",
+          "note": "go numb",
+          "examples": [
+            "[My foot has gone numb] from sitting here.",
+            "Wait a moment; [my foot has gone numb]."
+          ],
+          "variants": [
+            "My foot has gone numb"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "9. Frases cotidianas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-363",
+          "en": "I can't straighten my knee",
+          "es": "No puedo estirar la rodilla",
+          "ipa": "/aɪ kɑːnt ˈstreɪtən maɪ niː/",
+          "note": "straighten your knee",
+          "examples": [
+            "[I can't straighten my knee] properly.",
+            "I told the physiotherapist, “[I can't straighten my knee].”"
+          ],
+          "variants": [
+            "I can't straighten my knee"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Human Body",
+          "section": "9. Frases cotidianas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-364",
+          "en": "Appointment",
+          "es": "Cita",
+          "ipa": "/əˈpɔɪntmənt/",
+          "note": "book an appointment",
+          "examples": [
+            "I've booked an [appointment].",
+            "My [appointment] is tomorrow."
+          ],
+          "variants": [
+            "Appointment"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-365",
+          "en": "Surgery",
+          "es": "Consulta médica o cirugía según contexto",
+          "ipa": "/ˈsɜːdʒəri/",
+          "note": "GP surgery = consulta; surgery = operación",
+          "examples": [
+            "The [surgery] opens at eight.",
+            "She had [surgery] last month."
+          ],
+          "variants": [
+            "Surgery"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-366",
+          "en": "Diagnosis",
+          "es": "Diagnóstico",
+          "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
+          "note": "receive a diagnosis",
+          "examples": [
+            "I'm waiting for a [diagnosis].",
+            "The doctor explained the [diagnosis]."
+          ],
+          "variants": [
+            "Diagnosis"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-367",
+          "en": "Dentist",
+          "es": "Dentista",
+          "ipa": "/ˈdentɪst/",
+          "note": "dentist appointment",
+          "examples": [
+            "I need to see the [dentist].",
+            "The [dentist] checked my teeth."
+          ],
+          "variants": [
+            "Dentist"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-368",
+          "en": "Podiatrist",
+          "es": "Podólogo",
+          "ipa": "/pəˈdaɪətrɪst/",
+          "note": "see a podiatrist",
+          "examples": [
+            "I booked a [podiatrist] appointment.",
+            "The [podiatrist] examined my feet."
+          ],
+          "variants": [
+            "Podiatrist"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-369",
+          "en": "Occupational therapist",
+          "es": "Terapeuta ocupacional",
+          "ipa": "/ˌɒkjʊˈpeɪʃənəl ˈθerəpɪst/",
+          "note": "occupational therapy",
+          "examples": [
+            "I met an [occupational therapist].",
+            "The [occupational therapist] assessed my needs."
+          ],
+          "variants": [
+            "Occupational therapist"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-370",
+          "en": "Paramedic",
+          "es": "Paramédico",
+          "ipa": "/ˌpærəˈmedɪk/",
+          "note": "ambulance paramedic",
+          "examples": [
+            "A [paramedic] arrived.",
+            "The [paramedic] spoke to the patient."
+          ],
+          "variants": [
+            "Paramedic"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-371",
+          "en": "Biopsy",
+          "es": "Biopsia",
+          "ipa": "/ˈbaɪɒpsi/",
+          "note": "take a biopsy",
+          "examples": [
+            "The doctor arranged a [biopsy].",
+            "The [biopsy] results were ready."
+          ],
+          "variants": [
+            "Biopsy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-372",
+          "en": "Endoscopy",
+          "es": "Endoscopia",
+          "ipa": "/enˈdɒskəpi/",
+          "note": "undergo an endoscopy",
+          "examples": [
+            "I have an [endoscopy] scheduled.",
+            "The [endoscopy] took place this morning."
+          ],
+          "variants": [
+            "Endoscopy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-373",
+          "en": "Thermometer",
+          "es": "Termómetro",
+          "ipa": "/θəˈmɒmɪtə/",
+          "note": "digital thermometer",
+          "examples": [
+            "The [thermometer] showed a reading.",
+            "The nurse used a [thermometer]."
+          ],
+          "variants": [
+            "Thermometer"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-374",
+          "en": "Blood pressure",
+          "es": "Tensión arterial",
+          "ipa": "/blʌd ˈpreʃə/",
+          "note": "check blood pressure",
+          "examples": [
+            "The nurse checked my [blood pressure].",
+            "My [blood pressure] was recorded."
+          ],
+          "variants": [
+            "Blood pressure"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-375",
+          "en": "Prescription medication",
+          "es": "Medicamento con receta",
+          "ipa": "/prɪˈskrɪpʃən ˌmedɪˈkeɪʃən/",
+          "note": "prescription vs over-the-counter",
+          "examples": [
+            "The pharmacist checked my [prescription medication].",
+            "I asked about [prescription medication]."
+          ],
+          "variants": [
+            "Prescription medication"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-376",
+          "en": "Over-the-counter",
+          "es": "Sin receta",
+          "ipa": "/ˌəʊvə ðə ˈkaʊntə/",
+          "note": "over-the-counter medicine",
+          "examples": [
+            "The pharmacist showed me an [over-the-counter] product.",
+            "This medicine is sold [over-the-counter]."
+          ],
+          "variants": [
+            "Over-the-counter"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-377",
+          "en": "Suppository",
+          "es": "Supositorio",
+          "ipa": "/səˈpɒzɪtəri/",
+          "note": "rectal suppository",
+          "examples": [
+            "The pharmacist explained the [suppository] instructions.",
+            "The [suppository] is individually wrapped."
+          ],
+          "variants": [
+            "Suppository"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-378",
+          "en": "Sling",
+          "es": "Cabestrillo",
+          "ipa": "/slɪŋ/",
+          "note": "arm sling",
+          "examples": [
+            "My arm was in a [sling].",
+            "The nurse fitted a [sling]."
+          ],
+          "variants": [
+            "Sling"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-379",
+          "en": "Feverish",
+          "es": "Febril",
+          "ipa": "/ˈfiːvərɪʃ/",
+          "note": "feel feverish",
+          "examples": [
+            "I felt [feverish] last night.",
+            "She was [feverish] and tired."
+          ],
+          "variants": [
+            "Feverish"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-380",
+          "en": "Exhausted",
+          "es": "Agotado",
+          "ipa": "/ɪɡˈzɔːstɪd/",
+          "note": "feel exhausted",
+          "examples": [
+            "I've felt [exhausted] all week.",
+            "She looked [exhausted] after the journey."
+          ],
+          "variants": [
+            "Exhausted"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-381",
+          "en": "Intermittent",
+          "es": "Intermitente",
+          "ipa": "/ˌɪntəˈmɪtənt/",
+          "note": "intermittent pain",
+          "examples": [
+            "The pain is [intermittent].",
+            "I've had an [intermittent] cough."
+          ],
+          "variants": [
+            "Intermittent"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-382",
+          "en": "Rule out",
+          "es": "Descartar",
+          "ipa": "/ruːl aʊt/",
+          "note": "rule out a condition",
+          "examples": [
+            "The doctor wanted to [rule out] an infection.",
+            "The tests may help [rule out] certain causes."
+          ],
+          "variants": [
+            "Rule out"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-383",
+          "en": "Follow up",
+          "es": "Hacer seguimiento",
+          "ipa": "/ˈfɒləʊ ʌp/",
+          "note": "follow up on results",
+          "examples": [
+            "The surgery will [follow up] next week.",
+            "I'll [follow up] on the test results."
+          ],
+          "variants": [
+            "Follow up"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-384",
+          "en": "Be admitted",
+          "es": "Ser ingresado",
+          "ipa": "/bi ədˈmɪtɪd/",
+          "note": "admitted to hospital",
+          "examples": [
+            "He had to [be admitted] to hospital.",
+            "She may need to [be admitted]."
+          ],
+          "variants": [
+            "Be admitted"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-385",
+          "en": "Nosebleed",
+          "es": "Hemorragia nasal",
+          "ipa": "/ˈnəʊzbliːd/",
+          "note": "have a nosebleed",
+          "examples": [
+            "I had a [nosebleed] this morning.",
+            "The [nosebleed] stopped."
+          ],
+          "variants": [
+            "Nosebleed"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-386",
+          "en": "Hiccups",
+          "es": "Hipo",
+          "ipa": "/ˈhɪkʌps/",
+          "note": "have hiccups",
+          "examples": [
+            "I've got [hiccups].",
+            "The [hiccups] lasted five minutes."
+          ],
+          "variants": [
+            "Hiccups"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-387",
+          "en": "Shortness of breath",
+          "es": "Falta de aire",
+          "ipa": "/ˈʃɔːtnəs əv breθ/",
+          "note": "experience shortness of breath",
+          "examples": [
+            "I described the [shortness of breath].",
+            "The nurse asked about [shortness of breath]."
+          ],
+          "variants": [
+            "Shortness of breath"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-388",
+          "en": "Migraine",
+          "es": "Migraña",
+          "ipa": "/ˈmiːɡreɪn/",
+          "note": "have a migraine",
+          "examples": [
+            "I've had a [migraine] before.",
+            "The doctor asked about the [migraine]."
+          ],
+          "variants": [
+            "Migraine"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-389",
+          "en": "Earache",
+          "es": "Dolor de oído",
+          "ipa": "/ˈɪəreɪk/",
+          "note": "have earache",
+          "examples": [
+            "I've got [earache].",
+            "The child complained of [earache]."
+          ],
+          "variants": [
+            "Earache"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-390",
+          "en": "Toothache",
+          "es": "Dolor de muelas",
+          "ipa": "/ˈtuːθeɪk/",
+          "note": "have toothache",
+          "examples": [
+            "I've had [toothache] all day.",
+            "The dentist asked about my [toothache]."
+          ],
+          "variants": [
+            "Toothache"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-391",
+          "en": "Consent form",
+          "es": "Formulario de consentimiento",
+          "ipa": "/kənˈsent fɔːm/",
+          "note": "sign a consent form",
+          "examples": [
+            "The nurse explained the [consent form].",
+            "I read the [consent form]."
+          ],
+          "variants": [
+            "Consent form"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "8. Situaciones prácticas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-392",
+          "en": "Discharge letter",
+          "es": "Informe de alta hospitalaria",
+          "ipa": "/ˈdɪstʃɑːdʒ ˌletə/",
+          "note": "hospital discharge letter",
+          "examples": [
+            "The GP received my [discharge letter].",
+            "The [discharge letter] lists the follow-up arrangements."
+          ],
+          "variants": [
+            "Discharge letter"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "8. Situaciones prácticas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-393",
+          "en": "I've been feeling unwell since Monday",
+          "es": "Me encuentro mal desde el lunes",
+          "ipa": "/aɪv bɪn ˈfiːlɪŋ ʌnˈwel sɪns ˈmʌndeɪ/",
+          "note": "present perfect continuous + since",
+          "examples": [
+            "[I've been feeling unwell since Monday].",
+            "I told the nurse, “[I've been feeling unwell since Monday].”"
+          ],
+          "variants": [
+            "I've been feeling unwell since Monday"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "9. Frases cotidianas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-394",
+          "en": "Could you explain my test results?",
+          "es": "¿Podría explicarme los resultados de las pruebas?",
+          "ipa": "/kʊd ju ɪkˈspleɪn maɪ test rɪˈzʌlts/",
+          "note": "explain test results",
+          "examples": [
+            "[Could you explain my test results?]",
+            "I asked, “[Could you explain my test results?]”"
+          ],
+          "variants": [
+            "Could you explain my test results?"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Health",
+          "section": "9. Frases cotidianas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-395",
+          "en": "Spare room",
+          "es": "Habitación de invitados",
+          "ipa": "/speə ruːm/",
+          "note": "spare bedroom",
+          "examples": [
+            "You can sleep in the [spare room].",
+            "The [spare room] is upstairs."
+          ],
+          "variants": [
+            "Spare room"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-396",
+          "en": "Foyer",
+          "es": "Vestíbulo",
+          "ipa": "/ˈfɔɪeɪ/",
+          "note": "entrance foyer",
+          "examples": [
+            "We waited in the [foyer].",
+            "The [foyer] was brightly lit."
+          ],
+          "variants": [
+            "Foyer"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-397",
+          "en": "Net curtains",
+          "es": "Visillos",
+          "ipa": "/net ˈkɜːtənz/",
+          "note": "hang net curtains",
+          "examples": [
+            "We hung [net curtains] in the bedroom.",
+            "The [net curtains] need washing."
+          ],
+          "variants": [
+            "Net curtains"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-398",
+          "en": "Cushion",
+          "es": "Cojín",
+          "ipa": "/ˈkʊʃən/",
+          "note": "sofa cushion",
+          "examples": [
+            "The [cushion] is on the sofa.",
+            "I bought a new [cushion]."
+          ],
+          "variants": [
+            "Cushion"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-399",
+          "en": "Folding chair",
+          "es": "Silla plegable",
+          "ipa": "/ˈfəʊldɪŋ tʃeə/",
+          "note": "portable folding chair",
+          "examples": [
+            "Set up a [folding chair].",
+            "The [folding chair] fits in the shed."
+          ],
+          "variants": [
+            "Folding chair"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-400",
+          "en": "Window latch",
+          "es": "Pestillo de ventana",
+          "ipa": "/ˈwɪndəʊ lætʃ/",
+          "note": "broken window latch",
+          "examples": [
+            "The [window latch] is stuck.",
+            "Check the [window latch] before leaving."
+          ],
+          "variants": [
+            "Window latch"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-401",
+          "en": "Circuit breaker",
+          "es": "Interruptor automático",
+          "ipa": "/ˈsɜːkɪt ˌbreɪkə/",
+          "note": "tripped circuit breaker",
+          "examples": [
+            "The electrician checked the [circuit breaker].",
+            "A [circuit breaker] had tripped."
+          ],
+          "variants": [
+            "Circuit breaker"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-402",
+          "en": "Carpet",
+          "es": "Moqueta o alfombra",
+          "ipa": "/ˈkɑːpɪt/",
+          "note": "fitted carpet; rug = alfombra suelta",
+          "examples": [
+            "The bedroom has a fitted [carpet].",
+            "The [carpet] needs cleaning."
+          ],
+          "variants": [
+            "Carpet"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-403",
+          "en": "Dingy",
+          "es": "Lúgubre, sucio o mal iluminado",
+          "ipa": "/ˈdɪndʒi/",
+          "note": "dingy room",
+          "examples": [
+            "The hallway looks [dingy].",
+            "It was a rather [dingy] flat."
+          ],
+          "variants": [
+            "Dingy"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-404",
+          "en": "Tidy up",
+          "es": "Ordenar",
+          "ipa": "/ˈtaɪdi ʌp/",
+          "note": "tidy up a room",
+          "examples": [
+            "I need to [tidy up] the kitchen.",
+            "Let's [tidy up] before the guests arrive."
+          ],
+          "variants": [
+            "Tidy up"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-405",
+          "en": "Blockage",
+          "es": "Obstrucción",
+          "ipa": "/ˈblɒkɪdʒ/",
+          "note": "drain blockage",
+          "examples": [
+            "There's a [blockage] in the pipe.",
+            "The plumber removed the [blockage]."
+          ],
+          "variants": [
+            "Blockage"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-406",
+          "en": "Estate agent",
+          "es": "Agente inmobiliario",
+          "ipa": "/ɪˈsteɪt ˌeɪdʒənt/",
+          "note": "local estate agent",
+          "examples": [
+            "I rang the [estate agent].",
+            "The [estate agent] arranged a viewing."
+          ],
+          "variants": [
+            "Estate agent"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "8. Situaciones prácticas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-407",
+          "en": "Viewing",
+          "es": "Visita para ver una vivienda",
+          "ipa": "/ˈvjuːɪŋ/",
+          "note": "arrange a viewing",
+          "examples": [
+            "We've arranged a [viewing].",
+            "The [viewing] is tomorrow."
+          ],
+          "variants": [
+            "Viewing"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "8. Situaciones prácticas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-408",
+          "en": "The door won't shut properly",
+          "es": "La puerta no cierra bien",
+          "ipa": "/ðə dɔː wəʊnt ʃʌt ˈprɒpəli/",
+          "note": "shut properly",
+          "examples": [
+            "[The door won't shut properly] since the repair.",
+            "I told the landlord, “[The door won't shut properly].”"
+          ],
+          "variants": [
+            "The door won't shut properly"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Home & Household",
+          "section": "9. Frases cotidianas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-409",
+          "en": "Oven",
+          "es": "Horno",
+          "ipa": "/ˈʌvən/",
+          "note": "preheat the oven",
+          "examples": [
+            "Preheat the [oven].",
+            "The [oven] is still hot."
+          ],
+          "variants": [
+            "Oven"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-410",
+          "en": "Microwave",
+          "es": "Microondas",
+          "ipa": "/ˈmaɪkrəweɪv/",
+          "note": "microwave oven",
+          "examples": [
+            "Heat the soup in the [microwave].",
+            "The [microwave] has stopped working."
+          ],
+          "variants": [
+            "Microwave"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "1. Vocabulario básico"
+        },
+        {
+          "id": "extra-2027-01-01-deep-411",
+          "en": "Pestle and mortar",
+          "es": "Mortero y mano",
+          "ipa": "/ˈpesəl ən ˈmɔːtə/",
+          "note": "grind with a pestle and mortar",
+          "examples": [
+            "Crush the spices in a [pestle and mortar].",
+            "I bought a stone [pestle and mortar]."
+          ],
+          "variants": [
+            "Pestle and mortar"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-412",
+          "en": "Cake tin",
+          "es": "Molde de tarta",
+          "ipa": "/keɪk tɪn/",
+          "note": "grease a cake tin",
+          "examples": [
+            "Grease the [cake tin].",
+            "The [cake tin] has a loose base."
+          ],
+          "variants": [
+            "Cake tin"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-413",
+          "en": "Loaf tin",
+          "es": "Molde rectangular de pan",
+          "ipa": "/ləʊf tɪn/",
+          "note": "line a loaf tin",
+          "examples": [
+            "Line the [loaf tin] with paper.",
+            "The [loaf tin] is too small."
+          ],
+          "variants": [
+            "Loaf tin"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "2. Específico y variedades"
+        },
+        {
+          "id": "extra-2027-01-01-deep-414",
+          "en": "Oven door",
+          "es": "Puerta del horno",
+          "ipa": "/ˈʌvən dɔː/",
+          "note": "open the oven door",
+          "examples": [
+            "Don't open the [oven door] yet.",
+            "The [oven door] is hot."
+          ],
+          "variants": [
+            "Oven door"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-415",
+          "en": "Pan lid",
+          "es": "Tapa de la olla o sartén",
+          "ipa": "/pæn lɪd/",
+          "note": "tight-fitting pan lid",
+          "examples": [
+            "Put the [pan lid] on.",
+            "Lift the [pan lid] carefully."
+          ],
+          "variants": [
+            "Pan lid"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "3. Partes y componentes"
+        },
+        {
+          "id": "extra-2027-01-01-deep-416",
+          "en": "Reusable baking mat",
+          "es": "Tapete reutilizable para horno",
+          "ipa": "/riːˈjuːzəbəl ˈbeɪkɪŋ mæt/",
+          "note": "silicone baking mat",
+          "examples": [
+            "I used a [reusable baking mat].",
+            "Wash the [reusable baking mat] after use."
+          ],
+          "variants": [
+            "Reusable baking mat"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "4. Materiales y características"
+        },
+        {
+          "id": "extra-2027-01-01-deep-417",
+          "en": "Al dente",
+          "es": "Al dente",
+          "ipa": "/æl ˈdenteɪ/",
+          "note": "cook pasta al dente",
+          "examples": [
+            "The pasta is [al dente].",
+            "I like my pasta [al dente]."
+          ],
+          "variants": [
+            "Al dente"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-418",
+          "en": "Flaky",
+          "es": "Que se deshace en láminas",
+          "ipa": "/ˈfleɪki/",
+          "note": "flaky pastry",
+          "examples": [
+            "The pastry is light and [flaky].",
+            "The crust should be [flaky]."
+          ],
+          "variants": [
+            "Flaky"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "5. Descripción y valoración"
+        },
+        {
+          "id": "extra-2027-01-01-deep-419",
+          "en": "Blanch",
+          "es": "Escaldar",
+          "ipa": "/blɑːntʃ/",
+          "note": "blanch vegetables",
+          "examples": [
+            "[Blanch] the beans briefly.",
+            "I need to [blanch] the tomatoes."
+          ],
+          "variants": [
+            "Blanch"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-420",
+          "en": "Sift",
+          "es": "Tamizar",
+          "ipa": "/sɪft/",
+          "note": "sift the flour",
+          "examples": [
+            "[Sift] the flour into the bowl.",
+            "I'll [sift] the icing sugar."
+          ],
+          "variants": [
+            "Sift"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-421",
+          "en": "Toast",
+          "es": "Tostar",
+          "ipa": "/təʊst/",
+          "note": "toast nuts",
+          "examples": [
+            "[Toast] the pine nuts in a pan.",
+            "I'll [toast] the bread."
+          ],
+          "variants": [
+            "Toast"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-422",
+          "en": "Preheat",
+          "es": "Precalentar",
+          "ipa": "/ˌpriːˈhiːt/",
+          "note": "preheat the oven",
+          "examples": [
+            "[Preheat] the oven before baking.",
+            "Remember to [preheat] the grill."
+          ],
+          "variants": [
+            "Preheat"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "6. Verbos y phrasal verbs"
+        },
+        {
+          "id": "extra-2027-01-01-deep-423",
+          "en": "Soggy bottom",
+          "es": "Base empapada de una masa",
+          "ipa": "/ˈsɒɡi ˈbɒtəm/",
+          "note": "pastry with a soggy bottom",
+          "examples": [
+            "The pie has a [soggy bottom].",
+            "I want to avoid a [soggy bottom]."
+          ],
+          "variants": [
+            "Soggy bottom"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "7. Estado y problemas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-424",
+          "en": "Cooking time",
+          "es": "Tiempo de cocción",
+          "ipa": "/ˈkʊkɪŋ taɪm/",
+          "note": "reduce the cooking time",
+          "examples": [
+            "Check the [cooking time] on the packet.",
+            "The [cooking time] varies."
+          ],
+          "variants": [
+            "Cooking time"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
+          "section": "8. Situaciones prácticas"
+        },
+        {
+          "id": "extra-2027-01-01-deep-425",
+          "en": "It's ready to serve",
+          "es": "Está listo para servir",
+          "ipa": "/ɪts ˈredi tə sɜːv/",
+          "note": "ready to serve",
+          "examples": [
+            "[It's ready to serve] now.",
+            "[It's ready to serve]; bring the plates."
+          ],
+          "variants": [
+            "It's ready to serve"
+          ],
+          "category": "supplementary",
+          "date": "2027-01-01",
+          "topic": "Cooking",
           "section": "9. Frases cotidianas"
         }
       ]
